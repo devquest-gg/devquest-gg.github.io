@@ -1,12 +1,11 @@
 {
-  "scrapedAt": "2026-12-05T12:24:44.973Z",
+  "scrapedAt": "2026-12-05T13:24:27.141Z",
   "studios": 380,
-  "jobCount": 5591,
+  "jobCount": 5600,
   "errors": [
     "ZeniMax / Bethesda: 0 jobs parsed (Zenimax page may have changed layout)",
     "Unity: HTTP 429 — keeping 120 roles from the last good run",
     "OtherSide Entertainment: fetch failed",
-    "Sega: HTTP 429",
     "Tripwire Interactive: HTTP 404",
     "Singularity 6: HTTP 404",
     "Good Job Games: HTTP 404",
@@ -14,8 +13,8 @@
     "Undead Labs: HTTP 404",
     "Ten Square Games: HTTP 403",
     "Rockbite Games: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "Yoka Games: moka: encrypted payload but no aesIv in page HTML",
-    "Hero Games: moka: encrypted payload but no aesIv in page HTML",
+    "Yoka Games: fetch failed",
+    "Hero Games: fetch failed",
     "Yostar Games: fetch failed"
   ],
   "linkHealth": [
@@ -78,7 +77,7 @@
     },
     {
       "studio": "Warner Bros. Games",
-      "jobs": 17,
+      "jobs": 18,
       "sample": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/London-Rocksteady-Studios-Limited/Senior-Technical-Artist_R000109937"
     },
     {
@@ -154,7 +153,7 @@
     {
       "studio": "Take-Two Interactive",
       "jobs": 36,
-      "sample": "https://job-boards.greenhouse.io/taketwo/jobs/8396767"
+      "sample": "https://job-boards.greenhouse.io/taketwo/jobs/8448099"
     },
     {
       "studio": "5minlab",
@@ -358,7 +357,7 @@
     },
     {
       "studio": "Netflix Games",
-      "jobs": 11,
+      "jobs": 8,
       "sample": "https://explore.jobs.netflix.net/careers/job/790319483034"
     },
     {
@@ -375,6 +374,11 @@
       "studio": "Playdead",
       "jobs": 11,
       "sample": "https://playdead.breezy.hr/p/929ceca71c9b01-experienced-technical-artist"
+    },
+    {
+      "studio": "LightSpeed Studios",
+      "jobs": 50,
+      "sample": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/-Senior-Technical-Artist_R108466"
     },
     {
       "studio": "Warhorse Studios",
@@ -633,6 +637,29 @@
     }
   ],
   "jobs": [
+    {
+      "id": "comeet-B1.001-91.473",
+      "title": "Head of Agency Partnerships",
+      "tech": [],
+      "studio": "Overwolf",
+      "discipline": "Other",
+      "workType": "Hybrid",
+      "location": "New York",
+      "region": "North America",
+      "seniority": "Director+",
+      "salary": "$320K–$400K",
+      "yoe": 12,
+      "postedAt": "2026-12-05T12:56:06.000Z",
+      "url": "https://www.comeet.com/jobs/overwolf/B1.001/head-of-agency-partnerships/91.473",
+      "parent": "Overwolf",
+      "_src": "Overwolf",
+      "country": "US",
+      "firstSeen": "2026-10-15T12:50:42.000Z",
+      "discoveredAt": "2026-10-15T13:26:38.537Z",
+      "daysListed": 51,
+      "relistCount": 0,
+      "relisted": false
+    },
     {
       "id": "comeet-B1.001-FC.37D",
       "title": "Commercial & Compliance Legal Counsel",
@@ -1626,15 +1653,18 @@
     {
       "id": "mscareers-1970393557048157",
       "title": "Senior Product Designer - Minecraft",
-      "tech": [],
+      "tech": [
+        "Accessibility",
+        "UX Research"
+      ],
       "studio": "Mojang Studios",
       "discipline": "Design",
       "workType": "Onsite",
       "location": "Redmond, WA, US",
       "region": "North America",
       "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
+      "salary": "$120K–$235K",
+      "yoe": 4,
       "postedAt": "2026-12-04T17:13:09.000Z",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557048157",
       "parent": "Mojang Studios",
@@ -1859,6 +1889,30 @@
       "relisted": false
     },
     {
+      "id": "wd-lightspeed-R108466",
+      "title": "シニアテクニカルアーティスト｜Senior Technical Artist",
+      "studio": "LightSpeed Studios",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-12-04T13:21:04.949Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/-Senior-Technical-Artist_R108466",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [
+        "Technical Art"
+      ],
+      "firstSeen": "2026-12-04T15:21:42.914Z",
+      "discoveredAt": "2026-12-04T15:25:26.902Z",
+      "daysListed": 0,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "gh-sonyinteractiveentertainmentglobal-6267284004",
       "title": "Senior Business Analyst",
       "tech": [
@@ -1881,7 +1935,7 @@
       "country": "GB",
       "firstSeen": "2026-12-04T13:05:45.000Z",
       "discoveredAt": "2026-12-04T13:25:58.423Z",
-      "daysListed": 0,
+      "daysListed": 1,
       "relistCount": 0,
       "relisted": false
     },
@@ -1904,31 +1958,7 @@
       "country": "FR",
       "firstSeen": "2026-12-04T12:57:21.039Z",
       "discoveredAt": "2026-12-04T13:25:58.423Z",
-      "daysListed": 0,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108466",
-      "title": "シニアテクニカルアーティスト｜Senior Technical Artist",
-      "studio": "LightSpeed Studios",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-12-04T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/-Senior-Technical-Artist_R108466",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [
-        "Technical Art"
-      ],
-      "firstSeen": "2026-12-04T15:21:42.914Z",
-      "discoveredAt": "2026-12-04T15:25:26.902Z",
-      "daysListed": 0,
+      "daysListed": 1,
       "relistCount": 0,
       "relisted": false
     },
@@ -2026,29 +2056,6 @@
       "relisted": false
     },
     {
-      "id": "comeet-B1.001-91.473",
-      "title": "Head of Agency Partnerships",
-      "tech": [],
-      "studio": "Overwolf",
-      "discipline": "Other",
-      "workType": "Hybrid",
-      "location": "New York",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$320K–$400K",
-      "yoe": 12,
-      "postedAt": "2026-12-04T09:39:13.000Z",
-      "url": "https://www.comeet.com/jobs/overwolf/B1.001/head-of-agency-partnerships/91.473",
-      "parent": "Overwolf",
-      "_src": "Overwolf",
-      "country": "US",
-      "firstSeen": "2026-10-15T12:50:42.000Z",
-      "discoveredAt": "2026-10-15T13:26:38.537Z",
-      "daysListed": 50,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "wd-unity-JOBREQ-2616729",
       "title": "Senior Performance Manager, Unity Ads",
       "studio": "Unity",
@@ -2072,7 +2079,7 @@
       "daysListed": 0,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616825",
@@ -2095,7 +2102,7 @@
       "daysListed": 1,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-Gameloft-744000165180820",
@@ -2778,7 +2785,7 @@
       "_src": "Playrix",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -3013,7 +3020,7 @@
       "_src": "Agave Games",
       "firstSeen": "2026-07-28T12:50:34.077Z",
       "discoveredAt": "2026-07-28T13:24:35.224Z",
-      "daysListed": 129,
+      "daysListed": 130,
       "relistCount": 1,
       "relisted": true
     },
@@ -3350,6 +3357,28 @@
       "relisted": false
     },
     {
+      "id": "wd-lightspeed-R107837",
+      "title": "Senior Interactive Vision Model Researcher｜高级研究员 - 可交互视觉模型",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Unlisted",
+      "region": "Other",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-12-03T13:21:04.949Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Senior-Researcher--Video-Generation-Foundation-Model-Researcher--_R107837-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "firstSeen": "2026-07-22T05:19:58.675Z",
+      "discoveredAt": "2026-07-22T05:23:23.436Z",
+      "daysListed": 136,
+      "relistCount": 2,
+      "relisted": true
+    },
+    {
       "id": "sr-CDPROJEKTRED-744000165025759",
       "title": "Senior Engagement/Internal Events Coordinator ",
       "studio": "CD Projekt Red",
@@ -3368,31 +3397,9 @@
       "country": "PL",
       "firstSeen": "2026-12-03T12:28:21.687Z",
       "discoveredAt": "2026-12-03T13:24:13.000Z",
-      "daysListed": 1,
+      "daysListed": 2,
       "relistCount": 0,
       "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107837",
-      "title": "Senior Interactive Vision Model Researcher｜高级研究员 - 可交互视觉模型",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Unlisted",
-      "region": "Other",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-12-03T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Senior-Researcher--Video-Generation-Foundation-Model-Researcher--_R107837-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "firstSeen": "2026-07-22T05:19:58.675Z",
-      "discoveredAt": "2026-07-22T05:23:23.436Z",
-      "daysListed": 136,
-      "relistCount": 2,
-      "relisted": true
     },
     {
       "id": "rec-lucidgames-2854254",
@@ -3464,7 +3471,7 @@
       "daysListed": 1,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616841",
@@ -3487,7 +3494,7 @@
       "daysListed": 1,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-scopely-5495387008",
@@ -3734,6 +3741,29 @@
       "daysListed": 2,
       "relistCount": 0,
       "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R027626",
+      "title": "Associate Director, Marketing Strategy & Planning | Irvine, CA or Remote",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Marketing",
+      "workType": "Remote",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Director+",
+      "salary": "$117K–$216K",
+      "yoe": 8,
+      "postedAt": "2026-12-03T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Senior-Manager--Marketing-Strategy---Planning---Irvine--CA_R027626-1",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-06-08T00:00:00.000Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 180,
+      "relistCount": 3,
+      "relisted": true
     },
     {
       "id": "ph-blizzard-R028446",
@@ -5062,7 +5092,7 @@
       "country": "ES",
       "firstSeen": "2026-12-02T12:29:16.225Z",
       "discoveredAt": "2026-12-02T13:24:56.794Z",
-      "daysListed": 2,
+      "daysListed": 3,
       "relistCount": 0,
       "relisted": false
     },
@@ -6761,7 +6791,7 @@
       "country": "FR",
       "firstSeen": "2026-12-01T13:04:40.535Z",
       "discoveredAt": "2026-12-01T13:24:44.710Z",
-      "daysListed": 3,
+      "daysListed": 4,
       "relistCount": 0,
       "relisted": false
     },
@@ -7095,7 +7125,7 @@
       "daysListed": 42,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616790",
@@ -7118,7 +7148,7 @@
       "daysListed": 3,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-CDPROJEKTRED-744000164502039",
@@ -8058,7 +8088,7 @@
       "daysListed": 31,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615997",
@@ -8082,7 +8112,7 @@
       "daysListed": 73,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616730",
@@ -8106,7 +8136,7 @@
       "daysListed": 9,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616832",
@@ -8130,7 +8160,7 @@
       "daysListed": 5,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-CDPROJEKTRED-744000164248090",
@@ -8788,7 +8818,7 @@
       "country": "PL",
       "firstSeen": "2026-09-29T13:04:32.229Z",
       "discoveredAt": "2026-09-29T13:25:21.373Z",
-      "daysListed": 66,
+      "daysListed": 67,
       "relistCount": 1,
       "relisted": true
     },
@@ -8814,6 +8844,29 @@
       "firstSeen": "2026-11-27T13:37:03.234Z",
       "discoveredAt": "2026-11-27T14:25:15.092Z",
       "daysListed": 7,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-sega-JR100235",
+      "title": "Senior HR Business Partner",
+      "studio": "Sega",
+      "discipline": "People & Ops",
+      "workType": "Unknown",
+      "location": "London, W4 5AN",
+      "region": "Europe",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-27T13:22:23.271Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/London-W4-5AN/Senior-HR-Business-Partner_JR100235",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-11-27T08:22:29.870Z",
+      "discoveredAt": "2026-11-27T08:24:31.013Z",
+      "daysListed": 8,
       "relistCount": 0,
       "relisted": false
     },
@@ -9936,7 +9989,7 @@
       "daysListed": 18,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616815",
@@ -9963,7 +10016,7 @@
       "daysListed": 8,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616140",
@@ -9987,7 +10040,7 @@
       "daysListed": 158,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616744",
@@ -10011,7 +10064,7 @@
       "daysListed": 9,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-2k-7761716003",
@@ -11170,6 +11223,29 @@
       "relisted": false
     },
     {
+      "id": "wd-lightspeed-R108419",
+      "title": "游戏UE DS开发工程师",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Japan-Tokyo-Atago Mori Tower",
+      "region": "Asia-Pacific",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-25T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/UE-DS_R108419",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-11-25T12:21:11.569Z",
+      "discoveredAt": "2026-11-25T12:24:19.170Z",
+      "daysListed": 10,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "sr-Ubisoft2-744000163678909",
       "title": "Senior Engine Programmer [Snowdrop]",
       "studio": "Massive Entertainment",
@@ -11190,7 +11266,7 @@
       "country": "SE",
       "firstSeen": "2026-11-25T12:52:28.707Z",
       "discoveredAt": "2026-11-25T13:26:05.023Z",
-      "daysListed": 9,
+      "daysListed": 10,
       "relistCount": 0,
       "relisted": false
     },
@@ -11213,29 +11289,6 @@
       "country": "SE",
       "firstSeen": "2026-11-25T12:48:46.719Z",
       "discoveredAt": "2026-11-25T13:26:05.023Z",
-      "daysListed": 9,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108419",
-      "title": "游戏UE DS开发工程师",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Japan-Tokyo-Atago Mori Tower",
-      "region": "Asia-Pacific",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-25T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/UE-DS_R108419",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-11-25T12:21:11.569Z",
-      "discoveredAt": "2026-11-25T12:24:19.170Z",
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false
@@ -11382,7 +11435,7 @@
       "daysListed": 22,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616439",
@@ -11405,7 +11458,7 @@
       "daysListed": 9,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616819",
@@ -11428,7 +11481,7 @@
       "daysListed": 9,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616670",
@@ -11452,7 +11505,7 @@
       "daysListed": 9,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616773",
@@ -11476,7 +11529,7 @@
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616769",
@@ -11499,7 +11552,7 @@
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616777",
@@ -11523,7 +11576,7 @@
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616594",
@@ -11549,7 +11602,7 @@
       "daysListed": 81,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616590",
@@ -11575,7 +11628,7 @@
       "daysListed": 81,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-Ubisoft2-744000163634689",
@@ -11709,7 +11762,7 @@
       "country": "IN",
       "firstSeen": "2026-02-03T13:01:51.163Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 304,
+      "daysListed": 305,
       "relistCount": 1,
       "relisted": true
     },
@@ -12776,7 +12829,7 @@
       "_src": "Agave Games",
       "firstSeen": "2026-11-24T12:53:56.826Z",
       "discoveredAt": "2026-11-24T13:25:06.194Z",
-      "daysListed": 10,
+      "daysListed": 11,
       "relistCount": 0,
       "relisted": false
     },
@@ -12804,7 +12857,7 @@
       "country": "UA",
       "firstSeen": "2026-11-24T12:45:56.000Z",
       "discoveredAt": "2026-11-24T13:07:56.564Z",
-      "daysListed": 10,
+      "daysListed": 11,
       "relistCount": 0,
       "relisted": false
     },
@@ -13138,7 +13191,7 @@
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616833",
@@ -13162,7 +13215,7 @@
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616772",
@@ -13186,7 +13239,7 @@
       "daysListed": 10,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616447",
@@ -13209,7 +13262,7 @@
       "daysListed": 105,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-tripledotstudios-5037157101",
@@ -13512,52 +13565,6 @@
       "country": "US",
       "firstSeen": "2026-11-24T00:00:00.000Z",
       "discoveredAt": "2026-11-24T23:25:00.156Z",
-      "daysListed": 11,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R028384",
-      "title": "Blizzard 2027 Summer Internships - Animation",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Animation",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-24T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation_R028384",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-11-24T00:00:00.000Z",
-      "discoveredAt": "2026-11-24T23:25:00.156Z",
-      "daysListed": 11,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R028381",
-      "title": "Blizzard 2027 Summer Internships - Environment Art",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-24T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Environment-Art_R028381",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-11-24T00:00:00.000Z",
-      "discoveredAt": "2026-11-25T01:25:07.329Z",
       "daysListed": 11,
       "relistCount": 0,
       "relisted": false
@@ -14103,7 +14110,7 @@
       "country": "IE",
       "firstSeen": "2026-11-23T12:57:39.000Z",
       "discoveredAt": "2026-11-23T13:14:48.030Z",
-      "daysListed": 11,
+      "daysListed": 12,
       "relistCount": 0,
       "relisted": false
     },
@@ -14364,7 +14371,7 @@
       "daysListed": 66,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616596",
@@ -14389,7 +14396,7 @@
       "daysListed": 71,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616598",
@@ -14414,7 +14421,7 @@
       "daysListed": 71,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616160",
@@ -14438,7 +14445,7 @@
       "daysListed": 136,
       "relistCount": 3,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616616",
@@ -14462,7 +14469,7 @@
       "daysListed": 11,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616722",
@@ -14485,7 +14492,7 @@
       "daysListed": 15,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "lever-xsolla-38aaf40e-6bf6-4bc6-8aaf-454a07229710",
@@ -15389,7 +15396,7 @@
       "country": "RS",
       "firstSeen": "2026-11-20T13:19:02.000Z",
       "discoveredAt": "2026-11-20T13:25:11.015Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -15415,7 +15422,7 @@
       "country": "GB",
       "firstSeen": "2026-11-20T13:02:52.000Z",
       "discoveredAt": "2026-11-20T13:14:54.683Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -15443,7 +15450,7 @@
       "country": "TR",
       "firstSeen": "2026-11-20T12:46:28.542Z",
       "discoveredAt": "2026-11-23T10:24:57.695Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -15470,7 +15477,7 @@
       "country": "PL",
       "firstSeen": "2026-11-20T12:41:34.055Z",
       "discoveredAt": "2026-11-20T13:14:54.683Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -16531,7 +16538,7 @@
       "country": "TR",
       "firstSeen": "2026-04-28T13:06:32.899Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 220,
+      "daysListed": 221,
       "relistCount": 2,
       "relisted": true
     },
@@ -16589,6 +16596,51 @@
       "relisted": true
     },
     {
+      "id": "wd-sega-JR100234",
+      "title": "Advanced Software Engineer (Speculative Application)",
+      "studio": "Sega",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Unlisted",
+      "region": "Other",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-19T13:22:23.271Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Advanced-Software-Engineer--Speculative-Application-_JR100234",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "firstSeen": "2026-11-19T12:22:20.814Z",
+      "discoveredAt": "2026-11-19T12:24:53.205Z",
+      "daysListed": 16,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-sega-JR100232",
+      "title": "IT Helpdesk Engineer - 12 Month FTC",
+      "studio": "Sega",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Horsham, RH12 1JW",
+      "region": "Europe",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-19T13:22:23.271Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Horsham-RH12-1JW/IT-Helpdesk-Engineer_JR100232",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-11-16T15:23:57.373Z",
+      "discoveredAt": "2026-11-16T15:26:27.273Z",
+      "daysListed": 18,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "wd-lightspeed-R108380",
       "title": "Mechanical Engineering Intern",
       "studio": "LightSpeed Studios",
@@ -16599,7 +16651,7 @@
       "seniority": "Entry",
       "salary": "$80K–$125K",
       "yoe": null,
-      "postedAt": "2026-11-19T12:20:31.195Z",
+      "postedAt": "2026-11-19T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -16622,7 +16674,7 @@
       "seniority": "Mid",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-19T12:20:31.195Z",
+      "postedAt": "2026-11-19T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/-Senior-Animator_R108155",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -16849,7 +16901,7 @@
       "daysListed": 29,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616344",
@@ -16872,7 +16924,7 @@
       "daysListed": 128,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616748",
@@ -16896,7 +16948,7 @@
       "daysListed": 16,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "ashby-voodoo-87ee72b6-7d8b-472b-90e9-30cdb3d131b2",
@@ -18814,7 +18866,7 @@
       "daysListed": 16,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616709",
@@ -18837,7 +18889,7 @@
       "daysListed": 16,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616330",
@@ -18861,7 +18913,7 @@
       "daysListed": 121,
       "relistCount": 3,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616386",
@@ -18884,7 +18936,7 @@
       "daysListed": 105,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-Gameloft-744000162246709",
@@ -19161,29 +19213,6 @@
       "relisted": false
     },
     {
-      "id": "ph-wbgames-R000109989",
-      "title": "Artiste de contenu avancé.e/ Advanced Content Artist",
-      "tech": [],
-      "studio": "Warner Bros. Games",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Montreal, Quebec, Canada",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-18T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Montreal-888-boul-De-Maisonneuve-Est/Artiste-avance--contenu---Advanced-Artist--Content_R000109989-2",
-      "parent": "Warner Bros. Games",
-      "_src": "Warner Bros. Games",
-      "country": "CA",
-      "firstSeen": "2026-11-18T00:00:00.000Z",
-      "discoveredAt": "2026-11-18T18:25:46.512Z",
-      "daysListed": 17,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-wbgames-R000109988",
       "title": "Artiste de niveau avancé.e / Advanced Level Artist",
       "tech": [],
@@ -19202,6 +19231,29 @@
       "country": "CA",
       "firstSeen": "2026-11-18T00:00:00.000Z",
       "discoveredAt": "2026-11-18T17:23:48.755Z",
+      "daysListed": 17,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-wbgames-R000109989",
+      "title": "Artiste de contenu avancé.e/ Advanced Content Artist",
+      "tech": [],
+      "studio": "Warner Bros. Games",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "Montreal, Quebec, Canada",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-18T00:00:00.000+0000",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Montreal-888-boul-De-Maisonneuve-Est/Artiste-avance--contenu---Advanced-Artist--Content_R000109989-2",
+      "parent": "Warner Bros. Games",
+      "_src": "Warner Bros. Games",
+      "country": "CA",
+      "firstSeen": "2026-11-18T00:00:00.000Z",
+      "discoveredAt": "2026-11-18T18:25:46.512Z",
       "daysListed": 17,
       "relistCount": 0,
       "relisted": false
@@ -19898,7 +19950,7 @@
       "country": "BR",
       "firstSeen": "2026-11-17T13:14:36.000Z",
       "discoveredAt": "2026-11-17T13:25:17.506Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -19926,7 +19978,7 @@
       "country": "BR",
       "firstSeen": "2026-11-17T13:14:19.000Z",
       "discoveredAt": "2026-11-17T13:25:17.506Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -19950,7 +20002,7 @@
       "country": "DE",
       "firstSeen": "2026-11-17T12:30:16.000Z",
       "discoveredAt": "2026-11-17T13:25:17.506Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -20131,7 +20183,7 @@
       "daysListed": 24,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616662",
@@ -20155,7 +20207,7 @@
       "daysListed": 33,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2514972",
@@ -20179,7 +20231,7 @@
       "daysListed": 110,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-riotgames-8351150",
@@ -21481,6 +21533,52 @@
       "relisted": false
     },
     {
+      "id": "wd-sega-JR100219",
+      "title": "UI/UX Designer",
+      "studio": "Sega",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Greater London, E15 2GW",
+      "region": "Europe",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-16T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Greater-London-E15-2GW/UI-UX-Designer_JR100219-1",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-10-14T12:22:40.432Z",
+      "discoveredAt": "2026-10-14T12:24:57.781Z",
+      "daysListed": 52,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
+      "id": "wd-sega-JR100220",
+      "title": "Senior UI/UX Designer",
+      "studio": "Sega",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Greater London, E15 2GW",
+      "region": "Europe",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-16T13:22:23.273Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Greater-London-E15-2GW/Senior-UI-UX-Designer_JR100220",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-10-14T12:22:40.432Z",
+      "discoveredAt": "2026-10-14T12:24:57.781Z",
+      "daysListed": 52,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
       "id": "gh-wargamingen-8392554",
       "title": "L&D Business Partner ",
       "tech": [],
@@ -21720,6 +21818,29 @@
       "yoe": null,
       "postedAt": "2026-11-16T00:00:00.000+0000",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-11-16T00:00:00.000Z",
+      "discoveredAt": "2026-11-16T19:25:42.742Z",
+      "daysListed": 19,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028347",
+      "title": "Blizzard 2027 Summer Internships - Applied Science (PhD)",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-16T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Applied-Science_R028347",
       "parent": "Blizzard Entertainment",
       "_src": "Blizzard Entertainment",
       "country": "US",
@@ -22806,7 +22927,7 @@
       "daysListed": 114,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616695",
@@ -22830,7 +22951,7 @@
       "daysListed": 21,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616655",
@@ -22853,7 +22974,7 @@
       "daysListed": 37,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615956",
@@ -22877,7 +22998,7 @@
       "daysListed": 93,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "lever-kolibrigames-4c89c943-4a3a-4948-a483-84f3ea461bee",
@@ -23127,29 +23248,6 @@
       "relisted": false
     },
     {
-      "id": "ph-wbgames-R000106329",
-      "title": "Senior Designer, Gameplay",
-      "tech": [],
-      "studio": "Warner Bros. Games",
-      "discipline": "Design",
-      "workType": "Unknown",
-      "location": "Salt Lake City, Utah, United States of America",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-13T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Senior-Designer--Gameplay_R000106329",
-      "parent": "Warner Bros. Games",
-      "_src": "Warner Bros. Games",
-      "country": "US",
-      "firstSeen": "2026-06-15T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T02:22:37.294Z",
-      "daysListed": 173,
-      "relistCount": 3,
-      "relisted": true
-    },
-    {
       "id": "ph-wbgames-R000108894",
       "title": "Advanced Designer, Narrative",
       "tech": [],
@@ -23170,6 +23268,29 @@
       "discoveredAt": "2026-09-17T18:02:36.668Z",
       "daysListed": 79,
       "relistCount": 2,
+      "relisted": true
+    },
+    {
+      "id": "ph-wbgames-R000106329",
+      "title": "Senior Designer, Gameplay",
+      "tech": [],
+      "studio": "Warner Bros. Games",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Salt Lake City, Utah, United States of America",
+      "region": "North America",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-13T00:00:00.000+0000",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Senior-Designer--Gameplay_R000106329",
+      "parent": "Warner Bros. Games",
+      "_src": "Warner Bros. Games",
+      "country": "US",
+      "firstSeen": "2026-06-15T00:00:00.000Z",
+      "discoveredAt": "2026-07-07T02:22:37.294Z",
+      "daysListed": 173,
+      "relistCount": 3,
       "relisted": true
     },
     {
@@ -24405,6 +24526,30 @@
       "relisted": false
     },
     {
+      "id": "wd-lightspeed-R108154",
+      "title": "Senior Technical Artist",
+      "studio": "LightSpeed Studios",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Senior",
+      "salary": "$98K–$232K",
+      "yoe": null,
+      "postedAt": "2026-11-12T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-California-Irvine/Senior-Technical-Artist_R108154",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [
+        "Technical Art"
+      ],
+      "firstSeen": "2026-09-29T04:20:57.117Z",
+      "discoveredAt": "2026-09-29T04:25:22.168Z",
+      "daysListed": 67,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
       "id": "lever-asobostudio-0d974a61-b748-40fb-9a17-22a94475bad5",
       "title": "Technicien Motion Capture H/F",
       "empType": "Full-time",
@@ -24430,33 +24575,9 @@
       "country": "FR",
       "firstSeen": "2026-11-12T13:14:18.643Z",
       "discoveredAt": "2026-11-12T13:25:35.732Z",
-      "daysListed": 22,
+      "daysListed": 23,
       "relistCount": 0,
       "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108154",
-      "title": "Senior Technical Artist",
-      "studio": "LightSpeed Studios",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Senior",
-      "salary": "$98K–$232K",
-      "yoe": null,
-      "postedAt": "2026-11-12T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-California-Irvine/Senior-Technical-Artist_R108154",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [
-        "Technical Art"
-      ],
-      "firstSeen": "2026-09-29T04:20:57.117Z",
-      "discoveredAt": "2026-09-29T04:25:22.168Z",
-      "daysListed": 67,
-      "relistCount": 1,
-      "relisted": true
     },
     {
       "id": "gh-scopely-5479311008",
@@ -24530,7 +24651,7 @@
       "daysListed": 22,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616690",
@@ -24554,7 +24675,7 @@
       "daysListed": 22,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "keka-lightfury-21860",
@@ -24731,29 +24852,6 @@
       "country": "US",
       "firstSeen": "2026-11-12T00:47:31.000Z",
       "discoveredAt": "2026-11-12T01:24:53.543Z",
-      "daysListed": 23,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R028355",
-      "title": "Employee Relations Specialist (6-month FTC)",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "People & Ops",
-      "workType": "Unknown",
-      "location": "London, United Kingdom",
-      "region": "Europe",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-12T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/London---King---Ampersand/Employee-Relations-Specialist--6-month-FTC-_R028355-1",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "GB",
-      "firstSeen": "2026-11-12T00:00:00.000Z",
-      "discoveredAt": "2026-11-12T19:25:29.420Z",
       "daysListed": 23,
       "relistCount": 0,
       "relisted": false
@@ -25413,7 +25511,7 @@
       "_src": "Playrix",
       "firstSeen": "2026-06-22T13:22:01.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 165,
+      "daysListed": 166,
       "relistCount": 4,
       "relisted": true
     },
@@ -25439,7 +25537,7 @@
       "country": "FI",
       "firstSeen": "2026-11-11T12:56:39.776Z",
       "discoveredAt": "2026-11-11T13:25:33.863Z",
-      "daysListed": 23,
+      "daysListed": 24,
       "relistCount": 0,
       "relisted": false
     },
@@ -25466,7 +25564,7 @@
       "_src": "HyperHug",
       "firstSeen": "2026-11-11T12:32:59.676Z",
       "discoveredAt": "2026-11-11T13:25:33.863Z",
-      "daysListed": 23,
+      "daysListed": 24,
       "relistCount": 0,
       "relisted": false
     },
@@ -25510,7 +25608,7 @@
       "_src": "Playrix",
       "firstSeen": "2026-10-27T13:02:28.637Z",
       "discoveredAt": "2026-10-27T13:02:28.637Z",
-      "daysListed": 38,
+      "daysListed": 39,
       "relistCount": 0,
       "relisted": false
     },
@@ -25667,7 +25765,7 @@
       "daysListed": 23,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616576",
@@ -25691,7 +25789,7 @@
       "daysListed": 23,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616613",
@@ -25715,7 +25813,7 @@
       "daysListed": 54,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-sonyinteractiveentertainmentglobal-6255082004",
@@ -25925,29 +26023,6 @@
       "daysListed": 88,
       "relistCount": 1,
       "relisted": true
-    },
-    {
-      "id": "ph-blizzard-R028354",
-      "title": "Commercial & Privacy Paralegal | 12 month FTC",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "People & Ops",
-      "workType": "Unknown",
-      "location": "London, United Kingdom",
-      "region": "Europe",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-11T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/London---King---Ampersand/Commercial---Privacy-Paralegal---12-month-FTC_R028354-1",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "GB",
-      "firstSeen": "2026-11-11T00:00:00.000Z",
-      "discoveredAt": "2026-11-11T13:25:33.863Z",
-      "daysListed": 24,
-      "relistCount": 0,
-      "relisted": false
     },
     {
       "id": "ph-blizzard-R028354",
@@ -26883,6 +26958,31 @@
       "relisted": false
     },
     {
+      "id": "wd-lightspeed-R108341",
+      "title": "Technical Director",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "US-California-Irvine",
+      "region": "North America",
+      "seniority": "Director+",
+      "salary": "$169K–$347K",
+      "yoe": 10,
+      "postedAt": "2026-11-10T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-California-Irvine/Technical-Director_R108341",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [
+        "Technical Art"
+      ],
+      "country": "US",
+      "firstSeen": "2026-11-11T02:20:58.493Z",
+      "discoveredAt": "2026-11-11T02:25:07.904Z",
+      "daysListed": 24,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "ashby-rocketsciencegg-0dad3f7e-d06e-45c3-94d5-9aa62fd285cf",
       "title": "Business Development Manager (Mid level) - Albany, NY",
       "tech": [],
@@ -26924,7 +27024,7 @@
       "country": "US",
       "firstSeen": "2026-11-10T13:01:28.117Z",
       "discoveredAt": "2026-11-10T13:12:27.113Z",
-      "daysListed": 24,
+      "daysListed": 25,
       "relistCount": 0,
       "relisted": false
     },
@@ -26951,7 +27051,7 @@
       "_src": "Fanatee",
       "firstSeen": "2026-11-10T12:44:48.350Z",
       "discoveredAt": "2026-11-24T18:24:32.390Z",
-      "daysListed": 24,
+      "daysListed": 25,
       "relistCount": 0,
       "relisted": false
     },
@@ -26974,32 +27074,7 @@
       "_src": "Xsolla",
       "firstSeen": "2026-11-10T12:32:52.749Z",
       "discoveredAt": "2026-11-10T13:12:27.113Z",
-      "daysListed": 24,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108341",
-      "title": "Technical Director",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "US-California-Irvine",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$169K–$347K",
-      "yoe": 10,
-      "postedAt": "2026-11-10T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-California-Irvine/Technical-Director_R108341",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [
-        "Technical Art"
-      ],
-      "country": "US",
-      "firstSeen": "2026-11-11T02:20:58.493Z",
-      "discoveredAt": "2026-11-11T02:25:07.904Z",
-      "daysListed": 24,
+      "daysListed": 25,
       "relistCount": 0,
       "relisted": false
     },
@@ -27100,7 +27175,7 @@
       "daysListed": 157,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-Ubisoft2-744000160823759",
@@ -28021,7 +28096,7 @@
       "_src": "Playrix",
       "firstSeen": "2026-09-24T13:23:32.476Z",
       "discoveredAt": "2026-09-24T13:23:32.476Z",
-      "daysListed": 71,
+      "daysListed": 72,
       "relistCount": 1,
       "relisted": true
     },
@@ -28512,7 +28587,7 @@
       "country": "PL",
       "firstSeen": "2026-11-09T12:36:51.000Z",
       "discoveredAt": "2026-11-09T13:24:56.439Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -28642,7 +28717,7 @@
       "daysListed": 25,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-Gameloft-744000160547109",
@@ -28807,7 +28882,7 @@
       "country": "ES",
       "firstSeen": "2026-11-08T12:43:47.000Z",
       "discoveredAt": "2026-11-08T13:23:52.430Z",
-      "daysListed": 26,
+      "daysListed": 27,
       "relistCount": 0,
       "relisted": false
     },
@@ -29460,6 +29535,167 @@
       "relisted": false
     },
     {
+      "id": "wd-sega-JR100230",
+      "title": "Associate Community Manager",
+      "studio": "Sega",
+      "discipline": "Marketing",
+      "workType": "Unknown",
+      "location": "Horsham, RH12 1JW",
+      "region": "Europe",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Horsham-RH12-1JW/Associate-Community-Manager_JR100230",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-11-05T15:22:30.739Z",
+      "discoveredAt": "2026-11-05T15:24:18.450Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R108332",
+      "title": "シニアエフェクトアーティスト｜Senior Effect Artist",
+      "studio": "LightSpeed Studios",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/-Senior-Effect-Artist_R108332",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "firstSeen": "2026-11-06T10:21:27.249Z",
+      "discoveredAt": "2026-11-06T10:25:38.092Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R108349",
+      "title": "AI应用开发工程师｜AI Application Development Engineer",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Japan-Tokyo-Atago Mori Tower",
+      "region": "Asia-Pacific",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/AI-AI-Application-Development-Engineer_R108349",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-11-06T06:21:02.953Z",
+      "discoveredAt": "2026-11-06T06:25:19.532Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R108351",
+      "title": "Engine Engineer",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/Engine-Engineer_R108351",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "firstSeen": "2026-11-06T06:21:02.953Z",
+      "discoveredAt": "2026-11-06T06:25:19.532Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R108352",
+      "title": "NLP Research Intern",
+      "studio": "LightSpeed Studios",
+      "discipline": "Data & Analytics",
+      "workType": "Unknown",
+      "location": "Japan-Tokyo-Atago Mori Tower",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/NLP-Research-Intern_R108352",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-11-06T06:21:02.953Z",
+      "discoveredAt": "2026-11-06T06:25:19.532Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R108356",
+      "title": "Project Management Intern",
+      "studio": "LightSpeed Studios",
+      "discipline": "Production",
+      "workType": "Unknown",
+      "location": "New Zealand-Auckland",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Project-Management-Intern_R108356",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "NZ",
+      "firstSeen": "2026-11-06T05:21:15.847Z",
+      "discoveredAt": "2026-11-06T05:25:43.175Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R108355",
+      "title": "Unreal Engine Programmer Intern",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "New Zealand-Auckland",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-06T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Unreal-Engine-Programmer-Intern_R108355",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [
+        "Unreal"
+      ],
+      "country": "NZ",
+      "firstSeen": "2026-11-06T05:21:15.847Z",
+      "discoveredAt": "2026-11-06T05:25:43.175Z",
+      "daysListed": 29,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "sr-Ubisoft2-744000160198286",
       "title": "Senior Network Administrator",
       "studio": "Ubisoft (HQ)",
@@ -29478,7 +29714,7 @@
       "country": "FR",
       "firstSeen": "2026-11-06T13:17:17.063Z",
       "discoveredAt": "2026-11-06T14:24:55.181Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -29504,7 +29740,7 @@
       "country": "SG",
       "firstSeen": "2026-11-06T12:31:09.000Z",
       "discoveredAt": "2026-11-06T13:24:58.578Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -29528,7 +29764,7 @@
       "country": "AU",
       "firstSeen": "2026-11-06T12:24:36.000Z",
       "discoveredAt": "2026-11-06T13:24:58.578Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -29556,144 +29792,6 @@
       "daysListed": 142,
       "relistCount": 1,
       "relisted": true
-    },
-    {
-      "id": "wd-lightspeed-R108332",
-      "title": "シニアエフェクトアーティスト｜Senior Effect Artist",
-      "studio": "LightSpeed Studios",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-06T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/-Senior-Effect-Artist_R108332",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "firstSeen": "2026-11-06T10:21:27.249Z",
-      "discoveredAt": "2026-11-06T10:25:38.092Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108349",
-      "title": "AI应用开发工程师｜AI Application Development Engineer",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "Japan-Tokyo-Atago Mori Tower",
-      "region": "Asia-Pacific",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-06T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/AI-AI-Application-Development-Engineer_R108349",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-11-06T06:21:02.953Z",
-      "discoveredAt": "2026-11-06T06:25:19.532Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108351",
-      "title": "Engine Engineer",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-06T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/Engine-Engineer_R108351",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "firstSeen": "2026-11-06T06:21:02.953Z",
-      "discoveredAt": "2026-11-06T06:25:19.532Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108352",
-      "title": "NLP Research Intern",
-      "studio": "LightSpeed Studios",
-      "discipline": "Data & Analytics",
-      "workType": "Unknown",
-      "location": "Japan-Tokyo-Atago Mori Tower",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-06T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Atago-Mori-Tower/NLP-Research-Intern_R108352",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-11-06T06:21:02.953Z",
-      "discoveredAt": "2026-11-06T06:25:19.532Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108356",
-      "title": "Project Management Intern",
-      "studio": "LightSpeed Studios",
-      "discipline": "Production",
-      "workType": "Unknown",
-      "location": "New Zealand-Auckland",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-06T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Project-Management-Intern_R108356",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "NZ",
-      "firstSeen": "2026-11-06T05:21:15.847Z",
-      "discoveredAt": "2026-11-06T05:25:43.175Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108355",
-      "title": "Unreal Engine Programmer Intern",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "New Zealand-Auckland",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-06T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Unreal-Engine-Programmer-Intern_R108355",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [
-        "Unreal"
-      ],
-      "country": "NZ",
-      "firstSeen": "2026-11-06T05:21:15.847Z",
-      "discoveredAt": "2026-11-06T05:25:43.175Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
     },
     {
       "id": "gh-riotgames-8351154",
@@ -29841,7 +29939,7 @@
       "daysListed": 28,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616754",
@@ -29865,7 +29963,7 @@
       "daysListed": 29,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "sr-Ubisoft2-744000160147039",
@@ -30705,6 +30803,29 @@
       "relisted": false
     },
     {
+      "id": "wd-lightspeed-R108344",
+      "title": "Research Intern, Large Language Models",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "New Zealand-Auckland",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-05T13:21:04.950Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Research-Intern--Large-Language-Models_R108344",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "NZ",
+      "firstSeen": "2026-11-05T08:20:55.719Z",
+      "discoveredAt": "2026-11-05T08:25:12.607Z",
+      "daysListed": 30,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "hibob-torporgames-38afbb11-722e-437c-81a4-f8823ab3c94d",
       "title": "QA Lead - The Conformist (M/F/D)",
       "tech": [],
@@ -30723,7 +30844,7 @@
       "country": "DE",
       "firstSeen": "2026-11-05T12:57:04.463Z",
       "discoveredAt": "2026-11-05T13:25:19.202Z",
-      "daysListed": 29,
+      "daysListed": 30,
       "relistCount": 0,
       "relisted": false
     },
@@ -30748,29 +30869,6 @@
       "country": "DE",
       "firstSeen": "2026-11-05T12:47:14.734Z",
       "discoveredAt": "2026-11-05T13:25:19.202Z",
-      "daysListed": 29,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R108344",
-      "title": "Research Intern, Large Language Models",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "New Zealand-Auckland",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-05T12:20:31.195Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Research-Intern--Large-Language-Models_R108344",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "NZ",
-      "firstSeen": "2026-11-05T08:20:55.719Z",
-      "discoveredAt": "2026-11-05T08:25:12.607Z",
       "daysListed": 30,
       "relistCount": 0,
       "relisted": false
@@ -30918,7 +31016,7 @@
       "daysListed": 70,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616530",
@@ -30944,7 +31042,7 @@
       "daysListed": 29,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616691",
@@ -30968,7 +31066,7 @@
       "daysListed": 38,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-riotgames-8351148",
@@ -32156,439 +32254,117 @@
       "relisted": false
     },
     {
-      "id": "sr-PeopleCanFly-744000159623829",
-      "title": "Senior AI Designer",
-      "studio": "People Can Fly",
-      "discipline": "Design",
-      "workType": "Remote",
-      "location": "Warszawa, Poland",
+      "id": "wd-sega-JR100228",
+      "title": "Executive Producer",
+      "studio": "Sega",
+      "discipline": "Production",
+      "workType": "Unknown",
+      "location": "Horsham, RH12 1JW",
+      "region": "Europe",
+      "seniority": "Director+",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Horsham-RH12-1JW/Executive-Producer_JR100228",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-11-04T08:22:44.894Z",
+      "discoveredAt": "2026-11-04T08:25:10.506Z",
+      "daysListed": 31,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-sega-JR100193",
+      "title": "Senior Software Engineer (Match AI & Simulation)",
+      "studio": "Sega",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Greater London, E15 2GW",
       "region": "Europe",
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:50:52.766Z",
-      "url": "https://jobs.smartrecruiters.com/PeopleCanFly/744000159623829",
-      "parent": "People Can Fly",
-      "_src": "People Can Fly",
+      "postedAt": "2026-11-04T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Greater-London-E15-2GW/Senior-Software-Engineer--Match-AI---Simulation-_JR100193",
+      "parent": "Sega",
+      "_src": "Sega",
       "tech": [],
-      "country": "PL",
-      "firstSeen": "2026-11-04T12:50:52.766Z",
-      "discoveredAt": "2026-11-04T13:24:51.048Z",
-      "daysListed": 30,
+      "country": "GB",
+      "firstSeen": "2026-09-02T07:22:51.545Z",
+      "discoveredAt": "2026-09-02T07:25:40.946Z",
+      "daysListed": 94,
       "relistCount": 0,
       "relisted": false
     },
     {
-      "id": "wd-lightspeed-R107830",
-      "title": "Senior Researcher, Speech Synthesis and Multimodal LLM｜高级研究员 - 语音合成与多模态大模型",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Japan-Tokyo-Business Tower",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/Senior-Researcher--Speech-Synthesis-and-Multimodal-LLM----_R107830-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-07-22T05:19:58.675Z",
-      "discoveredAt": "2026-07-22T05:23:23.436Z",
-      "daysListed": 136,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107833",
-      "title": "Senior Researcher, Speech Synthesis and Multimodal LLM｜高级研究员 - 语音合成与多模态大模型",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "S.Korea-Seoul",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/SKorea-Seoul/Senior-Researcher--Speech-Synthesis-and-Multimodal-LLM----_R107833",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "KR",
-      "firstSeen": "2026-07-22T05:19:58.675Z",
-      "discoveredAt": "2026-07-22T05:23:23.436Z",
-      "daysListed": 136,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107813",
-      "title": "Senior Researcher, Multi-Modality",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Researcher--Multi-Modality_R107813",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-07-17T06:19:54.021Z",
-      "discoveredAt": "2026-07-17T06:23:53.773Z",
-      "daysListed": 141,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107812",
-      "title": "Video Generation Content Understanding and Feedback Researcher",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Video-Generation-Content-Understanding-and-Feedback-Researcher_R107812-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-07-17T06:19:54.021Z",
-      "discoveredAt": "2026-07-17T06:23:53.773Z",
-      "daysListed": 141,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107811",
-      "title": "Controllable Video Generation Researcher",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Controllable-Video-Generation-Researcher_R107811",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-07-17T06:19:54.021Z",
-      "discoveredAt": "2026-07-17T06:23:53.773Z",
-      "daysListed": 141,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107808",
-      "title": "Senior Researcher, Large Language Models",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Researcher--Large-Language-Models_R107808",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-07-17T06:19:54.021Z",
-      "discoveredAt": "2026-07-17T06:23:53.773Z",
-      "daysListed": 141,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107809",
-      "title": "Senior Researcher, Speech Synthesis and Multimodal LLM",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Researcher--Speech-Synthesis-and-Multimodal-LLM_R107809",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-07-17T06:19:54.021Z",
-      "discoveredAt": "2026-07-17T06:23:53.773Z",
-      "daysListed": 141,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R104908",
-      "title": "Speech Synthesis Intern",
-      "studio": "LightSpeed Studios",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Speech-Synthesis-Intern_R104908-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-06-14T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 174,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107518",
-      "title": "Game Research & Development Intern, Engine Research",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "Australia-New South Wales-Sydney",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Australia-New-South-Wales-Sydney/Game-Research---Development-Intern--Engine-Research_R107518",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "AU",
-      "firstSeen": "2026-06-04T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 184,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107485",
-      "title": "Game Engineer (Intern)",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "Japan-Tokyo-Business Tower",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/Game-Engineer--Intern-_R107485",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-05-19T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 200,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107266",
-      "title": "背景アーティストインターン｜Environment Artist Intern",
-      "studio": "LightSpeed Studios",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Japan-Osaka",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/-Environment-Artist-Intern_R107266",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R107229",
-      "title": "テクニカルアーティスト｜Technical Artist",
-      "studio": "LightSpeed Studios",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [
-        "Technical Art"
-      ],
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R105955",
-      "title": "シニアレベルデザイナー｜Senior Level Designer",
-      "studio": "LightSpeed Studios",
+      "id": "wd-sega-JR100103",
+      "title": "Franchise Design Director",
+      "studio": "Sega",
       "discipline": "Design",
       "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
+      "location": "Horsham, RH12 1JW",
+      "region": "Europe",
+      "seniority": "Director+",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Horsham-RH12-1JW/Franchise-Design-Director_JR100103-1",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-08-07T13:22:42.143Z",
+      "discoveredAt": "2026-08-07T13:25:32.990Z",
+      "daysListed": 120,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-sega-JR100048",
+      "title": "Head of UI/UX",
+      "studio": "Sega",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Horsham, RH12 1JW",
+      "region": "Europe",
+      "seniority": "Director+",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Horsham-RH12-1JW/Head-of-UI-UX_JR100048",
+      "parent": "Sega",
+      "_src": "Sega",
+      "tech": [],
+      "country": "GB",
+      "firstSeen": "2026-05-07T16:22:42.965Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 211,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
+      "id": "wd-sega-JR100144",
+      "title": "Senior Producer (Design)",
+      "studio": "Sega",
+      "discipline": "Production",
+      "workType": "Unknown",
+      "location": "Greater London, E15 2GW",
+      "region": "Europe",
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Game-Level-Design_R105955-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
+      "postedAt": "2026-11-04T13:22:23.274Z",
+      "url": "https://sega.wd3.myworkdayjobs.com/en-US/SEGA_Careers/job/Greater-London-E15-2GW/Senior-Producer--Design-_JR100144",
+      "parent": "Sega",
+      "_src": "Sega",
       "tech": [],
-      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "country": "GB",
+      "firstSeen": "2026-06-22T13:20:44.812Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R104655",
-      "title": "テストおよび品質管理エンジニア｜Associate Quality Assurance Tester",
-      "studio": "LightSpeed Studios",
-      "discipline": "QA",
-      "workType": "Unknown",
-      "location": "Japan-Tokyo-Business Tower",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Associate-Quality-Assurance-Tester_R104655-1",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "JP",
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R106470",
-      "title": "Game Backend Development Intern",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "New Zealand-Auckland",
-      "region": "Asia-Pacific",
-      "seniority": "Entry",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Game-Backend-Development-Intern_R106470",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "NZ",
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R104366",
-      "title": "フロントエンドエンジニア｜Frontend Engineer",
-      "studio": "LightSpeed Studios",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/_R104366-3",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R106420",
-      "title": "Generative AI Researcher (3D, Video, and Agentic Intelligence)",
-      "studio": "LightSpeed Studios",
-      "discipline": "Data & Analytics",
-      "workType": "Unknown",
-      "location": "Singapore-CapitaSky",
-      "region": "Asia-Pacific",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Generative-AI-Researcher--3D--Video--and-Agentic-Intelligence-_R106420",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [],
-      "country": "SG",
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "wd-lightspeed-R105686",
-      "title": "モーションテクニカルアーティスト｜Motion Technical Artist",
-      "studio": "LightSpeed Studios",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "2 Locations",
-      "region": "Other",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
-      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/-Motion-Technical-Artist_R105686-2",
-      "parent": "LightSpeed Studios",
-      "_src": "LightSpeed Studios",
-      "tech": [
-        "Technical Art"
-      ],
-      "firstSeen": "2026-05-17T05:58:19.381Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
+      "daysListed": 166,
       "relistCount": 0,
       "relisted": false
     },
@@ -32603,7 +32379,7 @@
       "seniority": "Mid",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
+      "postedAt": "2026-11-04T13:21:04.952Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-4",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32628,7 +32404,7 @@
       "seniority": "Mid",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
+      "postedAt": "2026-11-04T13:21:04.952Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Sound-Programmer_R105952-1",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32650,7 +32426,7 @@
       "seniority": "Mid",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
+      "postedAt": "2026-11-04T13:21:04.952Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/-Combat-Designer_R104426-2",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32672,7 +32448,7 @@
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.197Z",
+      "postedAt": "2026-11-04T13:21:04.952Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Senior-Sound-Designer_R105151",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32695,7 +32471,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32718,7 +32494,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32741,7 +32517,7 @@
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/XMLNAME-3D-3D-Artist_R104428-3",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32763,7 +32539,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/United-Kingdom-London/Project-Management-Intern_R107659",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32786,7 +32562,7 @@
       "seniority": "Mid",
       "salary": "$124K–$234K",
       "yoe": 5,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/US-California-Palo-Alto/Business-Development-Manager--AI---Game-Tech-_R107127",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32809,7 +32585,7 @@
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Video-Generation-Foundation-Model-Researcher_R107810",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32832,7 +32608,7 @@
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/SKorea-Seoul/-Senior-Engine-Engineer_R107836",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32855,7 +32631,7 @@
       "seniority": "Mid",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.196Z",
+      "postedAt": "2026-11-04T13:21:04.951Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Environment-Artist_R107842-3",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32863,6 +32639,420 @@
       "firstSeen": "2026-07-29T08:16:54.651Z",
       "discoveredAt": "2026-07-29T08:20:31.329Z",
       "daysListed": 129,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107830",
+      "title": "Senior Researcher, Speech Synthesis and Multimodal LLM｜高级研究员 - 语音合成与多模态大模型",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Japan-Tokyo-Business Tower",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/Senior-Researcher--Speech-Synthesis-and-Multimodal-LLM----_R107830-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-07-22T05:19:58.675Z",
+      "discoveredAt": "2026-07-22T05:23:23.436Z",
+      "daysListed": 136,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107833",
+      "title": "Senior Researcher, Speech Synthesis and Multimodal LLM｜高级研究员 - 语音合成与多模态大模型",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "S.Korea-Seoul",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/SKorea-Seoul/Senior-Researcher--Speech-Synthesis-and-Multimodal-LLM----_R107833",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "KR",
+      "firstSeen": "2026-07-22T05:19:58.675Z",
+      "discoveredAt": "2026-07-22T05:23:23.436Z",
+      "daysListed": 136,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107813",
+      "title": "Senior Researcher, Multi-Modality",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Researcher--Multi-Modality_R107813",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-07-17T06:19:54.021Z",
+      "discoveredAt": "2026-07-17T06:23:53.773Z",
+      "daysListed": 141,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107812",
+      "title": "Video Generation Content Understanding and Feedback Researcher",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Video-Generation-Content-Understanding-and-Feedback-Researcher_R107812-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-07-17T06:19:54.021Z",
+      "discoveredAt": "2026-07-17T06:23:53.773Z",
+      "daysListed": 141,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107811",
+      "title": "Controllable Video Generation Researcher",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Controllable-Video-Generation-Researcher_R107811",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-07-17T06:19:54.021Z",
+      "discoveredAt": "2026-07-17T06:23:53.773Z",
+      "daysListed": 141,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107808",
+      "title": "Senior Researcher, Large Language Models",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Researcher--Large-Language-Models_R107808",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-07-17T06:19:54.021Z",
+      "discoveredAt": "2026-07-17T06:23:53.773Z",
+      "daysListed": 141,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107809",
+      "title": "Senior Researcher, Speech Synthesis and Multimodal LLM",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Researcher--Speech-Synthesis-and-Multimodal-LLM_R107809",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-07-17T06:19:54.021Z",
+      "discoveredAt": "2026-07-17T06:23:53.773Z",
+      "daysListed": 141,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R104908",
+      "title": "Speech Synthesis Intern",
+      "studio": "LightSpeed Studios",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Speech-Synthesis-Intern_R104908-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-06-14T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 174,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107518",
+      "title": "Game Research & Development Intern, Engine Research",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Australia-New South Wales-Sydney",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Australia-New-South-Wales-Sydney/Game-Research---Development-Intern--Engine-Research_R107518",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "AU",
+      "firstSeen": "2026-06-04T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 184,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107485",
+      "title": "Game Engineer (Intern)",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Japan-Tokyo-Business Tower",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/Game-Engineer--Intern-_R107485",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-05-19T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 200,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107266",
+      "title": "背景アーティストインターン｜Environment Artist Intern",
+      "studio": "LightSpeed Studios",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "Japan-Osaka",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/-Environment-Artist-Intern_R107266",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R107229",
+      "title": "テクニカルアーティスト｜Technical Artist",
+      "studio": "LightSpeed Studios",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [
+        "Technical Art"
+      ],
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R105955",
+      "title": "シニアレベルデザイナー｜Senior Level Designer",
+      "studio": "LightSpeed Studios",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Game-Level-Design_R105955-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R104655",
+      "title": "テストおよび品質管理エンジニア｜Associate Quality Assurance Tester",
+      "studio": "LightSpeed Studios",
+      "discipline": "QA",
+      "workType": "Unknown",
+      "location": "Japan-Tokyo-Business Tower",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/-Associate-Quality-Assurance-Tester_R104655-1",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "JP",
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R106470",
+      "title": "Game Backend Development Intern",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "New Zealand-Auckland",
+      "region": "Asia-Pacific",
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/New-Zealand-Auckland/Game-Backend-Development-Intern_R106470",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "NZ",
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R104366",
+      "title": "フロントエンドエンジニア｜Frontend Engineer",
+      "studio": "LightSpeed Studios",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Tokyo-Business-Tower/_R104366-3",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R106420",
+      "title": "Generative AI Researcher (3D, Video, and Agentic Intelligence)",
+      "studio": "LightSpeed Studios",
+      "discipline": "Data & Analytics",
+      "workType": "Unknown",
+      "location": "Singapore-CapitaSky",
+      "region": "Asia-Pacific",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Generative-AI-Researcher--3D--Video--and-Agentic-Intelligence-_R106420",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [],
+      "country": "SG",
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "wd-lightspeed-R105686",
+      "title": "モーションテクニカルアーティスト｜Motion Technical Artist",
+      "studio": "LightSpeed Studios",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "2 Locations",
+      "region": "Other",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T13:21:04.951Z",
+      "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Japan-Osaka/-Motion-Technical-Artist_R105686-2",
+      "parent": "LightSpeed Studios",
+      "_src": "LightSpeed Studios",
+      "tech": [
+        "Technical Art"
+      ],
+      "firstSeen": "2026-05-17T05:58:19.381Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 202,
       "relistCount": 0,
       "relisted": false
     },
@@ -32877,7 +33067,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.195Z",
+      "postedAt": "2026-11-04T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Australia-New-South-Wales-Sydney/Unreal-Engine-Programmer-Intern_R108327",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32902,7 +33092,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.195Z",
+      "postedAt": "2026-11-04T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Australia-New-South-Wales-Sydney/Controllable-Video-Generation-Research-Intern_R108305",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32925,7 +33115,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.195Z",
+      "postedAt": "2026-11-04T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Interactive-Vision-Model-Research-Intern_R108277-1",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32948,7 +33138,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.195Z",
+      "postedAt": "2026-11-04T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Large-Language-Models-Research-Intern_R108263",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32971,7 +33161,7 @@
       "seniority": "Senior",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.195Z",
+      "postedAt": "2026-11-04T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/Singapore-CapitaSky/Senior-Interactive-Vision-Model-Researcher_R108201",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -32994,7 +33184,7 @@
       "seniority": "Entry",
       "salary": null,
       "yoe": null,
-      "postedAt": "2026-11-04T12:20:31.195Z",
+      "postedAt": "2026-11-04T13:21:04.950Z",
       "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Lightspeed/job/AI-Game-AI-Research-Intern_R106377",
       "parent": "LightSpeed Studios",
       "_src": "LightSpeed Studios",
@@ -33004,6 +33194,29 @@
       "daysListed": 202,
       "relistCount": 1,
       "relisted": true
+    },
+    {
+      "id": "sr-PeopleCanFly-744000159623829",
+      "title": "Senior AI Designer",
+      "studio": "People Can Fly",
+      "discipline": "Design",
+      "workType": "Remote",
+      "location": "Warszawa, Poland",
+      "region": "Europe",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-04T12:50:52.766Z",
+      "url": "https://jobs.smartrecruiters.com/PeopleCanFly/744000159623829",
+      "parent": "People Can Fly",
+      "_src": "People Can Fly",
+      "tech": [],
+      "country": "PL",
+      "firstSeen": "2026-11-04T12:50:52.766Z",
+      "discoveredAt": "2026-11-04T13:24:51.048Z",
+      "daysListed": 31,
+      "relistCount": 0,
+      "relisted": false
     },
     {
       "id": "gh-outfit7-8029633003",
@@ -33204,7 +33417,7 @@
       "daysListed": 58,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615890",
@@ -33230,7 +33443,7 @@
       "daysListed": 134,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616198",
@@ -33254,7 +33467,7 @@
       "daysListed": 148,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616263",
@@ -33278,7 +33491,7 @@
       "daysListed": 95,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616560",
@@ -33301,7 +33514,7 @@
       "daysListed": 65,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616656",
@@ -33325,7 +33538,7 @@
       "daysListed": 66,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616414",
@@ -33349,7 +33562,7 @@
       "daysListed": 64,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616529",
@@ -33373,7 +33586,7 @@
       "daysListed": 74,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616284",
@@ -33397,7 +33610,7 @@
       "daysListed": 73,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615964",
@@ -33421,7 +33634,7 @@
       "daysListed": 148,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616286",
@@ -33446,7 +33659,7 @@
       "daysListed": 86,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615661",
@@ -33471,7 +33684,7 @@
       "daysListed": 87,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616599",
@@ -33493,10 +33706,10 @@
       ],
       "firstSeen": "2026-09-25T13:20:48.259Z",
       "discoveredAt": "2026-09-25T13:25:39.691Z",
-      "daysListed": 70,
+      "daysListed": 71,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616280",
@@ -33522,7 +33735,7 @@
       "daysListed": 70,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616551",
@@ -33546,7 +33759,7 @@
       "daysListed": 72,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2515085",
@@ -33569,7 +33782,7 @@
       "daysListed": 158,
       "relistCount": 3,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615749",
@@ -33593,7 +33806,7 @@
       "daysListed": 158,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616485",
@@ -33617,7 +33830,7 @@
       "daysListed": 88,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616040",
@@ -33643,7 +33856,7 @@
       "daysListed": 158,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616269",
@@ -33669,7 +33882,7 @@
       "daysListed": 107,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616587",
@@ -33693,7 +33906,7 @@
       "daysListed": 81,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616445",
@@ -33713,10 +33926,10 @@
       "tech": [],
       "firstSeen": "2026-09-11T13:20:42.603Z",
       "discoveredAt": "2026-09-11T13:25:29.899Z",
-      "daysListed": 84,
+      "daysListed": 85,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616171",
@@ -33740,7 +33953,7 @@
       "daysListed": 158,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616230",
@@ -33764,7 +33977,7 @@
       "daysListed": 129,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615802",
@@ -33788,7 +34001,7 @@
       "daysListed": 157,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616260",
@@ -33812,7 +34025,7 @@
       "daysListed": 129,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616547",
@@ -33835,7 +34048,7 @@
       "daysListed": 50,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616697",
@@ -33860,7 +34073,7 @@
       "daysListed": 31,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616743",
@@ -33884,7 +34097,7 @@
       "daysListed": 31,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616711",
@@ -33907,7 +34120,7 @@
       "daysListed": 35,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616636",
@@ -33930,7 +34143,7 @@
       "daysListed": 36,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616733",
@@ -33953,7 +34166,7 @@
       "daysListed": 36,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616011",
@@ -33976,7 +34189,7 @@
       "daysListed": 158,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616630",
@@ -34000,7 +34213,7 @@
       "daysListed": 50,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616349",
@@ -34023,7 +34236,7 @@
       "daysListed": 106,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615753",
@@ -34047,7 +34260,7 @@
       "daysListed": 157,
       "relistCount": 4,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616677",
@@ -34067,10 +34280,10 @@
       "tech": [],
       "firstSeen": "2026-10-15T13:21:25.325Z",
       "discoveredAt": "2026-10-15T13:26:38.537Z",
-      "daysListed": 50,
+      "daysListed": 51,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616561",
@@ -34094,7 +34307,7 @@
       "daysListed": 60,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616698",
@@ -34118,7 +34331,7 @@
       "daysListed": 45,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616057",
@@ -34141,7 +34354,7 @@
       "daysListed": 158,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616639",
@@ -34165,7 +34378,7 @@
       "daysListed": 45,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616238",
@@ -34189,7 +34402,7 @@
       "daysListed": 46,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616440",
@@ -34209,10 +34422,10 @@
       "tech": [],
       "firstSeen": "2026-08-21T13:16:06.543Z",
       "discoveredAt": "2026-08-21T13:20:50.998Z",
-      "daysListed": 105,
+      "daysListed": 106,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616029",
@@ -34235,7 +34448,7 @@
       "daysListed": 51,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616452",
@@ -34259,7 +34472,7 @@
       "daysListed": 49,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616457",
@@ -34283,7 +34496,7 @@
       "daysListed": 49,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616392",
@@ -34306,7 +34519,7 @@
       "daysListed": 94,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615824",
@@ -34330,7 +34543,7 @@
       "daysListed": 157,
       "relistCount": 4,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616678",
@@ -34353,7 +34566,7 @@
       "daysListed": 50,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616003",
@@ -34376,7 +34589,7 @@
       "daysListed": 158,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616666",
@@ -34400,7 +34613,7 @@
       "daysListed": 65,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616680",
@@ -34425,7 +34638,7 @@
       "daysListed": 56,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616359",
@@ -34451,7 +34664,7 @@
       "daysListed": 107,
       "relistCount": 2,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616327",
@@ -34475,7 +34688,7 @@
       "daysListed": 107,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616091",
@@ -34500,7 +34713,7 @@
       "daysListed": 60,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616660",
@@ -34523,7 +34736,7 @@
       "daysListed": 56,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616647",
@@ -34546,7 +34759,7 @@
       "daysListed": 56,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616258",
@@ -34570,7 +34783,7 @@
       "daysListed": 150,
       "relistCount": 3,
       "relisted": true,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616588",
@@ -34594,7 +34807,7 @@
       "daysListed": 58,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2616646",
@@ -34618,7 +34831,7 @@
       "daysListed": 58,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "wd-unity-JOBREQ-2615987",
@@ -34641,7 +34854,7 @@
       "daysListed": 58,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 3
+      "_carry": 4
     },
     {
       "id": "gh-tripledotstudios-5026116101",
@@ -36570,7 +36783,7 @@
       "country": "PL",
       "firstSeen": "2026-11-02T12:51:18.738Z",
       "discoveredAt": "2026-11-02T13:25:33.445Z",
-      "daysListed": 32,
+      "daysListed": 33,
       "relistCount": 0,
       "relisted": false
     },
@@ -37905,7 +38118,7 @@
       "country": "CY",
       "firstSeen": "2026-10-30T12:41:14.000Z",
       "discoveredAt": "2026-10-30T13:25:44.238Z",
-      "daysListed": 35,
+      "daysListed": 36,
       "relistCount": 0,
       "relisted": false
     },
@@ -39033,7 +39246,7 @@
       "country": "CA",
       "firstSeen": "2026-10-29T13:15:36.554Z",
       "discoveredAt": "2026-10-29T14:25:31.719Z",
-      "daysListed": 36,
+      "daysListed": 37,
       "relistCount": 0,
       "relisted": false
     },
@@ -39664,7 +39877,7 @@
       "country": "ES",
       "firstSeen": "2026-10-28T12:48:35.922Z",
       "discoveredAt": "2026-10-28T13:26:22.553Z",
-      "daysListed": 37,
+      "daysListed": 38,
       "relistCount": 0,
       "relisted": false
     },
@@ -40824,7 +41037,7 @@
       "country": "CA",
       "firstSeen": "2026-10-27T13:13:45.768Z",
       "discoveredAt": "2026-10-27T20:26:51.827Z",
-      "daysListed": 38,
+      "daysListed": 39,
       "relistCount": 0,
       "relisted": false
     },
@@ -40847,7 +41060,7 @@
       "country": "CA",
       "firstSeen": "2026-10-27T13:04:54.783Z",
       "discoveredAt": "2026-10-27T16:27:25.698Z",
-      "daysListed": 38,
+      "daysListed": 39,
       "relistCount": 0,
       "relisted": false
     },
@@ -40872,7 +41085,7 @@
       "country": "ES",
       "firstSeen": "2026-10-27T13:03:16.089Z",
       "discoveredAt": "2026-10-27T16:27:25.698Z",
-      "daysListed": 38,
+      "daysListed": 39,
       "relistCount": 0,
       "relisted": false
     },
@@ -41791,7 +42004,7 @@
       "country": "UA",
       "firstSeen": "2026-10-26T12:25:57.741Z",
       "discoveredAt": "2026-10-28T08:24:36.212Z",
-      "daysListed": 39,
+      "daysListed": 40,
       "relistCount": 0,
       "relisted": false
     },
@@ -42733,7 +42946,7 @@
       "country": "IE",
       "firstSeen": "2026-10-23T13:15:47.000Z",
       "discoveredAt": "2026-10-23T13:27:49.743Z",
-      "daysListed": 42,
+      "daysListed": 43,
       "relistCount": 0,
       "relisted": false
     },
@@ -42908,6 +43121,29 @@
       "country": "HK",
       "firstSeen": "2026-10-23T03:10:21.000Z",
       "discoveredAt": "2026-10-23T03:26:07.283Z",
+      "daysListed": 43,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028327",
+      "title": "Social Media Manager (Contractor) | Diablo | Irvine, CA or Remote (US)",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Marketing",
+      "workType": "Remote",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": "$89K–$165K",
+      "yoe": 3,
+      "postedAt": "2026-10-23T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Social-Media-Manager---Diablo---Irvine--CA-or-Remote--US-_R028327",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-10-23T00:00:00.000Z",
+      "discoveredAt": "2026-10-25T07:24:14.218Z",
       "daysListed": 43,
       "relistCount": 0,
       "relisted": false
@@ -44924,7 +45160,7 @@
       "country": "FR",
       "firstSeen": "2026-10-21T13:12:27.902Z",
       "discoveredAt": "2026-10-21T13:25:14.751Z",
-      "daysListed": 44,
+      "daysListed": 45,
       "relistCount": 0,
       "relisted": false
     },
@@ -44950,7 +45186,7 @@
       "country": "GB",
       "firstSeen": "2026-10-21T12:42:00.654Z",
       "discoveredAt": "2026-10-21T13:25:14.751Z",
-      "daysListed": 44,
+      "daysListed": 45,
       "relistCount": 0,
       "relisted": false
     },
@@ -44976,7 +45212,7 @@
       "country": "GB",
       "firstSeen": "2026-10-21T12:37:55.540Z",
       "discoveredAt": "2026-10-21T13:25:14.751Z",
-      "daysListed": 44,
+      "daysListed": 45,
       "relistCount": 0,
       "relisted": false
     },
@@ -45002,7 +45238,7 @@
       "country": "IN",
       "firstSeen": "2026-10-21T12:34:44.271Z",
       "discoveredAt": "2026-10-21T12:37:24.090Z",
-      "daysListed": 44,
+      "daysListed": 45,
       "relistCount": 0,
       "relisted": false
     },
@@ -45028,7 +45264,7 @@
       "country": "IN",
       "firstSeen": "2026-10-21T12:28:40.590Z",
       "discoveredAt": "2026-10-21T12:37:24.090Z",
-      "daysListed": 44,
+      "daysListed": 45,
       "relistCount": 0,
       "relisted": false
     },
@@ -45271,71 +45507,71 @@
       "relisted": false
     },
     {
-      "id": "ph-activision-R027967",
-      "title": "Animation Director - Sledgehammer Games",
+      "id": "ph-blizzard-R028300",
+      "title": "Production Manager, Art Cosmetics | Overwatch - Irvine, CA",
       "tech": [],
-      "studio": "Sledgehammer Games",
-      "discipline": "Animation",
+      "studio": "Blizzard Entertainment",
+      "discipline": "Production",
       "workType": "Unknown",
-      "location": "San Mateo, California, United States of America",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$137K–$253K",
-      "yoe": 12,
-      "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/San-Mateo/Animation-Director---Sledgehammer-Games_R027967",
-      "parent": "Activision",
-      "_src": "Activision (HQ)",
-      "country": "US",
-      "firstSeen": "2026-08-14T00:00:00.000Z",
-      "discoveredAt": "2026-08-14T22:17:34.567Z",
-      "daysListed": 113,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
-      "id": "ph-activision-R027967",
-      "title": "Animation Director - Sledgehammer Games",
-      "tech": [],
-      "studio": "Sledgehammer Games",
-      "discipline": "Animation",
-      "workType": "Unknown",
-      "location": "San Mateo, California, United States of America",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$137K–$253K",
-      "yoe": 12,
-      "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/San-Mateo/Animation-Director---Sledgehammer-Games_R027967",
-      "parent": "Activision",
-      "_src": "Activision (HQ)",
-      "country": "US",
-      "firstSeen": "2026-08-14T00:00:00.000Z",
-      "discoveredAt": "2026-08-14T22:17:34.567Z",
-      "daysListed": 113,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
-      "id": "ph-wbgames-R000109059",
-      "title": "Advanced Designer, Systems",
-      "tech": [],
-      "studio": "Warner Bros. Games",
-      "discipline": "Design",
-      "workType": "Unknown",
-      "location": "Salt Lake City, Utah, United States of America",
+      "location": "Irvine, California, United States of America",
       "region": "North America",
       "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
+      "salary": "$99K–$184K",
+      "yoe": 8,
       "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Designer--Systems_R000109059",
-      "parent": "Warner Bros. Games",
-      "_src": "Warner Bros. Games",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Production-Manager--Art-Cosmetics---Overwatch---Irvine--CA_R028300",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
       "country": "US",
-      "firstSeen": "2026-09-23T00:00:00.000Z",
-      "discoveredAt": "2026-09-23T16:27:11.500Z",
-      "daysListed": 73,
+      "firstSeen": "2026-10-20T00:00:00.000Z",
+      "discoveredAt": "2026-10-21T07:54:18.937Z",
+      "daysListed": 46,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-activision-R027967",
+      "title": "Animation Director - Sledgehammer Games",
+      "tech": [],
+      "studio": "Sledgehammer Games",
+      "discipline": "Animation",
+      "workType": "Unknown",
+      "location": "San Mateo, California, United States of America",
+      "region": "North America",
+      "seniority": "Director+",
+      "salary": "$137K–$253K",
+      "yoe": 12,
+      "postedAt": "2026-10-21T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/San-Mateo/Animation-Director---Sledgehammer-Games_R027967",
+      "parent": "Activision",
+      "_src": "Activision (HQ)",
+      "country": "US",
+      "firstSeen": "2026-08-14T00:00:00.000Z",
+      "discoveredAt": "2026-08-14T22:17:34.567Z",
+      "daysListed": 113,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
+      "id": "ph-activision-R027967",
+      "title": "Animation Director - Sledgehammer Games",
+      "tech": [],
+      "studio": "Sledgehammer Games",
+      "discipline": "Animation",
+      "workType": "Unknown",
+      "location": "San Mateo, California, United States of America",
+      "region": "North America",
+      "seniority": "Director+",
+      "salary": "$137K–$253K",
+      "yoe": 12,
+      "postedAt": "2026-10-21T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/San-Mateo/Animation-Director---Sledgehammer-Games_R027967",
+      "parent": "Activision",
+      "_src": "Activision (HQ)",
+      "country": "US",
+      "firstSeen": "2026-08-14T00:00:00.000Z",
+      "discoveredAt": "2026-08-14T22:17:34.567Z",
+      "daysListed": 113,
       "relistCount": 1,
       "relisted": true
     },
@@ -45386,25 +45622,71 @@
       "relisted": true
     },
     {
-      "id": "ph-wbgames-R000107471",
-      "title": "Senior Designer, Gameplay",
+      "id": "ph-wbgames-R000107473",
+      "title": "Advanced Product Manager",
       "tech": [],
       "studio": "Warner Bros. Games",
-      "discipline": "Design",
+      "discipline": "Production",
       "workType": "Remote",
       "location": "Remote, Utah, United States of America",
       "region": "North America",
-      "seniority": "Senior",
-      "salary": "$69K–$129K",
-      "yoe": 5,
+      "seniority": "Mid",
+      "salary": "$123K–$228K",
+      "yoe": 7,
       "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Remote-Utah/Senior-Designer--Gameplay_R000107471",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Remote-Utah/Advanced-Product-Manager_R000107473",
       "parent": "Warner Bros. Games",
       "_src": "Warner Bros. Games",
       "country": "US",
-      "firstSeen": "2026-08-11T00:00:00.000Z",
-      "discoveredAt": "2026-08-11T15:26:01.008Z",
-      "daysListed": 116,
+      "firstSeen": "2026-08-10T00:00:00.000Z",
+      "discoveredAt": "2026-08-10T21:25:19.591Z",
+      "daysListed": 117,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
+      "id": "ph-wbgames-R000106740",
+      "title": "Senior Designer, Combat",
+      "tech": [],
+      "studio": "Warner Bros. Games",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Chicago, Illinois, United States of America",
+      "region": "North America",
+      "seniority": "Senior",
+      "salary": "$90K–$166K",
+      "yoe": null,
+      "postedAt": "2026-10-21T00:00:00.000+0000",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/IL-Chicago-2650A-W-Bradley-Place/Senior-Designer--Combat_R000106740-1",
+      "parent": "Warner Bros. Games",
+      "_src": "Warner Bros. Games",
+      "country": "US",
+      "firstSeen": "2026-07-01T00:00:00.000Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 157,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
+      "id": "ph-wbgames-R000109059",
+      "title": "Advanced Designer, Systems",
+      "tech": [],
+      "studio": "Warner Bros. Games",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Salt Lake City, Utah, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-10-21T00:00:00.000+0000",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Designer--Systems_R000109059",
+      "parent": "Warner Bros. Games",
+      "_src": "Warner Bros. Games",
+      "country": "US",
+      "firstSeen": "2026-09-23T00:00:00.000Z",
+      "discoveredAt": "2026-09-23T16:27:11.500Z",
+      "daysListed": 73,
       "relistCount": 1,
       "relisted": true
     },
@@ -45847,7 +46129,7 @@
       "country": "US",
       "firstSeen": "2026-10-20T13:23:35.165Z",
       "discoveredAt": "2026-10-20T14:25:20.315Z",
-      "daysListed": 45,
+      "daysListed": 46,
       "relistCount": 0,
       "relisted": false
     },
@@ -45870,7 +46152,7 @@
       "_src": "Xsolla",
       "firstSeen": "2026-10-20T13:21:29.684Z",
       "discoveredAt": "2026-10-20T14:25:20.315Z",
-      "daysListed": 45,
+      "daysListed": 46,
       "relistCount": 0,
       "relisted": false
     },
@@ -45893,7 +46175,7 @@
       "country": "CA",
       "firstSeen": "2026-10-20T12:54:30.396Z",
       "discoveredAt": "2026-10-21T04:26:17.945Z",
-      "daysListed": 45,
+      "daysListed": 46,
       "relistCount": 0,
       "relisted": false
     },
@@ -46627,31 +46909,6 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028303",
-      "title": "Senior Layout Artist - Temp (SFD / Cinematics)",
-      "tech": [
-        "Rigging"
-      ],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-10-20T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Senior-Layout-Artist---Temp--SFD---Cinematics-_R028303",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-10-20T00:00:00.000Z",
-      "discoveredAt": "2026-10-21T07:54:18.937Z",
-      "daysListed": 46,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-activision-R027957",
       "title": "2027 Winter Co-Ops - Software Development - Demonware (Dublin)",
       "tech": [
@@ -47050,7 +47307,7 @@
       "country": "AZ",
       "firstSeen": "2026-10-19T12:59:17.029Z",
       "discoveredAt": "2026-10-19T13:26:01.118Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -47836,7 +48093,7 @@
       "country": "US",
       "firstSeen": "2026-10-16T13:06:40.000Z",
       "discoveredAt": "2026-10-16T13:24:49.286Z",
-      "daysListed": 49,
+      "daysListed": 50,
       "relistCount": 0,
       "relisted": false
     },
@@ -48385,15 +48642,18 @@
     {
       "id": "mscareers-1970393557041535",
       "title": "Senior Product Manager - Minecraft",
-      "tech": [],
+      "tech": [
+        "Azure",
+        "UX Research"
+      ],
       "studio": "Mojang Studios",
       "discipline": "Production",
       "workType": "Onsite",
       "location": "Redmond, WA, US",
       "region": "North America",
       "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
+      "salary": "$120K–$235K",
+      "yoe": 5,
       "postedAt": "2026-10-15T22:28:42.000Z",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557041535",
       "parent": "Mojang Studios",
@@ -48885,7 +49145,7 @@
       "country": "FI",
       "firstSeen": "2026-10-15T12:46:03.835Z",
       "discoveredAt": "2026-10-15T13:26:38.537Z",
-      "daysListed": 50,
+      "daysListed": 51,
       "relistCount": 0,
       "relisted": false
     },
@@ -49790,7 +50050,7 @@
       "country": "GB",
       "firstSeen": "2026-10-14T13:09:25.000Z",
       "discoveredAt": "2026-10-14T13:25:36.467Z",
-      "daysListed": 51,
+      "daysListed": 52,
       "relistCount": 0,
       "relisted": false
     },
@@ -50266,7 +50526,7 @@
       "country": "ES",
       "firstSeen": "2026-10-13T13:04:37.000Z",
       "discoveredAt": "2026-10-13T13:26:31.633Z",
-      "daysListed": 52,
+      "daysListed": 53,
       "relistCount": 0,
       "relisted": false
     },
@@ -50371,29 +50631,6 @@
       "daysListed": 53,
       "relistCount": 0,
       "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R026702",
-      "title": "Manager, Finance - Blizzard - Irvine, CA",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "People & Ops",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": "$112K–$207K",
-      "yoe": 8,
-      "postedAt": "2026-10-13T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Associate-Director--Finance---Blizzard---Irvine--CA_R026702",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-02-02T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 306,
-      "relistCount": 2,
-      "relisted": true
     },
     {
       "id": "ph-blizzard-R026702",
@@ -50718,7 +50955,7 @@
       "country": "FR",
       "firstSeen": "2026-03-11T13:11:02.561Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 268,
+      "daysListed": 269,
       "relistCount": 1,
       "relisted": true
     },
@@ -50939,7 +51176,7 @@
       "country": "MY",
       "firstSeen": "2026-10-12T13:09:18.516Z",
       "discoveredAt": "2026-10-14T11:25:04.971Z",
-      "daysListed": 53,
+      "daysListed": 54,
       "relistCount": 0,
       "relisted": false
     },
@@ -51172,7 +51409,7 @@
       "country": "ID",
       "firstSeen": "2026-10-10T12:38:33.000Z",
       "discoveredAt": "2026-10-10T13:15:23.883Z",
-      "daysListed": 55,
+      "daysListed": 56,
       "relistCount": 0,
       "relisted": false
     },
@@ -51690,7 +51927,7 @@
       "country": "AZ",
       "firstSeen": "2026-10-09T12:24:53.249Z",
       "discoveredAt": "2026-10-09T13:25:27.006Z",
-      "daysListed": 56,
+      "daysListed": 57,
       "relistCount": 0,
       "relisted": false
     },
@@ -53104,7 +53341,7 @@
       "country": "DE",
       "firstSeen": "2026-10-07T13:08:06.000Z",
       "discoveredAt": "2026-10-07T13:26:17.119Z",
-      "daysListed": 58,
+      "daysListed": 59,
       "relistCount": 0,
       "relisted": false
     },
@@ -53127,7 +53364,7 @@
       "country": "FR",
       "firstSeen": "2026-10-07T12:56:46.280Z",
       "discoveredAt": "2026-10-07T13:26:17.119Z",
-      "daysListed": 58,
+      "daysListed": 59,
       "relistCount": 0,
       "relisted": false
     },
@@ -53247,29 +53484,6 @@
       "country": "JP",
       "firstSeen": "2026-10-07T02:42:59.672Z",
       "discoveredAt": "2026-10-07T03:24:57.903Z",
-      "daysListed": 59,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R028273",
-      "title": "Creator Program Manager - Overwatch | Irvine, CA",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Marketing",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": "$74K–$137K",
-      "yoe": 8,
-      "postedAt": "2026-10-07T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Creator-Program-Manager---Overwatch---Irvine--CA_R028273",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-10-07T00:00:00.000Z",
-      "discoveredAt": "2026-10-08T07:25:06.135Z",
       "daysListed": 59,
       "relistCount": 0,
       "relisted": false
@@ -53766,7 +53980,7 @@
       "country": "FR",
       "firstSeen": "2026-10-06T12:33:03.616Z",
       "discoveredAt": "2026-10-06T13:25:19.713Z",
-      "daysListed": 59,
+      "daysListed": 60,
       "relistCount": 0,
       "relisted": false
     },
@@ -55070,7 +55284,7 @@
       "country": "ES",
       "firstSeen": "2026-10-02T12:58:24.000Z",
       "discoveredAt": "2026-10-02T13:25:03.066Z",
-      "daysListed": 63,
+      "daysListed": 64,
       "relistCount": 0,
       "relisted": false
     },
@@ -55639,7 +55853,7 @@
       "country": "GB",
       "firstSeen": "2026-10-01T12:31:15.226Z",
       "discoveredAt": "2026-10-01T13:25:12.317Z",
-      "daysListed": 64,
+      "daysListed": 65,
       "relistCount": 0,
       "relisted": false
     },
@@ -55766,19 +55980,19 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028259",
-      "title": "Senior Director, International Communications",
+      "id": "ph-blizzard-R028242",
+      "title": "Voice Over Designer | STARCRAFT | Irvine, CA",
       "tech": [],
       "studio": "Blizzard Entertainment",
-      "discipline": "Marketing",
+      "discipline": "Audio",
       "workType": "Unknown",
       "location": "Irvine, California, United States of America",
       "region": "North America",
-      "seniority": "Director+",
-      "salary": "$151K–$280K",
-      "yoe": 12,
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
       "postedAt": "2026-10-01T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Senior-Director--International-Communications_R028259",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Voice-Over-Designer---STARCRAFT---Irvine--CA_R028242",
       "parent": "Blizzard Entertainment",
       "_src": "Blizzard Entertainment",
       "country": "US",
@@ -56278,7 +56492,7 @@
       "country": "FR",
       "firstSeen": "2026-09-30T13:05:03.538Z",
       "discoveredAt": "2026-09-30T13:26:08.680Z",
-      "daysListed": 65,
+      "daysListed": 66,
       "relistCount": 0,
       "relisted": false
     },
@@ -56308,7 +56522,7 @@
       "country": "GB",
       "firstSeen": "2026-09-30T12:50:44.000Z",
       "discoveredAt": "2026-09-30T13:26:08.680Z",
-      "daysListed": 65,
+      "daysListed": 66,
       "relistCount": 0,
       "relisted": false
     },
@@ -56832,7 +57046,7 @@
       "_src": "Xsolla",
       "firstSeen": "2026-09-29T13:14:47.626Z",
       "discoveredAt": "2026-10-02T14:25:41.775Z",
-      "daysListed": 66,
+      "daysListed": 67,
       "relistCount": 0,
       "relisted": false
     },
@@ -56855,7 +57069,7 @@
       "_src": "Xsolla",
       "firstSeen": "2026-09-29T12:36:54.339Z",
       "discoveredAt": "2026-10-02T11:26:31.497Z",
-      "daysListed": 66,
+      "daysListed": 67,
       "relistCount": 0,
       "relisted": false
     },
@@ -57069,27 +57283,27 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028154",
-      "title": "Lead UI Engineer - STARCRAFT | Irvine, CA",
+      "id": "ph-blizzard-R027873",
+      "title": "2026 Intern Conversions",
       "tech": [],
       "studio": "Blizzard Entertainment",
-      "discipline": "Engineering",
+      "discipline": "Other",
       "workType": "Unknown",
       "location": "Irvine, California, United States of America",
       "region": "North America",
-      "seniority": "Lead",
-      "salary": "$124K–$229K",
-      "yoe": 8,
+      "seniority": "Entry",
+      "salary": null,
+      "yoe": null,
       "postedAt": "2026-09-29T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Lead-UI-Engineer---StarCraft---Irvine--CA_R028154",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/XMLNAME-2026-Intern-Conversions_R027873",
       "parent": "Blizzard Entertainment",
       "_src": "Blizzard Entertainment",
       "country": "US",
-      "firstSeen": "2026-09-12T00:00:00.000Z",
-      "discoveredAt": "2026-09-13T07:24:20.904Z",
-      "daysListed": 84,
-      "relistCount": 0,
-      "relisted": false
+      "firstSeen": "2026-09-08T00:00:00.000Z",
+      "discoveredAt": "2026-09-09T07:06:19.273Z",
+      "daysListed": 88,
+      "relistCount": 1,
+      "relisted": true
     },
     {
       "id": "wk-rebellion-16E47C04EE",
@@ -60082,7 +60296,7 @@
       "country": "GB",
       "firstSeen": "2026-09-23T13:17:53.138Z",
       "discoveredAt": "2026-09-25T09:24:49.515Z",
-      "daysListed": 72,
+      "daysListed": 73,
       "relistCount": 0,
       "relisted": false
     },
@@ -60105,7 +60319,7 @@
       "country": "FR",
       "firstSeen": "2026-09-23T13:14:59.804Z",
       "discoveredAt": "2026-09-23T13:24:43.036Z",
-      "daysListed": 72,
+      "daysListed": 73,
       "relistCount": 0,
       "relisted": false
     },
@@ -60131,7 +60345,7 @@
       "country": "DE",
       "firstSeen": "2026-09-23T12:29:17.000Z",
       "discoveredAt": "2026-09-23T12:38:30.327Z",
-      "daysListed": 72,
+      "daysListed": 73,
       "relistCount": 0,
       "relisted": false
     },
@@ -61770,6 +61984,29 @@
       "relisted": false
     },
     {
+      "id": "ph-blizzard-R028143",
+      "title": "Principal Encounter Designer, STARCRAFT | Irvine, CA",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Lead",
+      "salary": "$119K–$221K",
+      "yoe": 13,
+      "postedAt": "2026-09-18T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Principal-Encounter-Designer--STARCRAFT---Irvine--CA_R028143",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-09-18T00:00:00.000Z",
+      "discoveredAt": "2026-09-20T07:24:24.812Z",
+      "daysListed": 78,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "ph-activision-R028125",
       "title": "Senior AI Designer",
       "tech": [],
@@ -61916,7 +62153,7 @@
       "country": "ES",
       "firstSeen": "2026-09-17T13:19:08.000Z",
       "discoveredAt": "2026-09-17T13:25:49.511Z",
-      "daysListed": 78,
+      "daysListed": 79,
       "relistCount": 0,
       "relisted": false
     },
@@ -62014,6 +62251,79 @@
       "firstSeen": "2026-09-17T00:28:35.000Z",
       "discoveredAt": "2026-09-17T01:24:55.360Z",
       "daysListed": 79,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028084",
+      "title": "Gameplay Engineer, Combat - STARCRAFT | Irvine, CA",
+      "tech": [
+        "C++"
+      ],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-09-17T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Software-Engineer--Gameplay-Combat---Unannounced-Game_R028084",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-08-31T00:00:00.000Z",
+      "discoveredAt": "2026-09-01T10:19:06.721Z",
+      "daysListed": 96,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028139",
+      "title": "Mission Designer - STARCRAFT | Irvine, CA",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-09-17T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Mission-Designer---STARCRAFT---Irvine--CA_R028139",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-09-17T00:00:00.000Z",
+      "discoveredAt": "2026-09-18T07:24:11.481Z",
+      "daysListed": 79,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028111",
+      "title": "Senior Mission Designer - STARCRAFT | Irvine, CA, CA",
+      "tech": [
+        "Unreal"
+      ],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Senior",
+      "salary": "$82K–$152K",
+      "yoe": 8,
+      "postedAt": "2026-09-17T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Senior-Mission-Designer---Unannounced-Game---Irvine--CA_R028111",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-09-08T00:00:00.000Z",
+      "discoveredAt": "2026-09-09T07:06:19.273Z",
+      "daysListed": 88,
       "relistCount": 0,
       "relisted": false
     },
@@ -62383,7 +62693,7 @@
       "country": "CY",
       "firstSeen": "2026-09-16T12:48:37.000Z",
       "discoveredAt": "2026-09-16T13:26:04.583Z",
-      "daysListed": 79,
+      "daysListed": 80,
       "relistCount": 0,
       "relisted": false
     },
@@ -62409,7 +62719,7 @@
       "country": "RS",
       "firstSeen": "2026-09-16T12:33:45.000Z",
       "discoveredAt": "2026-09-16T13:26:04.583Z",
-      "daysListed": 79,
+      "daysListed": 80,
       "relistCount": 0,
       "relisted": false
     },
@@ -62487,7 +62797,7 @@
       "country": "VN",
       "firstSeen": "2025-08-29T12:55:24.271Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 462,
+      "daysListed": 463,
       "relistCount": 1,
       "relisted": true
     },
@@ -63915,7 +64225,7 @@
       "country": "GB",
       "firstSeen": "2026-09-14T12:54:10.000Z",
       "discoveredAt": "2026-09-14T13:25:14.586Z",
-      "daysListed": 81,
+      "daysListed": 82,
       "relistCount": 0,
       "relisted": false
     },
@@ -65306,7 +65616,7 @@
       "country": "US",
       "firstSeen": "2026-09-09T13:15:12.000Z",
       "discoveredAt": "2026-09-09T13:26:04.733Z",
-      "daysListed": 86,
+      "daysListed": 87,
       "relistCount": 0,
       "relisted": false
     },
@@ -66793,7 +67103,7 @@
       "country": "IE",
       "firstSeen": "2026-09-03T13:16:49.000Z",
       "discoveredAt": "2026-09-03T13:25:28.897Z",
-      "daysListed": 92,
+      "daysListed": 93,
       "relistCount": 0,
       "relisted": false
     },
@@ -66818,7 +67128,7 @@
       "country": "PL",
       "firstSeen": "2026-09-03T12:53:31.480Z",
       "discoveredAt": "2026-09-03T13:25:28.897Z",
-      "daysListed": 92,
+      "daysListed": 93,
       "relistCount": 0,
       "relisted": false
     },
@@ -67080,7 +67390,7 @@
       "country": "LT",
       "firstSeen": "2026-09-02T13:10:13.000Z",
       "discoveredAt": "2026-09-02T13:27:09.888Z",
-      "daysListed": 93,
+      "daysListed": 94,
       "relistCount": 0,
       "relisted": false
     },
@@ -67802,7 +68112,7 @@
       "country": "FR",
       "firstSeen": "2026-08-31T12:32:10.244Z",
       "discoveredAt": "2026-08-31T13:25:04.747Z",
-      "daysListed": 95,
+      "daysListed": 96,
       "relistCount": 0,
       "relisted": false
     },
@@ -67833,6 +68143,29 @@
       "daysListed": 96,
       "relistCount": 0,
       "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R027461",
+      "title": "Senior Data Analyst",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Data & Analytics",
+      "workType": "Unknown",
+      "location": "Shanghai, China",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-08-31T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Shanghai---Blizzard---Room-501/Senior-Data-Analyst_R027461",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "CN",
+      "firstSeen": "2026-05-13T00:00:00.000Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 206,
+      "relistCount": 2,
+      "relisted": true
     },
     {
       "id": "wk-sperasoft-D2224959AE",
@@ -68073,7 +68406,7 @@
       "country": "CA",
       "firstSeen": "2026-08-28T13:21:57.224Z",
       "discoveredAt": "2026-08-28T14:25:09.702Z",
-      "daysListed": 98,
+      "daysListed": 99,
       "relistCount": 0,
       "relisted": false
     },
@@ -68097,7 +68430,7 @@
       "country": "DE",
       "firstSeen": "2026-08-28T12:46:17.075Z",
       "discoveredAt": "2026-11-10T15:24:33.357Z",
-      "daysListed": 98,
+      "daysListed": 99,
       "relistCount": 0,
       "relisted": false
     },
@@ -68121,7 +68454,7 @@
       "country": "DE",
       "firstSeen": "2026-08-28T12:43:39.373Z",
       "discoveredAt": "2026-09-16T19:25:47.454Z",
-      "daysListed": 98,
+      "daysListed": 99,
       "relistCount": 0,
       "relisted": false
     },
@@ -68641,7 +68974,7 @@
       "country": "CN",
       "firstSeen": "2026-08-27T13:07:42.556Z",
       "discoveredAt": "2026-08-27T13:21:30.621Z",
-      "daysListed": 99,
+      "daysListed": 100,
       "relistCount": 0,
       "relisted": false
     },
@@ -68901,7 +69234,7 @@
       "country": "ES",
       "firstSeen": "2026-08-26T12:55:51.000Z",
       "discoveredAt": "2026-08-26T13:25:20.235Z",
-      "daysListed": 100,
+      "daysListed": 101,
       "relistCount": 0,
       "relisted": false
     },
@@ -69269,7 +69602,7 @@
       "_src": "Dream Games",
       "firstSeen": "2026-08-25T12:51:18.000Z",
       "discoveredAt": "2026-08-25T13:22:01.471Z",
-      "daysListed": 101,
+      "daysListed": 102,
       "relistCount": 0,
       "relisted": false
     },
@@ -70318,7 +70651,7 @@
       "country": "US",
       "firstSeen": "2026-08-20T13:21:49.000Z",
       "discoveredAt": "2026-08-20T13:44:04.141Z",
-      "daysListed": 106,
+      "daysListed": 107,
       "relistCount": 0,
       "relisted": false
     },
@@ -70346,7 +70679,7 @@
       "country": "BR",
       "firstSeen": "2026-08-20T13:20:19.000Z",
       "discoveredAt": "2026-08-20T13:44:04.141Z",
-      "daysListed": 106,
+      "daysListed": 107,
       "relistCount": 0,
       "relisted": false
     },
@@ -70372,7 +70705,7 @@
       "country": "GB",
       "firstSeen": "2026-08-20T12:50:10.617Z",
       "discoveredAt": "2026-08-20T13:21:53.859Z",
-      "daysListed": 106,
+      "daysListed": 107,
       "relistCount": 0,
       "relisted": false
     },
@@ -71123,7 +71456,7 @@
       "country": "CY",
       "firstSeen": "2026-08-18T12:36:47.384Z",
       "discoveredAt": "2026-08-18T13:19:52.620Z",
-      "daysListed": 108,
+      "daysListed": 109,
       "relistCount": 0,
       "relisted": false
     },
@@ -72184,7 +72517,7 @@
       "country": "CY",
       "firstSeen": "2026-08-13T12:56:34.000Z",
       "discoveredAt": "2026-08-13T13:24:23.460Z",
-      "daysListed": 113,
+      "daysListed": 114,
       "relistCount": 0,
       "relisted": false
     },
@@ -73040,7 +73373,7 @@
       "_src": "Rocket Science",
       "firstSeen": "2026-08-10T12:41:24.872Z",
       "discoveredAt": "2026-08-10T12:46:13.448Z",
-      "daysListed": 116,
+      "daysListed": 117,
       "relistCount": 0,
       "relisted": false
     },
@@ -73805,7 +74138,7 @@
       "country": "DE",
       "firstSeen": "2026-08-05T13:10:42.040Z",
       "discoveredAt": "2026-08-05T13:23:47.616Z",
-      "daysListed": 121,
+      "daysListed": 122,
       "relistCount": 0,
       "relisted": false
     },
@@ -74270,7 +74603,7 @@
       "country": "US",
       "firstSeen": "2026-08-03T13:20:10.000Z",
       "discoveredAt": "2026-08-03T14:24:13.298Z",
-      "daysListed": 123,
+      "daysListed": 124,
       "relistCount": 0,
       "relisted": false
     },
@@ -74296,7 +74629,7 @@
       "country": "FR",
       "firstSeen": "2026-08-03T12:40:51.993Z",
       "discoveredAt": "2026-08-03T12:53:41.077Z",
-      "daysListed": 123,
+      "daysListed": 124,
       "relistCount": 0,
       "relisted": false
     },
@@ -75382,7 +75715,7 @@
       "country": "GB",
       "firstSeen": "2026-07-28T12:51:18.000Z",
       "discoveredAt": "2026-07-28T13:24:35.224Z",
-      "daysListed": 129,
+      "daysListed": 130,
       "relistCount": 0,
       "relisted": false
     },
@@ -77813,7 +78146,7 @@
       "country": "CY",
       "firstSeen": "2026-07-10T13:22:12.799Z",
       "discoveredAt": "2026-07-12T15:51:21.960Z",
-      "daysListed": 147,
+      "daysListed": 148,
       "relistCount": 0,
       "relisted": false
     },
@@ -78189,7 +78522,7 @@
       "country": "UA",
       "firstSeen": "2026-07-08T12:51:27.282Z",
       "discoveredAt": "2026-07-08T13:23:17.642Z",
-      "daysListed": 149,
+      "daysListed": 150,
       "relistCount": 0,
       "relisted": false
     },
@@ -78212,7 +78545,7 @@
       "country": "UA",
       "firstSeen": "2026-07-08T12:37:23.535Z",
       "discoveredAt": "2026-07-08T13:23:17.642Z",
-      "daysListed": 149,
+      "daysListed": 150,
       "relistCount": 0,
       "relisted": false
     },
@@ -79123,7 +79456,7 @@
       "country": "RS",
       "firstSeen": "2026-06-30T13:14:06.727Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 157,
+      "daysListed": 158,
       "relistCount": 0,
       "relisted": false
     },
@@ -79147,7 +79480,7 @@
       "country": "CA",
       "firstSeen": "2026-06-30T13:02:23.198Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 157,
+      "daysListed": 158,
       "relistCount": 0,
       "relisted": false
     },
@@ -79174,7 +79507,7 @@
       "country": "CA",
       "firstSeen": "2026-06-30T12:50:52.176Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 157,
+      "daysListed": 158,
       "relistCount": 0,
       "relisted": false
     },
@@ -79908,7 +80241,7 @@
       "country": "GB",
       "firstSeen": "2026-06-24T12:35:47.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 163,
+      "daysListed": 164,
       "relistCount": 0,
       "relisted": false
     },
@@ -80013,29 +80346,6 @@
       "daysListed": 164,
       "relistCount": 0,
       "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R027383",
-      "title": "Senior Manager, Hearthstone Product Management",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Production",
-      "workType": "Unknown",
-      "location": "Shanghai, China",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-06-24T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Shanghai---Blizzard---Room-501/Senior-Manager--Hearthstone-Product-Management_R027383",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "CN",
-      "firstSeen": "2026-04-28T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 221,
-      "relistCount": 1,
-      "relisted": true
     },
     {
       "id": "ph-blizzard-R027383",
@@ -81190,7 +81500,7 @@
       "country": "CY",
       "firstSeen": "2026-04-17T13:12:02.822Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 231,
+      "daysListed": 232,
       "relistCount": 1,
       "relisted": true
     },
@@ -81441,7 +81751,7 @@
       "country": "PL",
       "firstSeen": "2026-06-12T12:35:16.074Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 175,
+      "daysListed": 176,
       "relistCount": 0,
       "relisted": false
     },
@@ -81809,7 +82119,7 @@
       "country": "CA",
       "firstSeen": "2026-06-11T13:09:17.809Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 176,
+      "daysListed": 177,
       "relistCount": 0,
       "relisted": false
     },
@@ -81986,7 +82296,7 @@
       "country": "CN",
       "firstSeen": "2026-06-10T13:23:59.309Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 177,
+      "daysListed": 178,
       "relistCount": 0,
       "relisted": false
     },
@@ -82122,7 +82432,7 @@
       "country": "CZ",
       "firstSeen": "2026-06-09T13:16:00.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 178,
+      "daysListed": 179,
       "relistCount": 0,
       "relisted": false
     },
@@ -82151,7 +82461,7 @@
       "country": "CZ",
       "firstSeen": "2026-06-09T13:15:59.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 178,
+      "daysListed": 179,
       "relistCount": 0,
       "relisted": false
     },
@@ -84251,7 +84561,7 @@
       "country": "CY",
       "firstSeen": "2026-05-27T13:23:22.273Z",
       "discoveredAt": "2026-07-12T15:51:21.960Z",
-      "daysListed": 191,
+      "daysListed": 192,
       "relistCount": 0,
       "relisted": false
     },
@@ -85326,7 +85636,7 @@
       "country": "US",
       "firstSeen": "2026-05-14T13:18:45.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 204,
+      "daysListed": 205,
       "relistCount": 0,
       "relisted": false
     },
@@ -85449,7 +85759,7 @@
       "country": "FR",
       "firstSeen": "2026-05-13T12:57:32.997Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 205,
+      "daysListed": 206,
       "relistCount": 0,
       "relisted": false
     },
@@ -85473,7 +85783,7 @@
       "country": "FR",
       "firstSeen": "2026-05-13T12:36:06.740Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 205,
+      "daysListed": 206,
       "relistCount": 0,
       "relisted": false
     },
@@ -85988,7 +86298,7 @@
       "country": "ES",
       "firstSeen": "2026-05-07T13:01:24.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 211,
+      "daysListed": 212,
       "relistCount": 0,
       "relisted": false
     },
@@ -86690,7 +87000,7 @@
       "_src": "Companion Group",
       "firstSeen": "2026-04-29T12:50:58.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 219,
+      "daysListed": 220,
       "relistCount": 0,
       "relisted": false
     },
@@ -87067,7 +87377,7 @@
       "country": "CA",
       "firstSeen": "2026-04-23T12:52:58.436Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 225,
+      "daysListed": 226,
       "relistCount": 0,
       "relisted": false
     },
@@ -87509,7 +87819,7 @@
       "country": "DE",
       "firstSeen": "2026-04-17T13:06:13.693Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 231,
+      "daysListed": 232,
       "relistCount": 0,
       "relisted": false
     },
@@ -87585,29 +87895,6 @@
       "_src": "Xsolla",
       "country": "RS",
       "firstSeen": "2026-04-15T11:46:10.801Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 234,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R027305",
-      "title": "Senior Manager, WoW Product Management",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Production",
-      "workType": "Unknown",
-      "location": "Shanghai, China",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-04-15T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Shanghai---Blizzard---Room-501/Senior-Manager--Warcraft-Product-Management_R027305",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "CN",
-      "firstSeen": "2026-04-15T00:00:00.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 234,
       "relistCount": 0,
@@ -88055,7 +88342,7 @@
       "country": "MY",
       "firstSeen": "2026-04-09T13:13:50.299Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 239,
+      "daysListed": 240,
       "relistCount": 0,
       "relisted": false
     },
@@ -88079,7 +88366,7 @@
       "country": "PL",
       "firstSeen": "2026-04-09T12:58:48.240Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 239,
+      "daysListed": 240,
       "relistCount": 0,
       "relisted": false
     },
@@ -88647,7 +88934,7 @@
       "country": "CA",
       "firstSeen": "2026-03-31T12:42:01.487Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 248,
+      "daysListed": 249,
       "relistCount": 0,
       "relisted": false
     },
@@ -88897,7 +89184,7 @@
       "country": "DE",
       "firstSeen": "2026-03-27T12:52:48.451Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 252,
+      "daysListed": 253,
       "relistCount": 0,
       "relisted": false
     },
@@ -89292,7 +89579,7 @@
       "country": "CY",
       "firstSeen": "2026-03-24T13:21:11.639Z",
       "discoveredAt": "2026-07-12T15:51:21.960Z",
-      "daysListed": 255,
+      "daysListed": 256,
       "relistCount": 0,
       "relisted": false
     },
@@ -90421,7 +90708,7 @@
       "country": "JP",
       "firstSeen": "2026-03-04T13:23:21.056Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 275,
+      "daysListed": 276,
       "relistCount": 0,
       "relisted": false
     },
@@ -92574,7 +92861,7 @@
       "_src": "Companion Group",
       "firstSeen": "2025-12-23T13:08:31.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 346,
+      "daysListed": 347,
       "relistCount": 0,
       "relisted": false
     },
@@ -94078,7 +94365,7 @@
       "country": "GB",
       "firstSeen": "2025-10-22T12:54:54.000Z",
       "discoveredAt": "2026-11-03T18:19:19.296Z",
-      "daysListed": 408,
+      "daysListed": 409,
       "relistCount": 0,
       "relisted": false
     },
@@ -94103,7 +94390,7 @@
       "country": "LT",
       "firstSeen": "2025-10-20T12:42:46.000Z",
       "discoveredAt": "2026-08-05T23:52:09.721Z",
-      "daysListed": 410,
+      "daysListed": 411,
       "relistCount": 0,
       "relisted": false
     },
@@ -94754,7 +95041,7 @@
       "_src": "Xsolla",
       "firstSeen": "2025-09-08T12:45:04.896Z",
       "discoveredAt": "2026-07-31T09:23:32.743Z",
-      "daysListed": 452,
+      "daysListed": 453,
       "relistCount": 0,
       "relisted": false
     },
@@ -97610,7 +97897,7 @@
       "country": "PL",
       "firstSeen": "2024-05-20T13:04:29.950Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 928,
+      "daysListed": 929,
       "relistCount": 0,
       "relisted": false
     },
@@ -97657,7 +97944,7 @@
       "country": "DK",
       "firstSeen": "2024-04-09T12:37:33.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 969,
+      "daysListed": 970,
       "relistCount": 0,
       "relisted": false
     },
@@ -98565,7 +98852,7 @@
       "country": "PL",
       "firstSeen": "2022-10-28T12:46:42.409Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1498,
+      "daysListed": 1499,
       "relistCount": 0,
       "relisted": false
     },
@@ -98589,7 +98876,7 @@
       "country": "TR",
       "firstSeen": "2022-10-26T13:05:09.578Z",
       "discoveredAt": "2026-11-04T11:47:20.834Z",
-      "daysListed": 1500,
+      "daysListed": 1501,
       "relistCount": 0,
       "relisted": false
     },
@@ -98696,7 +98983,7 @@
       "country": "CN",
       "firstSeen": "2022-09-27T12:38:56.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1529,
+      "daysListed": 1530,
       "relistCount": 0,
       "relisted": false
     },
@@ -98940,7 +99227,7 @@
       "country": "CY",
       "firstSeen": "2021-07-16T12:31:54.384Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1967,
+      "daysListed": 1968,
       "relistCount": 0,
       "relisted": false
     },
@@ -100406,7 +100693,7 @@
       "country": "GB",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -101654,7 +101941,7 @@
       "country": "RO",
       "firstSeen": "2026-10-19T12:25:20.149Z",
       "discoveredAt": "2026-10-19T12:25:20.149Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -101679,7 +101966,7 @@
       "country": "RO",
       "firstSeen": "2026-10-19T12:25:20.149Z",
       "discoveredAt": "2026-10-19T12:25:20.149Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -101748,7 +102035,7 @@
       "country": "RO",
       "firstSeen": "2026-10-19T12:25:20.149Z",
       "discoveredAt": "2026-10-19T12:25:20.149Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -101955,7 +102242,7 @@
       "country": "GB",
       "firstSeen": "2026-10-06T12:24:24.382Z",
       "discoveredAt": "2026-10-06T12:24:24.382Z",
-      "daysListed": 59,
+      "daysListed": 60,
       "relistCount": 0,
       "relisted": false
     },
@@ -105082,7 +105369,7 @@
       "country": "CA",
       "firstSeen": "2026-07-10T13:23:03.715Z",
       "discoveredAt": "2026-07-10T13:23:03.715Z",
-      "daysListed": 147,
+      "daysListed": 148,
       "relistCount": 0,
       "relisted": false
     },
@@ -105963,7 +106250,7 @@
       "country": "GB",
       "firstSeen": "2026-07-08T13:23:17.642Z",
       "discoveredAt": "2026-07-08T13:23:17.642Z",
-      "daysListed": 149,
+      "daysListed": 150,
       "relistCount": 0,
       "relisted": false
     },
@@ -106034,7 +106321,7 @@
       "tech": [],
       "firstSeen": "2026-11-24T13:07:56.564Z",
       "discoveredAt": "2026-11-24T13:07:56.564Z",
-      "daysListed": 10,
+      "daysListed": 11,
       "relistCount": 0,
       "relisted": false
     },
@@ -106487,7 +106774,7 @@
       "tech": [],
       "firstSeen": "2026-11-13T12:25:09.847Z",
       "discoveredAt": "2026-11-13T12:25:09.847Z",
-      "daysListed": 21,
+      "daysListed": 22,
       "relistCount": 0,
       "relisted": false
     },
@@ -106523,7 +106810,7 @@
       "region": "Remote",
       "seniority": "Mid",
       "salary": null,
-      "yoe": null,
+      "yoe": 14,
       "postedAt": null,
       "url": "https://careers.yodo1.com/jobs/8657755-games-recruiter-china-market",
       "parent": "Yodo1 Games",
@@ -106531,7 +106818,7 @@
       "tech": [],
       "firstSeen": "2026-11-05T12:36:56.624Z",
       "discoveredAt": "2026-11-05T12:36:56.624Z",
-      "daysListed": 29,
+      "daysListed": 30,
       "relistCount": 0,
       "relisted": false
     },
@@ -106553,7 +106840,7 @@
       "tech": [],
       "firstSeen": "2026-07-17T12:43:23.828Z",
       "discoveredAt": "2026-07-17T12:43:23.828Z",
-      "daysListed": 140,
+      "daysListed": 141,
       "relistCount": 0,
       "relisted": false
     },
@@ -106686,7 +106973,7 @@
       "country": "PL",
       "firstSeen": "2026-11-13T12:25:09.847Z",
       "discoveredAt": "2026-11-13T12:25:09.847Z",
-      "daysListed": 21,
+      "daysListed": 22,
       "relistCount": 0,
       "relisted": false
     },
@@ -106732,7 +107019,7 @@
       "country": "PL",
       "firstSeen": "2026-09-10T12:25:41.046Z",
       "discoveredAt": "2026-09-10T12:25:41.046Z",
-      "daysListed": 85,
+      "daysListed": 86,
       "relistCount": 0,
       "relisted": false
     },
@@ -106757,7 +107044,7 @@
       "country": "PL",
       "firstSeen": "2026-09-09T12:26:06.992Z",
       "discoveredAt": "2026-09-09T12:26:06.992Z",
-      "daysListed": 86,
+      "daysListed": 87,
       "relistCount": 0,
       "relisted": false
     },
@@ -106802,7 +107089,7 @@
       "_src": "Nekki",
       "firstSeen": "2026-11-26T12:25:25.528Z",
       "discoveredAt": "2026-11-26T12:25:25.528Z",
-      "daysListed": 8,
+      "daysListed": 9,
       "relistCount": 0,
       "relisted": false
     },
@@ -107033,7 +107320,7 @@
       "country": "UA",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -107953,7 +108240,7 @@
       "tech": [],
       "firstSeen": "2026-11-18T12:25:08.051Z",
       "discoveredAt": "2026-11-18T12:25:08.051Z",
-      "daysListed": 16,
+      "daysListed": 17,
       "relistCount": 0,
       "relisted": false
     },
@@ -109590,7 +109877,7 @@
       "country": "KR",
       "firstSeen": "2026-10-19T12:25:20.149Z",
       "discoveredAt": "2026-10-19T12:25:20.149Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -109636,7 +109923,7 @@
       "country": "KR",
       "firstSeen": "2026-09-22T12:25:13.447Z",
       "discoveredAt": "2026-09-22T12:25:13.447Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -109659,7 +109946,7 @@
       "country": "KR",
       "firstSeen": "2026-09-22T12:25:13.447Z",
       "discoveredAt": "2026-09-22T12:25:13.447Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -109682,7 +109969,7 @@
       "country": "KR",
       "firstSeen": "2026-09-22T12:25:13.447Z",
       "discoveredAt": "2026-09-22T12:25:13.447Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -109753,7 +110040,7 @@
       "country": "KR",
       "firstSeen": "2026-09-22T12:25:13.447Z",
       "discoveredAt": "2026-09-22T12:25:13.447Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -109776,7 +110063,7 @@
       "country": "KR",
       "firstSeen": "2026-09-22T12:25:13.447Z",
       "discoveredAt": "2026-09-22T12:25:13.447Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -110880,7 +111167,7 @@
       "country": "KR",
       "firstSeen": "2026-09-22T12:25:13.447Z",
       "discoveredAt": "2026-09-22T12:25:13.447Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -117538,7 +117825,7 @@
       "country": "TH",
       "firstSeen": "2026-10-21T12:37:24.090Z",
       "discoveredAt": "2026-10-21T12:37:24.090Z",
-      "daysListed": 44,
+      "daysListed": 45,
       "relistCount": 0,
       "relisted": false
     },
@@ -117653,7 +117940,7 @@
       "country": "TH",
       "firstSeen": "2026-07-16T13:19:43.547Z",
       "discoveredAt": "2026-07-16T13:19:43.547Z",
-      "daysListed": 141,
+      "daysListed": 142,
       "relistCount": 0,
       "relisted": false
     },
@@ -117791,7 +118078,7 @@
       "country": "TH",
       "firstSeen": "2026-11-06T12:25:43.901Z",
       "discoveredAt": "2026-11-06T12:25:43.901Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -119061,7 +119348,7 @@
       "country": "KR",
       "firstSeen": "2026-09-29T12:25:28.224Z",
       "discoveredAt": "2026-09-29T12:25:28.224Z",
-      "daysListed": 66,
+      "daysListed": 67,
       "relistCount": 0,
       "relisted": false
     },
@@ -119575,7 +119862,7 @@
       "country": "NL",
       "firstSeen": "2026-08-21T12:26:00.705Z",
       "discoveredAt": "2026-08-21T12:26:00.705Z",
-      "daysListed": 105,
+      "daysListed": 106,
       "relistCount": 0,
       "relisted": false
     },
@@ -119598,7 +119885,7 @@
       "country": "PT",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -119620,7 +119907,7 @@
       "_src": "Miniclip",
       "firstSeen": "2026-11-03T12:25:09.981Z",
       "discoveredAt": "2026-11-03T12:25:09.981Z",
-      "daysListed": 31,
+      "daysListed": 32,
       "relistCount": 0,
       "relisted": false
     },
@@ -119666,7 +119953,7 @@
       "country": "PT",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -119689,7 +119976,7 @@
       "country": "PT",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -119735,7 +120022,7 @@
       "country": "PT",
       "firstSeen": "2026-08-20T12:25:00.650Z",
       "discoveredAt": "2026-08-20T12:25:00.650Z",
-      "daysListed": 106,
+      "daysListed": 107,
       "relistCount": 0,
       "relisted": false
     },
@@ -119758,7 +120045,7 @@
       "country": "PT",
       "firstSeen": "2026-10-13T12:24:44.755Z",
       "discoveredAt": "2026-10-13T12:24:44.755Z",
-      "daysListed": 52,
+      "daysListed": 53,
       "relistCount": 0,
       "relisted": false
     },
@@ -119827,7 +120114,7 @@
       "country": "PT",
       "firstSeen": "2026-08-28T12:24:33.183Z",
       "discoveredAt": "2026-08-28T12:24:33.183Z",
-      "daysListed": 98,
+      "daysListed": 99,
       "relistCount": 0,
       "relisted": false
     },
@@ -119850,7 +120137,7 @@
       "country": "PT",
       "firstSeen": "2026-11-02T12:25:32.969Z",
       "discoveredAt": "2026-11-02T12:25:32.969Z",
-      "daysListed": 32,
+      "daysListed": 33,
       "relistCount": 0,
       "relisted": false
     },
@@ -119872,7 +120159,7 @@
       "_src": "Miniclip",
       "firstSeen": "2026-09-08T12:26:02.866Z",
       "discoveredAt": "2026-09-08T12:26:02.866Z",
-      "daysListed": 87,
+      "daysListed": 88,
       "relistCount": 0,
       "relisted": false
     },
@@ -119918,7 +120205,7 @@
       "country": "GB",
       "firstSeen": "2026-09-10T12:25:41.046Z",
       "discoveredAt": "2026-09-10T12:25:41.046Z",
-      "daysListed": 85,
+      "daysListed": 86,
       "relistCount": 0,
       "relisted": false
     },
@@ -120033,7 +120320,7 @@
       "country": "PT",
       "firstSeen": "2026-10-13T12:24:44.755Z",
       "discoveredAt": "2026-10-13T12:24:44.755Z",
-      "daysListed": 52,
+      "daysListed": 53,
       "relistCount": 0,
       "relisted": false
     },
@@ -120104,7 +120391,7 @@
       "country": "NL",
       "firstSeen": "2026-11-13T12:25:09.847Z",
       "discoveredAt": "2026-11-13T12:25:09.847Z",
-      "daysListed": 21,
+      "daysListed": 22,
       "relistCount": 0,
       "relisted": false
     },
@@ -122863,7 +123150,7 @@
       "country": "CY",
       "firstSeen": "2026-11-20T13:14:54.683Z",
       "discoveredAt": "2026-11-20T13:14:54.683Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -123330,7 +123617,7 @@
       "studio": "Sharkmob",
       "discipline": "Engineering",
       "workType": "Onsite",
-      "location": "Malmö, Sweden, Onsite <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-a",
+      "location": "Malmö, Sweden, Onsite <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" styl",
       "region": "Europe",
       "seniority": "Lead",
       "salary": null,
@@ -123600,7 +123887,7 @@
       "country": "SE",
       "firstSeen": "2026-07-21T13:15:58.446Z",
       "discoveredAt": "2026-07-21T13:15:58.446Z",
-      "daysListed": 136,
+      "daysListed": 137,
       "relistCount": 0,
       "relisted": false
     },
@@ -123832,75 +124119,6 @@
       "firstSeen": "2026-09-14T18:26:29.752Z",
       "discoveredAt": "2026-09-14T18:26:29.752Z",
       "daysListed": 81,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ef-netflix-790317054439",
-      "title": "Creative Director, Creative Publishing",
-      "tech": [],
-      "studio": "Netflix Games",
-      "discipline": "Design",
-      "workType": "Onsite",
-      "location": "Remote, United States",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$260K–$480K",
-      "yoe": 10,
-      "postedAt": null,
-      "url": "https://explore.jobs.netflix.net/careers/job/790317054439",
-      "parent": "Netflix Games",
-      "_src": "Netflix Games",
-      "country": "US",
-      "firstSeen": "2026-07-10T20:22:54.207Z",
-      "discoveredAt": "2026-07-10T20:22:54.207Z",
-      "daysListed": 147,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ef-netflix-790319032635",
-      "title": "Game Director, SPIN",
-      "tech": [],
-      "studio": "Netflix Games",
-      "discipline": "Design",
-      "workType": "Onsite",
-      "location": "Canada - Remote",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$210K–$390K",
-      "yoe": 15,
-      "postedAt": null,
-      "url": "https://explore.jobs.netflix.net/careers/job/790319032635",
-      "parent": "Netflix Games",
-      "_src": "Netflix Games",
-      "country": "CA",
-      "firstSeen": "2026-10-20T22:52:34.693Z",
-      "discoveredAt": "2026-10-20T22:52:34.693Z",
-      "daysListed": 45,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ef-netflix-790318938531",
-      "title": "Senior Gameplay Programmer, Game Prototypes",
-      "tech": [],
-      "studio": "Netflix Games",
-      "discipline": "Engineering",
-      "workType": "Onsite",
-      "location": "Canada - Remote",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": "$140K–$250K",
-      "yoe": null,
-      "postedAt": null,
-      "url": "https://explore.jobs.netflix.net/careers/job/790318938531",
-      "parent": "Netflix Games",
-      "_src": "Netflix Games",
-      "country": "CA",
-      "firstSeen": "2026-10-13T23:24:32.403Z",
-      "discoveredAt": "2026-10-13T23:24:32.403Z",
-      "daysListed": 52,
       "relistCount": 0,
       "relisted": false
     },
@@ -124142,7 +124360,7 @@
       "studio": "IO Interactive",
       "discipline": "People & Ops",
       "workType": "Hybrid",
-      "location": "Copenhagen, Hybrid <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" style=\"--block-title-color: r",
+      "location": "Copenhagen, Hybrid <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" style=\"--block-title-color: rgba(var(-",
       "region": "Europe",
       "seniority": "Senior",
       "salary": null,
@@ -124431,7 +124649,7 @@
       "country": "GB",
       "firstSeen": "2026-08-03T13:23:54.795Z",
       "discoveredAt": "2026-08-03T13:23:54.795Z",
-      "daysListed": 123,
+      "daysListed": 124,
       "relistCount": 0,
       "relisted": false
     },
@@ -124592,7 +124810,7 @@
       "country": "SE",
       "firstSeen": "2026-10-26T12:24:59.998Z",
       "discoveredAt": "2026-10-26T12:24:59.998Z",
-      "daysListed": 39,
+      "daysListed": 40,
       "relistCount": 0,
       "relisted": false
     },
@@ -124887,7 +125105,7 @@
       "country": "IN",
       "firstSeen": "2026-08-10T12:46:13.448Z",
       "discoveredAt": "2026-08-10T12:46:13.448Z",
-      "daysListed": 116,
+      "daysListed": 117,
       "relistCount": 0,
       "relisted": false
     },
@@ -124933,7 +125151,7 @@
       "country": "GB",
       "firstSeen": "2026-08-18T13:19:52.620Z",
       "discoveredAt": "2026-08-18T13:19:52.620Z",
-      "daysListed": 108,
+      "daysListed": 109,
       "relistCount": 0,
       "relisted": false
     },
@@ -125343,7 +125561,7 @@
       "studio": "Cast Iron Games",
       "discipline": "Art",
       "workType": "Onsite",
-      "location": "Wakefield, UK, Onsite <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" style=\"--block-title-color: rg",
+      "location": "Wakefield, UK, Onsite <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" style=\"--block-title-color: rgba(var(--",
       "region": "Europe",
       "seniority": "Lead",
       "salary": null,
@@ -125427,7 +125645,7 @@
       "country": "RS",
       "firstSeen": "2026-09-22T13:23:40.694Z",
       "discoveredAt": "2026-09-22T13:23:40.694Z",
-      "daysListed": 73,
+      "daysListed": 74,
       "relistCount": 0,
       "relisted": false
     },
@@ -125455,7 +125673,7 @@
       "country": "RS",
       "firstSeen": "2026-12-02T12:24:58.238Z",
       "discoveredAt": "2026-12-02T12:24:58.238Z",
-      "daysListed": 2,
+      "daysListed": 3,
       "relistCount": 0,
       "relisted": false
     },
@@ -126135,7 +126353,7 @@
       "country": "GB",
       "firstSeen": "2026-11-18T12:25:08.051Z",
       "discoveredAt": "2026-11-18T12:25:08.051Z",
-      "daysListed": 16,
+      "daysListed": 17,
       "relistCount": 0,
       "relisted": false
     },
@@ -129231,7 +129449,7 @@
       "country": "SE",
       "firstSeen": "2026-12-01T12:24:28.038Z",
       "discoveredAt": "2026-12-01T12:24:28.038Z",
-      "daysListed": 3,
+      "daysListed": 4,
       "relistCount": 0,
       "relisted": false
     },
@@ -129300,7 +129518,7 @@
       "country": "SE",
       "firstSeen": "2026-11-20T13:14:54.683Z",
       "discoveredAt": "2026-11-20T13:14:54.683Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -129371,7 +129589,7 @@
       "country": "SE",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -129488,7 +129706,7 @@
       "country": "SE",
       "firstSeen": "2026-10-29T13:23:07.346Z",
       "discoveredAt": "2026-10-29T13:23:07.346Z",
-      "daysListed": 36,
+      "daysListed": 37,
       "relistCount": 0,
       "relisted": false
     },
@@ -129901,7 +130119,7 @@
       "country": "DE",
       "firstSeen": "2026-11-20T13:14:54.683Z",
       "discoveredAt": "2026-11-20T13:14:54.683Z",
-      "daysListed": 14,
+      "daysListed": 15,
       "relistCount": 0,
       "relisted": false
     },
@@ -130064,7 +130282,7 @@
       "country": "DE",
       "firstSeen": "2026-11-17T12:25:41.413Z",
       "discoveredAt": "2026-11-17T12:25:41.413Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -130087,7 +130305,7 @@
       "country": "DE",
       "firstSeen": "2026-10-29T13:23:07.346Z",
       "discoveredAt": "2026-10-29T13:23:07.346Z",
-      "daysListed": 36,
+      "daysListed": 37,
       "relistCount": 0,
       "relisted": false
     },
@@ -130503,7 +130721,7 @@
       "country": "GB",
       "firstSeen": "2026-10-12T12:24:55.306Z",
       "discoveredAt": "2026-10-12T12:24:55.306Z",
-      "daysListed": 53,
+      "daysListed": 54,
       "relistCount": 0,
       "relisted": false
     },
@@ -131417,7 +131635,7 @@
       "country": "PK",
       "firstSeen": "2026-12-02T12:24:58.238Z",
       "discoveredAt": "2026-12-02T12:24:58.238Z",
-      "daysListed": 2,
+      "daysListed": 3,
       "relistCount": 0,
       "relisted": false
     },
@@ -135646,7 +135864,7 @@
       "country": "DE",
       "firstSeen": "2026-12-01T12:24:28.038Z",
       "discoveredAt": "2026-12-01T12:24:28.038Z",
-      "daysListed": 3,
+      "daysListed": 4,
       "relistCount": 0,
       "relisted": false
     },
@@ -135808,7 +136026,7 @@
       "tech": [],
       "firstSeen": "2026-11-24T13:07:56.564Z",
       "discoveredAt": "2026-11-24T13:07:56.564Z",
-      "daysListed": 10,
+      "daysListed": 11,
       "relistCount": 0,
       "relisted": false
     },
@@ -135854,7 +136072,7 @@
       ],
       "firstSeen": "2026-08-31T12:24:28.205Z",
       "discoveredAt": "2026-08-31T12:24:28.205Z",
-      "daysListed": 95,
+      "daysListed": 96,
       "relistCount": 0,
       "relisted": false
     },
@@ -136058,7 +136276,7 @@
       "country": "PH",
       "firstSeen": "2026-10-14T12:24:57.781Z",
       "discoveredAt": "2026-10-14T12:24:57.781Z",
-      "daysListed": 51,
+      "daysListed": 52,
       "relistCount": 0,
       "relisted": false
     },
@@ -136107,7 +136325,7 @@
       "country": "DE",
       "firstSeen": "2026-10-16T12:26:14.372Z",
       "discoveredAt": "2026-10-16T12:26:14.372Z",
-      "daysListed": 49,
+      "daysListed": 50,
       "relistCount": 0,
       "relisted": false
     },
@@ -142865,7 +143083,7 @@
         ]
       },
       "Netflix Games": {
-        "now": 11,
+        "now": 8,
         "d7": 15,
         "d30": 13,
         "ever": 18,
@@ -142900,7 +143118,7 @@
           12,
           12,
           11,
-          11
+          8
         ]
       },
       "Amazon Games": {
@@ -143216,7 +143434,7 @@
         ]
       },
       "Warner Bros. Games": {
-        "now": 17,
+        "now": 18,
         "d7": 17,
         "d30": 15,
         "ever": 26,
@@ -143251,7 +143469,7 @@
           17,
           19,
           16,
-          17
+          18
         ]
       },
       "Studio Wildcard": {
@@ -156127,7 +156345,7 @@
     },
     "disc": {
       "Art": {
-        "now": 802,
+        "now": 800,
         "d7": 805,
         "d30": 863,
         "series": [
@@ -156160,11 +156378,11 @@
           804,
           809,
           800,
-          802
+          800
         ]
       },
       "Engineering": {
-        "now": 1578,
+        "now": 1580,
         "d7": 1648,
         "d30": 1778,
         "series": [
@@ -156197,11 +156415,11 @@
           1605,
           1586,
           1580,
-          1578
+          1580
         ]
       },
       "Marketing": {
-        "now": 390,
+        "now": 391,
         "d7": 404,
         "d30": 435,
         "series": [
@@ -156234,11 +156452,11 @@
           395,
           396,
           395,
-          390
+          391
         ]
       },
       "Production": {
-        "now": 558,
+        "now": 560,
         "d7": 569,
         "d30": 600,
         "series": [
@@ -156271,11 +156489,11 @@
           556,
           560,
           558,
-          558
+          560
         ]
       },
       "Data & Analytics": {
-        "now": 171,
+        "now": 172,
         "d7": 166,
         "d30": 175,
         "series": [
@@ -156308,11 +156526,11 @@
           171,
           172,
           171,
-          171
+          172
         ]
       },
       "Design": {
-        "now": 603,
+        "now": 608,
         "d7": 617,
         "d30": 652,
         "series": [
@@ -156345,11 +156563,11 @@
           603,
           606,
           612,
-          603
+          608
         ]
       },
       "Other": {
-        "now": 766,
+        "now": 768,
         "d7": 778,
         "d30": 814,
         "series": [
@@ -156382,7 +156600,7 @@
           761,
           761,
           765,
-          766
+          768
         ]
       },
       "QA": {
@@ -156423,7 +156641,7 @@
         ]
       },
       "Audio": {
-        "now": 59,
+        "now": 60,
         "d7": 67,
         "d30": 62,
         "series": [
@@ -156456,11 +156674,11 @@
           60,
           62,
           60,
-          59
+          60
         ]
       },
       "People & Ops": {
-        "now": 139,
+        "now": 137,
         "d7": 152,
         "d30": 139,
         "series": [
@@ -156493,11 +156711,11 @@
           144,
           140,
           136,
-          139
+          137
         ]
       },
       "Animation": {
-        "now": 171,
+        "now": 170,
         "d7": 168,
         "d30": 174,
         "series": [
@@ -156530,7 +156748,7 @@
           168,
           169,
           168,
-          171
+          170
         ]
       },
       "Player Support": {
@@ -156647,7 +156865,7 @@
     },
     "salary": {
       "now": 23,
-      "nowN": 1282,
+      "nowN": 1283,
       "d7": 23,
       "d7N": 1310,
       "d30": 22,
@@ -156686,7 +156904,7 @@
     },
     "skills": {
       "Unreal": {
-        "now": 447,
+        "now": 448,
         "d7": 483,
         "d30": 473
       },
@@ -156726,7 +156944,7 @@
         "d30": 127
       },
       "Rigging": {
-        "now": 68,
+        "now": 67,
         "d7": 64,
         "d30": 66
       },
@@ -156736,7 +156954,7 @@
         "d30": 127
       },
       "C++": {
-        "now": 408,
+        "now": 409,
         "d7": 436,
         "d30": 453
       },
@@ -156806,7 +157024,7 @@
         "d30": 77
       },
       "UX Research": {
-        "now": 107,
+        "now": 109,
         "d7": 115,
         "d30": 120
       },
@@ -156871,7 +157089,7 @@
         "d30": 40
       },
       "Accessibility": {
-        "now": 59,
+        "now": 60,
         "d7": 62,
         "d30": 71
       },
@@ -156886,7 +157104,7 @@
         "d30": 3
       },
       "Azure": {
-        "now": 31,
+        "now": 32,
         "d7": 35,
         "d30": 34
       },
