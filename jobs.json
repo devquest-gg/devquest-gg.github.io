@@ -1,11 +1,15 @@
 {
-  "scrapedAt": "2026-12-08T21:24:37.483Z",
+  "scrapedAt": "2026-12-08T22:23:53.096Z",
   "studios": 380,
-  "jobCount": 5513,
+  "jobCount": 5511,
   "errors": [
     "ZeniMax / Bethesda: 0 jobs parsed (Zenimax page may have changed layout)",
+    "Unity: HTTP 429 — keeping 124 roles from the last good run",
+    "LightSpeed Studios: HTTP 429 — keeping 50 roles from the last good run",
+    "Netflix Games: HTTP 429 — keeping 11 roles from the last good run",
     "Mojang Studios: HTTP 429 — keeping 6 roles from the last good run",
     "OtherSide Entertainment: fetch failed",
+    "Sega: HTTP 429 — keeping 10 roles from the last good run",
     "Tripwire Interactive: HTTP 404",
     "Singularity 6: HTTP 404",
     "Good Job Games: HTTP 404",
@@ -14,8 +18,8 @@
     "Undead Labs: HTTP 404",
     "Ten Square Games: HTTP 403",
     "Rockbite Games: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "Yoka Games: moka: encrypted payload but no aesIv in page HTML",
-    "Hero Games: moka: encrypted payload but no aesIv in page HTML",
+    "Yoka Games: fetch failed",
+    "Hero Games: fetch failed",
     "Yostar Games: fetch failed"
   ],
   "linkHealth": [
@@ -28,7 +32,7 @@
   "linkUnverifiable": [
     {
       "studio": "Sony Interactive (HQ)",
-      "jobs": 190,
+      "jobs": 191,
       "sample": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6277272004"
     },
     {
@@ -68,12 +72,12 @@
     },
     {
       "studio": "Activision (HQ)",
-      "jobs": 26,
+      "jobs": 27,
       "sample": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Playa-Vista/Senior-Manager--Worldwide-Mobile-Platform-Partnerships_R028444"
     },
     {
       "studio": "Warner Bros. Games",
-      "jobs": 17,
+      "jobs": 14,
       "sample": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/London-Rocksteady-Studios-Limited/Senior-Technical-Artist_R000109937"
     },
     {
@@ -597,14 +601,9 @@
       "sample": "https://apply.workable.com/j/E6DBBDD38D"
     },
     {
-      "studio": "Puzzle Cats",
-      "jobs": 1,
-      "sample": "https://puzzle-cats.breezy.hr/p/d0451da33a47-ai-product-engineer-games"
-    },
-    {
       "studio": "High Voltage Studios",
       "jobs": 1,
-      "sample": "https://apply.workable.com/j/EEA0FCB69E"
+      "sample": "https://apply.workable.com/j/AB8A1048FA"
     },
     {
       "studio": "Smoking Gun Interactive",
@@ -618,6 +617,74 @@
     }
   ],
   "jobs": [
+    {
+      "id": "comeet-B1.001-91.473",
+      "title": "Head of Agency Partnerships",
+      "tech": [],
+      "studio": "Overwolf",
+      "discipline": "Other",
+      "workType": "Hybrid",
+      "location": "New York",
+      "region": "North America",
+      "seniority": "Director+",
+      "salary": "$320K–$400K",
+      "yoe": 12,
+      "postedAt": "2026-12-08T22:17:48.000Z",
+      "url": "https://www.comeet.com/jobs/overwolf/B1.001/head-of-agency-partnerships/91.473",
+      "parent": "Overwolf",
+      "_src": "Overwolf",
+      "country": "US",
+      "firstSeen": "2026-10-15T12:50:42.000Z",
+      "discoveredAt": "2026-10-15T13:26:38.537Z",
+      "daysListed": 54,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "sr-Ubisoft2-744000166073299",
+      "title": "Senior Gameplay Animator - [Splinter Cell]",
+      "studio": "Ubisoft Toronto",
+      "discipline": "Animation",
+      "workType": "Unknown",
+      "location": "Toronto, Canada",
+      "region": "North America",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-12-08T22:13:27.651Z",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166073299",
+      "parent": "Ubisoft",
+      "_src": "Ubisoft (HQ)",
+      "tech": [],
+      "country": "CA",
+      "firstSeen": "2026-12-08T22:13:27.651Z",
+      "discoveredAt": "2026-12-08T22:23:31.527Z",
+      "daysListed": 0,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "comeet-B1.001-FC.37D",
+      "title": "Commercial & Compliance Legal Counsel",
+      "tech": [],
+      "studio": "Overwolf",
+      "discipline": "People & Ops",
+      "workType": "Hybrid",
+      "location": "Overwolf's lair",
+      "region": "Middle East & Africa",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-12-08T21:28:28.000Z",
+      "url": "https://www.comeet.com/jobs/overwolf/B1.001/commercial--compliance-legal-counsel/FC.37D",
+      "parent": "Overwolf",
+      "_src": "Overwolf",
+      "firstSeen": "2026-10-13T11:57:03.000Z",
+      "discoveredAt": "2026-10-13T12:24:44.755Z",
+      "daysListed": 56,
+      "relistCount": 0,
+      "relisted": false
+    },
     {
       "id": "wd-lightspeed-R106470",
       "title": "Game Backend Development Intern",
@@ -639,7 +706,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616430",
@@ -662,7 +730,8 @@
       "discoveredAt": "2026-12-08T18:24:59.265Z",
       "daysListed": 0,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616791",
@@ -684,7 +753,8 @@
       "discoveredAt": "2026-12-08T12:24:35.711Z",
       "daysListed": 0,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616577",
@@ -707,7 +777,8 @@
       "discoveredAt": "2026-12-08T10:23:35.145Z",
       "daysListed": 0,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616722",
@@ -729,7 +800,8 @@
       "discoveredAt": "2026-11-19T15:24:56.645Z",
       "daysListed": 19,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616742",
@@ -751,7 +823,8 @@
       "discoveredAt": "2026-12-08T20:23:32.185Z",
       "daysListed": 0,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-roblox-8440682",
@@ -1110,29 +1183,6 @@
       "relisted": false
     },
     {
-      "id": "comeet-B1.001-91.473",
-      "title": "Head of Agency Partnerships",
-      "tech": [],
-      "studio": "Overwolf",
-      "discipline": "Other",
-      "workType": "Hybrid",
-      "location": "New York",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$320K–$400K",
-      "yoe": 12,
-      "postedAt": "2026-12-08T18:36:18.000Z",
-      "url": "https://www.comeet.com/jobs/overwolf/B1.001/head-of-agency-partnerships/91.473",
-      "parent": "Overwolf",
-      "_src": "Overwolf",
-      "country": "US",
-      "firstSeen": "2026-10-15T12:50:42.000Z",
-      "discoveredAt": "2026-10-15T13:26:38.537Z",
-      "daysListed": 54,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "comeet-B1.001-24.D69",
       "title": "Insights & Measurement Lead",
       "tech": [],
@@ -1152,29 +1202,6 @@
       "firstSeen": "2026-07-12T18:56:23.000Z",
       "discoveredAt": "2026-07-12T19:22:50.974Z",
       "daysListed": 149,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "sr-Ubisoft2-744000166032124",
-      "title": "Senior Gameplay Animator - [Splinter Cell]",
-      "studio": "Ubisoft Toronto",
-      "discipline": "Animation",
-      "workType": "Unknown",
-      "location": "Toronto, Canada",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-12-08T17:21:37.885Z",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166032124",
-      "parent": "Ubisoft",
-      "_src": "Ubisoft (HQ)",
-      "tech": [],
-      "country": "CA",
-      "firstSeen": "2026-12-08T17:21:37.885Z",
-      "discoveredAt": "2026-12-08T18:24:59.265Z",
-      "daysListed": 0,
       "relistCount": 0,
       "relisted": false
     },
@@ -1296,28 +1323,6 @@
       "firstSeen": "2026-12-08T16:42:21.682Z",
       "discoveredAt": "2026-12-08T17:24:04.236Z",
       "daysListed": 0,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "comeet-B1.001-FC.37D",
-      "title": "Commercial & Compliance Legal Counsel",
-      "tech": [],
-      "studio": "Overwolf",
-      "discipline": "People & Ops",
-      "workType": "Hybrid",
-      "location": "Overwolf's lair",
-      "region": "Middle East & Africa",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-12-08T16:30:57.000Z",
-      "url": "https://www.comeet.com/jobs/overwolf/B1.001/commercial--compliance-legal-counsel/FC.37D",
-      "parent": "Overwolf",
-      "_src": "Overwolf",
-      "firstSeen": "2026-10-13T11:57:03.000Z",
-      "discoveredAt": "2026-10-13T12:24:44.755Z",
-      "daysListed": 56,
       "relistCount": 0,
       "relisted": false
     },
@@ -1735,7 +1740,7 @@
       "daysListed": 60,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 2
+      "_carry": 3
     },
     {
       "id": "gh-nintendo-4253274009",
@@ -2028,7 +2033,8 @@
       "discoveredAt": "2026-12-01T17:25:32.984Z",
       "daysListed": 7,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616842",
@@ -2051,7 +2057,8 @@
       "discoveredAt": "2026-12-08T00:25:45.504Z",
       "daysListed": 0,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616837",
@@ -2075,7 +2082,8 @@
       "discoveredAt": "2026-12-07T12:25:04.393Z",
       "daysListed": 1,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-roblox-8407613",
@@ -2236,7 +2244,7 @@
     },
     {
       "id": "gh-roblox-8386818",
-      "title": "Principal Software Engineer - Communication Safety ",
+      "title": "Principal Backend Engineer, Real-Time Safety Systems",
       "tech": [
         "C#",
         "Python",
@@ -3215,7 +3223,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 203,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616804",
@@ -3237,7 +3246,8 @@
       "discoveredAt": "2026-12-06T20:25:52.684Z",
       "daysListed": 2,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-roblox-8448466",
@@ -3486,7 +3496,7 @@
       "country": "US",
       "firstSeen": "2026-12-04T21:45:50.000Z",
       "discoveredAt": "2026-12-04T22:23:42.706Z",
-      "daysListed": 3,
+      "daysListed": 4,
       "relistCount": 0,
       "relisted": false
     },
@@ -3512,7 +3522,7 @@
       "country": "US",
       "firstSeen": "2026-12-04T21:25:54.000Z",
       "discoveredAt": "2026-12-04T22:23:42.706Z",
-      "daysListed": 3,
+      "daysListed": 4,
       "relistCount": 0,
       "relisted": false
     },
@@ -3538,7 +3548,8 @@
       "discoveredAt": "2026-12-04T15:25:26.902Z",
       "daysListed": 4,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616729",
@@ -3563,7 +3574,8 @@
       "discoveredAt": "2026-12-04T21:25:50.597Z",
       "daysListed": 4,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616825",
@@ -3585,7 +3597,8 @@
       "discoveredAt": "2026-12-04T04:24:24.932Z",
       "daysListed": 4,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-scopely-5494381008",
@@ -3633,7 +3646,7 @@
       "daysListed": 4,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 2
+      "_carry": 3
     },
     {
       "id": "gh-roblox-8443420",
@@ -4122,7 +4135,7 @@
       "daysListed": 35,
       "relistCount": 1,
       "relisted": true,
-      "_carry": 2
+      "_carry": 3
     },
     {
       "id": "gh-roblox-8383956",
@@ -4695,7 +4708,7 @@
       "daysListed": 4,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 2
+      "_carry": 3
     },
     {
       "id": "wd-lightspeed-R107837",
@@ -4717,7 +4730,8 @@
       "discoveredAt": "2026-07-22T05:23:23.436Z",
       "daysListed": 139,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-discord-8942653002",
@@ -4769,7 +4783,8 @@
       "discoveredAt": "2026-12-04T04:24:24.932Z",
       "daysListed": 4,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616841",
@@ -4789,9 +4804,10 @@
       "tech": [],
       "firstSeen": "2026-12-03T22:21:32.940Z",
       "discoveredAt": "2026-12-03T22:25:54.406Z",
-      "daysListed": 4,
+      "daysListed": 5,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "sr-Ubisoft2-744000165130084",
@@ -5993,29 +6009,6 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028438",
-      "title": "Product Manager, World of Warcraft | Irvine, CA",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Production",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-12-03T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Product-Manager--World-of-Warcraft---Irvine--CA_R028438",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-12-03T00:00:00.000Z",
-      "discoveredAt": "2026-12-03T15:25:45.191Z",
-      "daysListed": 5,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-activision-R028453",
       "title": "Content Artist (Contract) - Sledgehammer Games",
       "tech": [],
@@ -6523,7 +6516,7 @@
       "country": "JP",
       "firstSeen": "2026-12-02T22:22:42.000Z",
       "discoveredAt": "2026-12-02T23:24:48.019Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -6549,7 +6542,7 @@
       "country": "US",
       "firstSeen": "2026-12-02T22:12:30.000Z",
       "discoveredAt": "2026-12-02T22:24:04.456Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -6576,7 +6569,7 @@
       "country": "US",
       "firstSeen": "2026-12-02T22:04:43.000Z",
       "discoveredAt": "2026-12-02T22:24:04.456Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -6602,7 +6595,7 @@
       "country": "US",
       "firstSeen": "2026-12-02T22:01:18.000Z",
       "discoveredAt": "2026-12-02T22:24:04.456Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -6626,7 +6619,7 @@
       "country": "US",
       "firstSeen": "2026-12-02T21:33:36.000Z",
       "discoveredAt": "2026-12-02T22:24:04.456Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -6652,7 +6645,7 @@
       "country": "CA",
       "firstSeen": "2026-12-02T21:31:12.469Z",
       "discoveredAt": "2026-12-02T22:24:04.456Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -8298,7 +8291,7 @@
       "country": "US",
       "firstSeen": "2026-12-01T22:12:59.000Z",
       "discoveredAt": "2026-12-01T22:24:28.101Z",
-      "daysListed": 6,
+      "daysListed": 7,
       "relistCount": 0,
       "relisted": false
     },
@@ -8323,7 +8316,8 @@
       "discoveredAt": "2026-10-24T04:26:34.083Z",
       "daysListed": 45,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616790",
@@ -8345,7 +8339,8 @@
       "discoveredAt": "2026-12-01T15:26:03.500Z",
       "daysListed": 7,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "lever-xsolla-bde36160-1be6-4fb8-b5eb-ac0f790178d2",
@@ -9331,7 +9326,7 @@
       "country": "CA",
       "firstSeen": "2026-11-30T21:41:53.258Z",
       "discoveredAt": "2026-11-30T22:24:58.662Z",
-      "daysListed": 7,
+      "daysListed": 8,
       "relistCount": 0,
       "relisted": false
     },
@@ -9355,7 +9350,7 @@
       "country": "US",
       "firstSeen": "2026-11-30T21:35:24.000Z",
       "discoveredAt": "2026-11-30T23:24:14.803Z",
-      "daysListed": 7,
+      "daysListed": 8,
       "relistCount": 0,
       "relisted": false
     },
@@ -9380,7 +9375,8 @@
       "discoveredAt": "2026-11-04T02:24:27.879Z",
       "daysListed": 34,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615997",
@@ -9403,7 +9399,8 @@
       "discoveredAt": "2026-09-22T15:24:08.098Z",
       "daysListed": 77,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616730",
@@ -9426,7 +9423,8 @@
       "discoveredAt": "2026-11-25T14:24:18.408Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616832",
@@ -9449,7 +9447,8 @@
       "discoveredAt": "2026-11-30T12:25:20.190Z",
       "daysListed": 8,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-tripledotstudios-5055469101",
@@ -10280,29 +10279,6 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028372",
-      "title": "Senior Narrative Producer, Overwatch (Contract) | Irvine, CA",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Production",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": "$82K–$152K",
-      "yoe": 8,
-      "postedAt": "2026-11-30T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Senior-Narrative-Producer--Overwatch--Contract----Irvine--CA_R028372",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-11-30T00:00:00.000Z",
-      "discoveredAt": "2026-11-30T17:25:02.465Z",
-      "daysListed": 8,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-blizzard-R028427",
       "title": "Blizzard 2027 Summer Internships - Site Reliability Engineering",
       "tech": [],
@@ -10316,6 +10292,29 @@
       "yoe": null,
       "postedAt": "2026-11-30T00:00:00.000+0000",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-11-30T00:00:00.000Z",
+      "discoveredAt": "2026-11-30T21:25:03.600Z",
+      "daysListed": 8,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028432",
+      "title": "Social Media Manager | Diablo | Irvine,CA",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Marketing",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": "$89K–$165K",
+      "yoe": 10,
+      "postedAt": "2026-11-30T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Social-Media-Manager---Diablo---Irvine-CA_R028432",
       "parent": "Blizzard Entertainment",
       "_src": "Blizzard Entertainment",
       "country": "US",
@@ -10534,7 +10533,8 @@
       "discoveredAt": "2026-11-27T08:24:31.013Z",
       "daysListed": 11,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "sr-Ubisoft2-744000164086949",
@@ -11212,7 +11212,7 @@
       "country": "US",
       "firstSeen": "2026-11-26T22:20:18.000Z",
       "discoveredAt": "2026-11-26T23:24:55.773Z",
-      "daysListed": 11,
+      "daysListed": 12,
       "relistCount": 0,
       "relisted": false
     },
@@ -11239,7 +11239,7 @@
       "country": "MX",
       "firstSeen": "2026-11-26T22:11:18.000Z",
       "discoveredAt": "2026-11-26T22:23:52.714Z",
-      "daysListed": 11,
+      "daysListed": 12,
       "relistCount": 0,
       "relisted": false
     },
@@ -11265,7 +11265,7 @@
       "country": "ES",
       "firstSeen": "2026-11-26T21:34:37.000Z",
       "discoveredAt": "2026-11-26T22:23:52.714Z",
-      "daysListed": 11,
+      "daysListed": 12,
       "relistCount": 0,
       "relisted": false
     },
@@ -11289,7 +11289,8 @@
       "discoveredAt": "2026-11-16T20:26:10.848Z",
       "daysListed": 22,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616815",
@@ -11315,7 +11316,8 @@
       "discoveredAt": "2026-11-26T17:24:53.304Z",
       "daysListed": 12,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616140",
@@ -11338,7 +11340,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616744",
@@ -11361,7 +11364,8 @@
       "discoveredAt": "2026-11-26T09:23:46.886Z",
       "daysListed": 12,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ashby-voodoo-637d0e52-5ee7-49ec-90e4-9675a1ab6dce",
@@ -12375,7 +12379,7 @@
       "country": "US",
       "firstSeen": "2026-11-25T22:16:40.000Z",
       "discoveredAt": "2026-11-30T16:26:06.846Z",
-      "daysListed": 12,
+      "daysListed": 13,
       "relistCount": 0,
       "relisted": false
     },
@@ -12401,7 +12405,7 @@
       "country": "US",
       "firstSeen": "2026-11-25T21:57:26.000Z",
       "discoveredAt": "2026-11-25T22:24:16.867Z",
-      "daysListed": 12,
+      "daysListed": 13,
       "relistCount": 0,
       "relisted": false
     },
@@ -12426,7 +12430,8 @@
       "discoveredAt": "2026-11-25T12:24:19.170Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616715",
@@ -12449,7 +12454,8 @@
       "discoveredAt": "2026-11-12T20:25:37.284Z",
       "daysListed": 26,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616439",
@@ -12471,7 +12477,8 @@
       "discoveredAt": "2026-11-25T18:24:41.124Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616819",
@@ -12493,7 +12500,8 @@
       "discoveredAt": "2026-11-25T15:25:23.813Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616670",
@@ -12516,7 +12524,8 @@
       "discoveredAt": "2026-11-25T14:44:04.260Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616773",
@@ -12539,7 +12548,8 @@
       "discoveredAt": "2026-11-25T08:24:39.625Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616769",
@@ -12561,7 +12571,8 @@
       "discoveredAt": "2026-11-25T11:25:34.779Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616777",
@@ -12584,7 +12595,8 @@
       "discoveredAt": "2026-11-25T11:25:34.779Z",
       "daysListed": 13,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616594",
@@ -12609,7 +12621,8 @@
       "discoveredAt": "2026-09-15T04:24:48.367Z",
       "daysListed": 84,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616590",
@@ -12634,7 +12647,8 @@
       "discoveredAt": "2026-09-15T07:24:32.168Z",
       "daysListed": 84,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-2k-8217343003",
@@ -13937,7 +13951,7 @@
       "country": "US",
       "firstSeen": "2026-11-24T21:52:12.000Z",
       "discoveredAt": "2026-11-24T22:25:08.624Z",
-      "daysListed": 13,
+      "daysListed": 14,
       "relistCount": 0,
       "relisted": false
     },
@@ -13966,7 +13980,7 @@
       "country": "US",
       "firstSeen": "2026-11-24T21:43:52.000Z",
       "discoveredAt": "2026-11-24T22:25:08.624Z",
-      "daysListed": 13,
+      "daysListed": 14,
       "relistCount": 0,
       "relisted": false
     },
@@ -13989,9 +14003,10 @@
       "country": "US",
       "firstSeen": "2026-11-24T22:21:16.375Z",
       "discoveredAt": "2026-11-24T22:25:08.624Z",
-      "daysListed": 13,
+      "daysListed": 14,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616833",
@@ -14014,7 +14029,8 @@
       "discoveredAt": "2026-11-24T20:24:58.982Z",
       "daysListed": 14,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616772",
@@ -14037,7 +14053,8 @@
       "discoveredAt": "2026-11-24T15:25:06.725Z",
       "daysListed": 14,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616447",
@@ -14059,7 +14076,8 @@
       "discoveredAt": "2026-08-21T13:43:13.171Z",
       "daysListed": 109,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-epicgames-6270596004",
@@ -15242,6 +15260,29 @@
       "relisted": false
     },
     {
+      "id": "ph-blizzard-R028381",
+      "title": "Blizzard 2027 Summer Internships - Environment Art",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-24T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Environment-Art_R028381",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-11-24T00:00:00.000Z",
+      "discoveredAt": "2026-11-25T01:25:07.329Z",
+      "daysListed": 14,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "ph-activision-R028393",
       "title": "Senior Director, People Consulting",
       "tech": [],
@@ -15378,7 +15419,8 @@
       "discoveredAt": "2026-09-25T12:25:00.409Z",
       "daysListed": 74,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616598",
@@ -15402,7 +15444,8 @@
       "discoveredAt": "2026-09-25T12:25:00.409Z",
       "daysListed": 74,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616160",
@@ -15425,7 +15468,8 @@
       "discoveredAt": "2026-07-21T21:23:36.362Z",
       "daysListed": 140,
       "relistCount": 3,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616616",
@@ -15448,7 +15492,8 @@
       "discoveredAt": "2026-11-23T18:25:12.892Z",
       "daysListed": 15,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616606",
@@ -15471,7 +15516,8 @@
       "discoveredAt": "2026-09-30T03:26:13.625Z",
       "daysListed": 69,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-roblox-8260128",
@@ -16445,7 +16491,7 @@
       "country": "US",
       "firstSeen": "2026-11-20T21:57:26.000Z",
       "discoveredAt": "2026-11-20T22:25:05.300Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -16471,7 +16517,7 @@
       "country": "US",
       "firstSeen": "2026-11-20T21:44:16.000Z",
       "discoveredAt": "2026-11-20T22:25:05.300Z",
-      "daysListed": 17,
+      "daysListed": 18,
       "relistCount": 0,
       "relisted": false
     },
@@ -17573,7 +17619,7 @@
       "country": "US",
       "firstSeen": "2026-11-19T22:12:30.000Z",
       "discoveredAt": "2026-11-19T22:22:22.494Z",
-      "daysListed": 18,
+      "daysListed": 19,
       "relistCount": 0,
       "relisted": false
     },
@@ -17599,7 +17645,7 @@
       "country": "US",
       "firstSeen": "2026-11-19T21:36:12.000Z",
       "discoveredAt": "2026-11-19T22:22:22.494Z",
-      "daysListed": 18,
+      "daysListed": 19,
       "relistCount": 0,
       "relisted": false
     },
@@ -17624,7 +17670,8 @@
       "discoveredAt": "2026-11-16T15:26:27.273Z",
       "daysListed": 22,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108380",
@@ -17647,7 +17694,8 @@
       "discoveredAt": "2026-11-20T05:24:37.002Z",
       "daysListed": 18,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108155",
@@ -17669,7 +17717,8 @@
       "discoveredAt": "2026-09-16T02:24:48.179Z",
       "daysListed": 83,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616748",
@@ -17692,7 +17741,8 @@
       "discoveredAt": "2026-11-19T12:24:53.205Z",
       "daysListed": 19,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616441",
@@ -17714,7 +17764,8 @@
       "discoveredAt": "2026-11-05T17:25:00.376Z",
       "daysListed": 33,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616344",
@@ -17736,7 +17787,8 @@
       "discoveredAt": "2026-07-29T15:24:51.831Z",
       "daysListed": 132,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "sr-frimastudio-744000162603809",
@@ -18848,32 +18900,6 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028375",
-      "title": "Blizzard 2027 Summer Internships - Character Art",
-      "tech": [
-        "Maya",
-        "Blender"
-      ],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-19T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Character-Art_R028375",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-11-19T00:00:00.000Z",
-      "discoveredAt": "2026-11-19T22:22:22.494Z",
-      "daysListed": 19,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-blizzard-R028377",
       "title": "Blizzard 2027 Summer Internships - Game Design (Systems Design)",
       "tech": [
@@ -18895,6 +18921,32 @@
       "country": "US",
       "firstSeen": "2026-11-19T00:00:00.000Z",
       "discoveredAt": "2026-11-20T08:24:30.915Z",
+      "daysListed": 19,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028375",
+      "title": "Blizzard 2027 Summer Internships - Character Art",
+      "tech": [
+        "Maya",
+        "Blender"
+      ],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-19T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Character-Art_R028375",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-11-19T00:00:00.000Z",
+      "discoveredAt": "2026-11-19T22:22:22.494Z",
       "daysListed": 19,
       "relistCount": 0,
       "relisted": false
@@ -19414,7 +19466,8 @@
       "discoveredAt": "2026-11-18T23:24:54.348Z",
       "daysListed": 19,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616709",
@@ -19434,9 +19487,10 @@
       "tech": [],
       "firstSeen": "2026-11-18T22:07:28.822Z",
       "discoveredAt": "2026-11-18T22:12:01.366Z",
-      "daysListed": 19,
+      "daysListed": 20,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616330",
@@ -19459,7 +19513,8 @@
       "discoveredAt": "2026-08-05T15:58:24.774Z",
       "daysListed": 125,
       "relistCount": 3,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616386",
@@ -19481,7 +19536,8 @@
       "discoveredAt": "2026-08-21T14:25:16.746Z",
       "daysListed": 109,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-roblox-8335319",
@@ -20629,29 +20685,6 @@
       "relisted": false
     },
     {
-      "id": "ph-wbgames-R000109989",
-      "title": "Artiste de contenu avancé.e/ Advanced Content Artist",
-      "tech": [],
-      "studio": "Warner Bros. Games",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Montreal, Quebec, Canada",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-18T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Montreal-888-boul-De-Maisonneuve-Est/Artiste-avance--contenu---Advanced-Artist--Content_R000109989-2",
-      "parent": "Warner Bros. Games",
-      "_src": "Warner Bros. Games",
-      "country": "CA",
-      "firstSeen": "2026-11-18T00:00:00.000Z",
-      "discoveredAt": "2026-11-18T18:25:46.512Z",
-      "daysListed": 20,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "wk-devoted-studios-1-D7FDB8C95A",
       "title": "Unreal Engine Programmer (mid-senior)",
       "studio": "Devoted Studios",
@@ -20752,7 +20785,7 @@
       "country": "CA",
       "firstSeen": "2026-11-17T21:36:08.000Z",
       "discoveredAt": "2026-11-17T22:24:51.628Z",
-      "daysListed": 20,
+      "daysListed": 21,
       "relistCount": 0,
       "relisted": false
     },
@@ -20776,7 +20809,8 @@
       "discoveredAt": "2026-11-10T23:36:57.538Z",
       "daysListed": 27,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616662",
@@ -20799,7 +20833,8 @@
       "discoveredAt": "2026-11-02T07:25:08.899Z",
       "daysListed": 36,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2514972",
@@ -20822,7 +20857,8 @@
       "discoveredAt": "2026-08-17T09:09:23.561Z",
       "daysListed": 113,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-tripledotstudios-5040702101",
@@ -21779,29 +21815,6 @@
       "relisted": true
     },
     {
-      "id": "ph-activision-R027990",
-      "title": "Activision 2027 Summer Internships - MBA",
-      "tech": [],
-      "studio": "Activision (HQ)",
-      "discipline": "Other",
-      "workType": "Unknown",
-      "location": "Santa Monica, California, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-17T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Santa-Monica/Activision-2027-Summer-Internships---MBA_R027990",
-      "parent": "Activision",
-      "_src": "Activision (HQ)",
-      "country": "US",
-      "firstSeen": "2026-09-09T00:00:00.000Z",
-      "discoveredAt": "2026-09-09T21:24:42.199Z",
-      "daysListed": 90,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
       "id": "ph-wbgames-R000109951",
       "title": "Associate Artist, Marketing",
       "tech": [],
@@ -22139,7 +22152,7 @@
       "country": "US",
       "firstSeen": "2026-11-16T21:54:40.000Z",
       "discoveredAt": "2026-11-16T22:25:50.082Z",
-      "daysListed": 21,
+      "daysListed": 22,
       "relistCount": 0,
       "relisted": false
     },
@@ -22165,7 +22178,7 @@
       "country": "US",
       "firstSeen": "2026-11-16T21:27:31.000Z",
       "discoveredAt": "2026-11-16T22:25:50.082Z",
-      "daysListed": 21,
+      "daysListed": 22,
       "relistCount": 0,
       "relisted": false
     },
@@ -22190,7 +22203,8 @@
       "discoveredAt": "2026-10-14T12:24:57.781Z",
       "daysListed": 55,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-sega-JR100220",
@@ -22213,7 +22227,8 @@
       "discoveredAt": "2026-10-14T12:24:57.781Z",
       "daysListed": 55,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-scopely-5482240008",
@@ -23107,6 +23122,29 @@
       "relisted": false
     },
     {
+      "id": "ph-blizzard-R028347",
+      "title": "Blizzard 2027 Summer Internships - Applied Science (PhD)",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Other",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-11-16T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Applied-Science_R028347",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-11-16T00:00:00.000Z",
+      "discoveredAt": "2026-11-16T19:25:42.742Z",
+      "daysListed": 22,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "ph-blizzard-R028307",
       "title": "Associate Content Specialist - Temp (Overwatch) | Irvine, CA",
       "tech": [],
@@ -23607,7 +23645,8 @@
       "discoveredAt": "2026-08-12T14:18:57.846Z",
       "daysListed": 118,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616695",
@@ -23630,7 +23669,8 @@
       "discoveredAt": "2026-11-13T16:25:13.782Z",
       "daysListed": 25,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616655",
@@ -23652,7 +23692,8 @@
       "discoveredAt": "2026-10-29T09:25:41.711Z",
       "daysListed": 40,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615956",
@@ -23675,7 +23716,8 @@
       "discoveredAt": "2026-09-03T10:26:15.862Z",
       "daysListed": 96,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-roblox-8310779",
@@ -24776,7 +24818,7 @@
       "country": "CA",
       "firstSeen": "2026-11-12T22:00:07.176Z",
       "discoveredAt": "2026-11-12T23:24:18.776Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -24803,7 +24845,7 @@
       "country": "US",
       "firstSeen": "2026-11-12T21:35:54.000Z",
       "discoveredAt": "2026-11-12T23:24:18.776Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -24826,7 +24868,7 @@
       "country": "TR",
       "firstSeen": "2026-11-12T21:34:17.973Z",
       "discoveredAt": "2026-11-12T23:24:18.776Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -24849,7 +24891,7 @@
       "country": "TR",
       "firstSeen": "2026-11-12T21:33:16.926Z",
       "discoveredAt": "2026-11-12T23:24:18.776Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -24875,7 +24917,7 @@
       "country": "TR",
       "firstSeen": "2026-11-12T21:31:13.932Z",
       "discoveredAt": "2026-11-12T23:24:18.776Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -24900,7 +24942,7 @@
       "country": "TR",
       "firstSeen": "2026-11-12T21:30:02.946Z",
       "discoveredAt": "2026-11-12T23:24:18.776Z",
-      "daysListed": 25,
+      "daysListed": 26,
       "relistCount": 0,
       "relisted": false
     },
@@ -24926,7 +24968,8 @@
       "discoveredAt": "2026-09-29T04:25:22.168Z",
       "daysListed": 70,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616717",
@@ -24948,7 +24991,8 @@
       "discoveredAt": "2026-11-12T20:11:15.102Z",
       "daysListed": 26,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616690",
@@ -24971,7 +25015,8 @@
       "discoveredAt": "2026-11-12T14:25:10.101Z",
       "daysListed": 26,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-epicgames-6242337004",
@@ -25966,29 +26011,6 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028355",
-      "title": "Employee Relations Specialist (6-month FTC)",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "People & Ops",
-      "workType": "Unknown",
-      "location": "London, United Kingdom",
-      "region": "Europe",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-12T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/London---King---Ampersand/Employee-Relations-Specialist--6-month-FTC-_R028355-1",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "GB",
-      "firstSeen": "2026-11-12T00:00:00.000Z",
-      "discoveredAt": "2026-11-12T19:25:29.420Z",
-      "daysListed": 26,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-king-R028355",
       "title": "Employee Relations Specialist (6-month FTC)",
       "tech": [],
@@ -26178,7 +26200,8 @@
       "discoveredAt": "2026-11-11T17:26:02.697Z",
       "daysListed": 27,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616613",
@@ -26201,7 +26224,8 @@
       "discoveredAt": "2026-10-12T11:25:14.979Z",
       "daysListed": 57,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-mobentertainment-5282815007",
@@ -27082,29 +27106,6 @@
       "relisted": true
     },
     {
-      "id": "ph-blizzard-R028354",
-      "title": "Commercial & Privacy Paralegal | 12 month FTC",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "People & Ops",
-      "workType": "Unknown",
-      "location": "London, United Kingdom",
-      "region": "Europe",
-      "seniority": "Mid",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-11-11T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/London---King---Ampersand/Commercial---Privacy-Paralegal---12-month-FTC_R028354-1",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "GB",
-      "firstSeen": "2026-11-11T00:00:00.000Z",
-      "discoveredAt": "2026-11-11T13:25:33.863Z",
-      "daysListed": 27,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-activision-R028354",
       "title": "Commercial & Privacy Paralegal | 12 month FTC",
       "tech": [],
@@ -27358,7 +27359,7 @@
       "country": "CA",
       "firstSeen": "2026-11-10T21:40:58.000Z",
       "discoveredAt": "2026-11-10T22:27:06.727Z",
-      "daysListed": 27,
+      "daysListed": 28,
       "relistCount": 0,
       "relisted": false
     },
@@ -27385,7 +27386,8 @@
       "discoveredAt": "2026-11-11T02:25:07.904Z",
       "daysListed": 27,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615752",
@@ -27408,7 +27410,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 160,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "gh-epicgames-6254629004",
@@ -28473,7 +28476,7 @@
       "country": "US",
       "firstSeen": "2026-11-09T21:59:08.000Z",
       "discoveredAt": "2026-11-09T22:24:04.135Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -28497,7 +28500,7 @@
       "country": "CA",
       "firstSeen": "2026-11-09T21:44:24.681Z",
       "discoveredAt": "2026-11-09T22:24:04.135Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -28548,7 +28551,8 @@
       "discoveredAt": "2026-11-09T19:25:04.767Z",
       "daysListed": 29,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "gh-2k-8046872003",
@@ -29774,7 +29778,8 @@
       "discoveredAt": "2026-11-05T15:24:18.450Z",
       "daysListed": 33,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-sega-JR100228",
@@ -29797,7 +29802,8 @@
       "discoveredAt": "2026-11-04T08:25:10.506Z",
       "daysListed": 34,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-sega-JR100193",
@@ -29820,7 +29826,8 @@
       "discoveredAt": "2026-09-02T07:25:40.946Z",
       "daysListed": 97,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-sega-JR100103",
@@ -29843,7 +29850,8 @@
       "discoveredAt": "2026-08-07T13:25:32.990Z",
       "daysListed": 123,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-sega-JR100048",
@@ -29866,7 +29874,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 215,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-sega-JR100144",
@@ -29889,7 +29898,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 169,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R104655",
@@ -29912,7 +29922,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R104366",
@@ -29934,7 +29945,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R106420",
@@ -29957,7 +29969,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R105686",
@@ -29981,7 +29994,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R105688",
@@ -30006,7 +30020,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R105952",
@@ -30028,7 +30043,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R104426",
@@ -30050,7 +30066,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R105151",
@@ -30073,7 +30090,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107836",
@@ -30096,7 +30114,8 @@
       "discoveredAt": "2026-07-22T05:23:23.436Z",
       "daysListed": 139,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107842",
@@ -30118,7 +30137,8 @@
       "discoveredAt": "2026-07-29T08:20:31.329Z",
       "daysListed": 132,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107830",
@@ -30141,7 +30161,8 @@
       "discoveredAt": "2026-07-22T05:23:23.436Z",
       "daysListed": 139,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107833",
@@ -30164,7 +30185,8 @@
       "discoveredAt": "2026-07-22T05:23:23.436Z",
       "daysListed": 139,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107813",
@@ -30187,7 +30209,8 @@
       "discoveredAt": "2026-07-17T06:23:53.773Z",
       "daysListed": 144,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107812",
@@ -30210,7 +30233,8 @@
       "discoveredAt": "2026-07-17T06:23:53.773Z",
       "daysListed": 144,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107811",
@@ -30233,7 +30257,8 @@
       "discoveredAt": "2026-07-17T06:23:53.773Z",
       "daysListed": 144,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107808",
@@ -30256,7 +30281,8 @@
       "discoveredAt": "2026-07-17T06:23:53.773Z",
       "daysListed": 144,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107809",
@@ -30279,7 +30305,8 @@
       "discoveredAt": "2026-07-17T06:23:53.773Z",
       "daysListed": 144,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R104908",
@@ -30302,7 +30329,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 177,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107518",
@@ -30325,7 +30353,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 187,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107266",
@@ -30348,7 +30377,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107229",
@@ -30372,7 +30402,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R105955",
@@ -30394,7 +30425,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108332",
@@ -30416,7 +30448,8 @@
       "discoveredAt": "2026-11-06T10:25:38.092Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108349",
@@ -30439,7 +30472,8 @@
       "discoveredAt": "2026-11-06T06:25:19.532Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108351",
@@ -30461,7 +30495,8 @@
       "discoveredAt": "2026-11-06T06:25:19.532Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108352",
@@ -30484,7 +30519,8 @@
       "discoveredAt": "2026-11-06T06:25:19.532Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108356",
@@ -30507,7 +30543,8 @@
       "discoveredAt": "2026-11-06T05:25:43.175Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108355",
@@ -30532,7 +30569,8 @@
       "discoveredAt": "2026-11-06T05:25:43.175Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108344",
@@ -30555,7 +30593,8 @@
       "discoveredAt": "2026-11-05T08:25:12.607Z",
       "daysListed": 33,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108327",
@@ -30580,7 +30619,8 @@
       "discoveredAt": "2026-11-02T02:42:13.629Z",
       "daysListed": 36,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108305",
@@ -30603,7 +30643,8 @@
       "discoveredAt": "2026-10-26T02:08:29.345Z",
       "daysListed": 43,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108277",
@@ -30626,7 +30667,8 @@
       "discoveredAt": "2026-10-16T10:21:58.668Z",
       "daysListed": 53,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108263",
@@ -30649,7 +30691,8 @@
       "discoveredAt": "2026-10-16T10:21:58.668Z",
       "daysListed": 53,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R108201",
@@ -30672,7 +30715,8 @@
       "discoveredAt": "2026-10-08T15:25:56.646Z",
       "daysListed": 61,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R106377",
@@ -30694,7 +30738,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107344",
@@ -30717,7 +30762,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 202,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107363",
@@ -30740,7 +30786,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 201,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R104428",
@@ -30762,7 +30809,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 205,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107659",
@@ -30785,7 +30833,8 @@
       "discoveredAt": "2026-09-14T18:26:29.752Z",
       "daysListed": 85,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107127",
@@ -30808,7 +30857,8 @@
       "discoveredAt": "2026-08-12T17:57:10.231Z",
       "daysListed": 118,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-lightspeed-R107810",
@@ -30831,7 +30881,8 @@
       "discoveredAt": "2026-07-17T06:23:53.773Z",
       "daysListed": 144,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616560",
@@ -30853,7 +30904,8 @@
       "discoveredAt": "2026-09-30T14:26:45.195Z",
       "daysListed": 69,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616656",
@@ -30876,7 +30928,8 @@
       "discoveredAt": "2026-09-29T19:48:55.841Z",
       "daysListed": 70,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616529",
@@ -30899,7 +30952,8 @@
       "discoveredAt": "2026-09-21T19:40:20.777Z",
       "daysListed": 78,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616284",
@@ -30922,7 +30976,8 @@
       "discoveredAt": "2026-09-22T16:24:48.395Z",
       "daysListed": 77,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615964",
@@ -30945,7 +31000,8 @@
       "discoveredAt": "2026-07-09T19:06:59.893Z",
       "daysListed": 152,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616286",
@@ -30969,7 +31025,8 @@
       "discoveredAt": "2026-09-09T14:26:44.020Z",
       "daysListed": 90,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615661",
@@ -30993,7 +31050,8 @@
       "discoveredAt": "2026-09-08T15:24:57.834Z",
       "daysListed": 91,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616599",
@@ -31017,7 +31075,8 @@
       "discoveredAt": "2026-09-25T13:25:39.691Z",
       "daysListed": 74,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616280",
@@ -31042,7 +31101,8 @@
       "discoveredAt": "2026-09-25T19:25:35.317Z",
       "daysListed": 74,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2515085",
@@ -31064,7 +31124,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 3,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615749",
@@ -31087,7 +31148,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616485",
@@ -31110,7 +31172,8 @@
       "discoveredAt": "2026-09-07T16:24:13.069Z",
       "daysListed": 92,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616040",
@@ -31135,7 +31198,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616269",
@@ -31160,7 +31224,8 @@
       "discoveredAt": "2026-08-19T14:06:55.568Z",
       "daysListed": 111,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616587",
@@ -31183,7 +31248,8 @@
       "discoveredAt": "2026-09-14T19:26:20.131Z",
       "daysListed": 85,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616445",
@@ -31205,7 +31271,8 @@
       "discoveredAt": "2026-09-11T13:25:29.899Z",
       "daysListed": 88,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616171",
@@ -31228,7 +31295,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616230",
@@ -31251,7 +31319,8 @@
       "discoveredAt": "2026-07-28T14:48:59.167Z",
       "daysListed": 133,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615802",
@@ -31274,7 +31343,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 160,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616260",
@@ -31297,7 +31367,8 @@
       "discoveredAt": "2026-07-28T18:24:41.416Z",
       "daysListed": 133,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616516",
@@ -31321,7 +31392,8 @@
       "discoveredAt": "2026-11-06T20:25:30.965Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616754",
@@ -31344,7 +31416,8 @@
       "discoveredAt": "2026-11-06T10:25:38.092Z",
       "daysListed": 32,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616621",
@@ -31366,7 +31439,8 @@
       "discoveredAt": "2026-09-25T14:25:21.937Z",
       "daysListed": 74,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616530",
@@ -31391,7 +31465,8 @@
       "discoveredAt": "2026-11-05T17:25:00.376Z",
       "daysListed": 33,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616691",
@@ -31414,7 +31489,8 @@
       "discoveredAt": "2026-10-28T08:24:36.212Z",
       "daysListed": 41,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616697",
@@ -31438,7 +31514,8 @@
       "discoveredAt": "2026-11-03T22:33:23.308Z",
       "daysListed": 34,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616743",
@@ -31461,7 +31538,8 @@
       "discoveredAt": "2026-11-03T15:26:30.825Z",
       "daysListed": 35,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616711",
@@ -31483,7 +31561,8 @@
       "discoveredAt": "2026-10-30T20:25:07.045Z",
       "daysListed": 39,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616636",
@@ -31505,7 +31584,8 @@
       "discoveredAt": "2026-10-29T17:17:03.433Z",
       "daysListed": 40,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616733",
@@ -31527,7 +31607,8 @@
       "discoveredAt": "2026-10-29T17:17:03.433Z",
       "daysListed": 40,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616011",
@@ -31549,7 +31630,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616630",
@@ -31572,7 +31654,8 @@
       "discoveredAt": "2026-10-15T14:25:44.016Z",
       "daysListed": 54,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616349",
@@ -31594,7 +31677,8 @@
       "discoveredAt": "2026-08-20T15:57:40.747Z",
       "daysListed": 110,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615753",
@@ -31617,7 +31701,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 160,
       "relistCount": 4,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616677",
@@ -31639,7 +31724,8 @@
       "discoveredAt": "2026-10-15T13:26:38.537Z",
       "daysListed": 54,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616561",
@@ -31662,7 +31748,8 @@
       "discoveredAt": "2026-10-06T11:24:43.833Z",
       "daysListed": 63,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616698",
@@ -31685,7 +31772,8 @@
       "discoveredAt": "2026-10-20T14:25:20.315Z",
       "daysListed": 49,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616057",
@@ -31707,7 +31795,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616639",
@@ -31730,7 +31819,8 @@
       "discoveredAt": "2026-10-20T15:17:18.758Z",
       "daysListed": 49,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616238",
@@ -31753,7 +31843,8 @@
       "discoveredAt": "2026-10-20T10:16:40.789Z",
       "daysListed": 49,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616440",
@@ -31775,7 +31866,8 @@
       "discoveredAt": "2026-08-21T13:20:50.998Z",
       "daysListed": 109,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616029",
@@ -31797,7 +31889,8 @@
       "discoveredAt": "2026-10-14T20:26:20.462Z",
       "daysListed": 55,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616452",
@@ -31820,7 +31913,8 @@
       "discoveredAt": "2026-10-16T16:26:13.297Z",
       "daysListed": 53,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616457",
@@ -31843,7 +31937,8 @@
       "discoveredAt": "2026-10-16T15:25:16.317Z",
       "daysListed": 53,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616392",
@@ -31865,7 +31960,8 @@
       "discoveredAt": "2026-09-01T19:25:00.756Z",
       "daysListed": 98,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615824",
@@ -31888,7 +31984,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 160,
       "relistCount": 4,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616678",
@@ -31910,7 +32007,8 @@
       "discoveredAt": "2026-10-15T14:25:44.016Z",
       "daysListed": 54,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616003",
@@ -31932,7 +32030,8 @@
       "discoveredAt": "2026-07-07T01:46:04.158Z",
       "daysListed": 161,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616666",
@@ -31955,7 +32054,8 @@
       "discoveredAt": "2026-10-01T12:27:08.642Z",
       "daysListed": 68,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616680",
@@ -31979,7 +32079,8 @@
       "discoveredAt": "2026-10-09T23:25:56.211Z",
       "daysListed": 59,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616359",
@@ -32004,7 +32105,8 @@
       "discoveredAt": "2026-08-19T20:20:38.066Z",
       "daysListed": 111,
       "relistCount": 2,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616327",
@@ -32027,7 +32129,8 @@
       "discoveredAt": "2026-08-19T19:24:47.821Z",
       "daysListed": 111,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616091",
@@ -32049,9 +32152,10 @@
       ],
       "firstSeen": "2026-10-05T21:25:43.126Z",
       "discoveredAt": "2026-10-05T21:30:30.655Z",
-      "daysListed": 63,
+      "daysListed": 64,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616660",
@@ -32073,7 +32177,8 @@
       "discoveredAt": "2026-10-09T16:25:48.103Z",
       "daysListed": 60,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616647",
@@ -32095,7 +32200,8 @@
       "discoveredAt": "2026-10-09T16:25:48.103Z",
       "daysListed": 60,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616258",
@@ -32116,9 +32222,10 @@
       "country": "US",
       "firstSeen": "2026-07-07T21:45:57.995Z",
       "discoveredAt": "2026-07-07T21:50:31.677Z",
-      "daysListed": 153,
+      "daysListed": 154,
       "relistCount": 3,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616588",
@@ -32141,7 +32248,8 @@
       "discoveredAt": "2026-10-08T10:25:20.490Z",
       "daysListed": 61,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616646",
@@ -32164,7 +32272,8 @@
       "discoveredAt": "2026-10-08T07:25:06.135Z",
       "daysListed": 61,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615987",
@@ -32186,7 +32295,8 @@
       "discoveredAt": "2026-10-07T18:25:27.537Z",
       "daysListed": 62,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616552",
@@ -32209,7 +32319,8 @@
       "discoveredAt": "2026-10-07T14:25:17.824Z",
       "daysListed": 62,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2615890",
@@ -32234,7 +32345,8 @@
       "discoveredAt": "2026-07-23T14:24:49.724Z",
       "daysListed": 138,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616198",
@@ -32257,7 +32369,8 @@
       "discoveredAt": "2026-07-09T19:06:59.893Z",
       "daysListed": 152,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "wd-unity-JOBREQ-2616263",
@@ -32280,7 +32393,8 @@
       "discoveredAt": "2026-09-01T10:19:06.721Z",
       "daysListed": 98,
       "relistCount": 1,
-      "relisted": true
+      "relisted": true,
+      "_carry": 1
     },
     {
       "id": "ashby-gardens-bb6bdd98-ca95-4966-9f08-feb8cfa81b49",
@@ -32443,7 +32557,7 @@
       "country": "ES",
       "firstSeen": "2026-11-06T22:16:24.000Z",
       "discoveredAt": "2026-11-06T22:24:00.861Z",
-      "daysListed": 31,
+      "daysListed": 32,
       "relistCount": 0,
       "relisted": false
     },
@@ -32470,7 +32584,7 @@
       "country": "GB",
       "firstSeen": "2026-11-06T22:16:22.000Z",
       "discoveredAt": "2026-11-06T22:24:00.861Z",
-      "daysListed": 31,
+      "daysListed": 32,
       "relistCount": 0,
       "relisted": false
     },
@@ -33549,7 +33663,7 @@
       "country": "US",
       "firstSeen": "2026-11-05T22:00:39.000Z",
       "discoveredAt": "2026-11-05T22:25:27.415Z",
-      "daysListed": 32,
+      "daysListed": 33,
       "relistCount": 0,
       "relisted": false
     },
@@ -33576,7 +33690,7 @@
       "country": "US",
       "firstSeen": "2026-11-05T21:51:41.000Z",
       "discoveredAt": "2026-11-05T22:25:27.415Z",
-      "daysListed": 32,
+      "daysListed": 33,
       "relistCount": 0,
       "relisted": false
     },
@@ -34504,7 +34618,7 @@
       "country": "CA",
       "firstSeen": "2026-11-04T22:10:23.000Z",
       "discoveredAt": "2026-11-04T22:24:41.608Z",
-      "daysListed": 33,
+      "daysListed": 34,
       "relistCount": 0,
       "relisted": false
     },
@@ -34534,7 +34648,7 @@
       "country": "CA",
       "firstSeen": "2026-11-04T21:24:44.000Z",
       "discoveredAt": "2026-11-04T21:24:48.739Z",
-      "daysListed": 33,
+      "daysListed": 34,
       "relistCount": 0,
       "relisted": false
     },
@@ -35918,7 +36032,7 @@
       "country": "US",
       "firstSeen": "2026-11-03T22:21:28.000Z",
       "discoveredAt": "2026-11-03T22:33:23.308Z",
-      "daysListed": 34,
+      "daysListed": 35,
       "relistCount": 0,
       "relisted": false
     },
@@ -35944,7 +36058,7 @@
       "country": "US",
       "firstSeen": "2026-11-03T21:30:02.000Z",
       "discoveredAt": "2026-11-03T21:36:03.859Z",
-      "daysListed": 34,
+      "daysListed": 35,
       "relistCount": 0,
       "relisted": false
     },
@@ -36119,6 +36233,32 @@
       "country": "GB",
       "firstSeen": "2026-11-03T17:45:21.000Z",
       "discoveredAt": "2026-11-03T18:19:19.296Z",
+      "daysListed": 35,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "gh-sonyinteractiveentertainmentglobal-6237585004",
+      "title": "UX Designer, Payments and Commerce ",
+      "tech": [
+        "Accessibility"
+      ],
+      "studio": "Sony Interactive (HQ)",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "United States, San Diego, CA",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": "$130K–$194K",
+      "yoe": 3,
+      "postedAt": "2026-11-03T12:22:38-05:00",
+      "deadline": null,
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237585004",
+      "parent": "Sony Interactive",
+      "_src": "Sony Interactive (HQ)",
+      "country": "US",
+      "firstSeen": "2026-11-03T17:22:38.000Z",
+      "discoveredAt": "2026-11-03T17:30:43.281Z",
       "daysListed": 35,
       "relistCount": 0,
       "relisted": false
@@ -37620,7 +37760,7 @@
       "country": "US",
       "firstSeen": "2026-10-30T22:09:25.000Z",
       "discoveredAt": "2026-10-30T22:24:56.577Z",
-      "daysListed": 38,
+      "daysListed": 39,
       "relistCount": 0,
       "relisted": false
     },
@@ -38942,6 +39082,32 @@
       "relisted": false
     },
     {
+      "id": "ph-activision-R028287",
+      "title": "Senior Expert ARM Kernel Developer – RICOCHET - Central Technology",
+      "tech": [
+        "C++",
+        "Anti-Cheat"
+      ],
+      "studio": "Activision (HQ)",
+      "discipline": "Engineering",
+      "workType": "Unknown",
+      "location": "Sherman Oaks, California, United States of America",
+      "region": "North America",
+      "seniority": "Senior",
+      "salary": "$167K–$309K",
+      "yoe": 10,
+      "postedAt": "2026-10-30T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Sherman-Oaks/Senior-Expert-ARM-Kernel-Developer---RICOCHET---Central-Technology_R028287-1",
+      "parent": "Activision",
+      "_src": "Activision (HQ)",
+      "country": "US",
+      "firstSeen": "2026-10-30T00:00:00.000Z",
+      "discoveredAt": "2026-10-30T21:18:21.772Z",
+      "daysListed": 39,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "gh-nintendo-4435315009",
       "title": "Principal, eCommerce Product Management",
       "tech": [
@@ -39015,7 +39181,7 @@
       "country": "US",
       "firstSeen": "2026-10-29T22:20:33.000Z",
       "discoveredAt": "2026-10-29T23:25:32.822Z",
-      "daysListed": 39,
+      "daysListed": 40,
       "relistCount": 0,
       "relisted": false
     },
@@ -39041,7 +39207,7 @@
       "country": "US",
       "firstSeen": "2026-10-29T21:27:05.000Z",
       "discoveredAt": "2026-10-29T22:14:03.720Z",
-      "daysListed": 39,
+      "daysListed": 40,
       "relistCount": 0,
       "relisted": false
     },
@@ -40131,7 +40297,7 @@
       "country": "US",
       "firstSeen": "2026-10-28T22:13:54.000Z",
       "discoveredAt": "2026-10-28T22:25:38.926Z",
-      "daysListed": 40,
+      "daysListed": 41,
       "relistCount": 0,
       "relisted": false
     },
@@ -40155,7 +40321,7 @@
       "country": "US",
       "firstSeen": "2026-10-28T21:43:34.000Z",
       "discoveredAt": "2026-10-28T22:25:38.926Z",
-      "daysListed": 40,
+      "daysListed": 41,
       "relistCount": 0,
       "relisted": false
     },
@@ -40710,6 +40876,29 @@
       "relisted": false
     },
     {
+      "id": "ph-activision-R027974",
+      "title": "Marketing Senior Specialist, Call of Duty",
+      "tech": [],
+      "studio": "Activision (HQ)",
+      "discipline": "Marketing",
+      "workType": "Unknown",
+      "location": "London, United Kingdom",
+      "region": "Europe",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-10-28T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/London---King---Ampersand/Senior-Specialist--Franchise-GTM_R027974",
+      "parent": "Activision",
+      "_src": "Activision (HQ)",
+      "country": "GB",
+      "firstSeen": "2026-08-14T00:00:00.000Z",
+      "discoveredAt": "2026-08-14T22:17:34.567Z",
+      "daysListed": 116,
+      "relistCount": 1,
+      "relisted": true
+    },
+    {
       "id": "ph-activision-R027907",
       "title": "Senior Lighting Artist - Sledgehammer Games",
       "tech": [
@@ -41041,7 +41230,7 @@
       "country": "US",
       "firstSeen": "2026-10-27T22:11:26.000Z",
       "discoveredAt": "2026-10-27T22:24:40.432Z",
-      "daysListed": 41,
+      "daysListed": 42,
       "relistCount": 0,
       "relisted": false
     },
@@ -41998,7 +42187,7 @@
       "country": "US",
       "firstSeen": "2026-10-26T21:30:49.000Z",
       "discoveredAt": "2026-10-26T22:25:49.080Z",
-      "daysListed": 42,
+      "daysListed": 43,
       "relistCount": 0,
       "relisted": false
     },
@@ -42800,7 +42989,7 @@
       "country": "US",
       "firstSeen": "2026-10-23T22:23:02.000Z",
       "discoveredAt": "2026-10-23T23:24:29.840Z",
-      "daysListed": 45,
+      "daysListed": 46,
       "relistCount": 0,
       "relisted": false
     },
@@ -43436,6 +43625,29 @@
       "relisted": false
     },
     {
+      "id": "ph-blizzard-R028327",
+      "title": "Social Media Manager (Contractor) | Diablo | Irvine, CA or Remote (US)",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Marketing",
+      "workType": "Remote",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": "$89K–$165K",
+      "yoe": 3,
+      "postedAt": "2026-10-23T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Social-Media-Manager---Diablo---Irvine--CA-or-Remote--US-_R028327",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-10-23T00:00:00.000Z",
+      "discoveredAt": "2026-10-25T07:24:14.218Z",
+      "daysListed": 46,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "wk-velanstudios-D08889DCD2",
       "title": "Combat Designer (Senior+)",
       "studio": "Velan Studios",
@@ -43712,7 +43924,7 @@
       "country": "US",
       "firstSeen": "2026-10-22T21:44:46.000Z",
       "discoveredAt": "2026-10-22T22:24:32.487Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -44690,7 +44902,7 @@
       "country": "US",
       "firstSeen": "2026-10-21T21:39:04.000Z",
       "discoveredAt": "2026-10-21T22:26:15.441Z",
-      "daysListed": 47,
+      "daysListed": 48,
       "relistCount": 0,
       "relisted": false
     },
@@ -45744,6 +45956,29 @@
       "relisted": false
     },
     {
+      "id": "ph-blizzard-R028300",
+      "title": "Production Manager, Art Cosmetics | Overwatch - Irvine, CA",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Production",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": "$99K–$184K",
+      "yoe": 8,
+      "postedAt": "2026-10-21T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Production-Manager--Art-Cosmetics---Overwatch---Irvine--CA_R028300",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-10-20T00:00:00.000Z",
+      "discoveredAt": "2026-10-21T07:54:18.937Z",
+      "daysListed": 49,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "ph-activision-R027967",
       "title": "Animation Director - Sledgehammer Games",
       "tech": [],
@@ -45767,117 +46002,48 @@
       "relisted": true
     },
     {
-      "id": "ph-activision-R027967",
-      "title": "Animation Director - Sledgehammer Games",
-      "tech": [],
-      "studio": "Sledgehammer Games",
-      "discipline": "Animation",
-      "workType": "Unknown",
-      "location": "San Mateo, California, United States of America",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$137K–$253K",
-      "yoe": 12,
-      "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/San-Mateo/Animation-Director---Sledgehammer-Games_R027967",
-      "parent": "Activision",
-      "_src": "Activision (HQ)",
-      "country": "US",
-      "firstSeen": "2026-08-14T00:00:00.000Z",
-      "discoveredAt": "2026-08-14T22:17:34.567Z",
-      "daysListed": 116,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
-      "id": "ph-wbgames-R000107473",
-      "title": "Advanced Product Manager",
-      "tech": [],
-      "studio": "Warner Bros. Games",
-      "discipline": "Production",
-      "workType": "Remote",
-      "location": "Remote, Utah, United States of America",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": "$123K–$228K",
-      "yoe": 7,
-      "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Remote-Utah/Advanced-Product-Manager_R000107473",
-      "parent": "Warner Bros. Games",
-      "_src": "Warner Bros. Games",
-      "country": "US",
-      "firstSeen": "2026-08-10T00:00:00.000Z",
-      "discoveredAt": "2026-08-10T21:25:19.591Z",
-      "daysListed": 120,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
-      "id": "ph-wbgames-R000106740",
-      "title": "Senior Designer, Combat",
+      "id": "ph-wbgames-R000109059",
+      "title": "Advanced Designer, Systems",
       "tech": [],
       "studio": "Warner Bros. Games",
       "discipline": "Design",
       "workType": "Unknown",
-      "location": "Chicago, Illinois, United States of America",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": "$90K–$166K",
-      "yoe": null,
-      "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/IL-Chicago-2650A-W-Bradley-Place/Senior-Designer--Combat_R000106740-1",
-      "parent": "Warner Bros. Games",
-      "_src": "Warner Bros. Games",
-      "country": "US",
-      "firstSeen": "2026-07-01T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 160,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
-      "id": "ph-wbgames-R000107473",
-      "title": "Advanced Product Manager",
-      "tech": [],
-      "studio": "Warner Bros. Games",
-      "discipline": "Production",
-      "workType": "Remote",
-      "location": "Remote, Utah, United States of America",
+      "location": "Salt Lake City, Utah, United States of America",
       "region": "North America",
       "seniority": "Mid",
-      "salary": "$123K–$228K",
-      "yoe": 7,
+      "salary": null,
+      "yoe": null,
       "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Remote-Utah/Advanced-Product-Manager_R000107473",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Designer--Systems_R000109059",
       "parent": "Warner Bros. Games",
       "_src": "Warner Bros. Games",
       "country": "US",
-      "firstSeen": "2026-08-10T00:00:00.000Z",
-      "discoveredAt": "2026-08-10T21:25:19.591Z",
-      "daysListed": 120,
+      "firstSeen": "2026-09-23T00:00:00.000Z",
+      "discoveredAt": "2026-09-23T16:27:11.500Z",
+      "daysListed": 76,
       "relistCount": 1,
       "relisted": true
     },
     {
-      "id": "ph-wbgames-R000106740",
-      "title": "Senior Designer, Combat",
+      "id": "ph-wbgames-R000109059",
+      "title": "Advanced Designer, Systems",
       "tech": [],
       "studio": "Warner Bros. Games",
       "discipline": "Design",
       "workType": "Unknown",
-      "location": "Chicago, Illinois, United States of America",
+      "location": "Salt Lake City, Utah, United States of America",
       "region": "North America",
-      "seniority": "Senior",
-      "salary": "$90K–$166K",
+      "seniority": "Mid",
+      "salary": null,
       "yoe": null,
       "postedAt": "2026-10-21T00:00:00.000+0000",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/IL-Chicago-2650A-W-Bradley-Place/Senior-Designer--Combat_R000106740-1",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Designer--Systems_R000109059",
       "parent": "Warner Bros. Games",
       "_src": "Warner Bros. Games",
       "country": "US",
-      "firstSeen": "2026-07-01T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 160,
+      "firstSeen": "2026-09-23T00:00:00.000Z",
+      "discoveredAt": "2026-09-23T16:27:11.500Z",
+      "daysListed": 76,
       "relistCount": 1,
       "relisted": true
     },
@@ -45975,7 +46141,7 @@
       "country": "US",
       "firstSeen": "2026-10-20T21:34:46.000Z",
       "discoveredAt": "2026-10-20T22:25:20.055Z",
-      "daysListed": 48,
+      "daysListed": 49,
       "relistCount": 0,
       "relisted": false
     },
@@ -47076,31 +47242,6 @@
       "relisted": false
     },
     {
-      "id": "ph-blizzard-R028303",
-      "title": "Senior Layout Artist - Temp (SFD / Cinematics)",
-      "tech": [
-        "Rigging"
-      ],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Art",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-10-20T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Senior-Layout-Artist---Temp--SFD---Cinematics-_R028303",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-10-20T00:00:00.000Z",
-      "discoveredAt": "2026-10-21T07:54:18.937Z",
-      "daysListed": 49,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "ph-activision-R027957",
       "title": "2027 Winter Co-Ops - Software Development - Demonware (Dublin)",
       "tech": [
@@ -47297,7 +47438,7 @@
       "country": "CA",
       "firstSeen": "2026-10-19T21:45:47.363Z",
       "discoveredAt": "2026-10-19T22:24:56.482Z",
-      "daysListed": 49,
+      "daysListed": 50,
       "relistCount": 0,
       "relisted": false
     },
@@ -47628,32 +47769,6 @@
       "daysListed": 50,
       "relistCount": 0,
       "relisted": false
-    },
-    {
-      "id": "ph-activision-R027803",
-      "title": "Expert Engineer, Security - Central Technology",
-      "tech": [
-        "C++",
-        "Anti-Cheat"
-      ],
-      "studio": "Demonware",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "Vancouver, British Columbia, Canada",
-      "region": "North America",
-      "seniority": "Mid",
-      "salary": "$124K–$229K",
-      "yoe": 8,
-      "postedAt": "2026-10-19T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Vancouver---Activision---Demonware/Expert-Engineer--Security---Central-Technology_R027803-1",
-      "parent": "Activision",
-      "_src": "Activision (HQ)",
-      "country": "CA",
-      "firstSeen": "2026-07-17T00:00:00.000Z",
-      "discoveredAt": "2026-07-18T01:21:30.851Z",
-      "daysListed": 144,
-      "relistCount": 2,
-      "relisted": true
     },
     {
       "id": "ph-activision-R027803",
@@ -48783,7 +48898,7 @@
       "daysListed": 53,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 2
+      "_carry": 3
     },
     {
       "id": "mscareers-1970393557041533",
@@ -48814,7 +48929,7 @@
       "daysListed": 53,
       "relistCount": 0,
       "relisted": false,
-      "_carry": 2
+      "_carry": 3
     },
     {
       "id": "gh-sonyinteractiveentertainmentglobal-6223950004",
@@ -48836,7 +48951,7 @@
       "country": "US",
       "firstSeen": "2026-10-15T21:34:23.000Z",
       "discoveredAt": "2026-10-15T22:25:01.936Z",
-      "daysListed": 53,
+      "daysListed": 54,
       "relistCount": 0,
       "relisted": false
     },
@@ -49767,7 +49882,7 @@
       "country": "US",
       "firstSeen": "2026-10-14T22:17:51.000Z",
       "discoveredAt": "2026-10-14T22:24:45.206Z",
-      "daysListed": 54,
+      "daysListed": 55,
       "relistCount": 0,
       "relisted": false
     },
@@ -49793,7 +49908,7 @@
       "country": "US",
       "firstSeen": "2026-10-14T21:32:00.000Z",
       "discoveredAt": "2026-10-14T22:24:45.206Z",
-      "daysListed": 54,
+      "daysListed": 55,
       "relistCount": 0,
       "relisted": false
     },
@@ -53448,7 +53563,7 @@
       "country": "AU",
       "firstSeen": "2026-10-06T22:15:43.642Z",
       "discoveredAt": "2026-10-06T22:26:14.269Z",
-      "daysListed": 62,
+      "daysListed": 63,
       "relistCount": 0,
       "relisted": false
     },
@@ -54178,7 +54293,7 @@
       "country": "US",
       "firstSeen": "2026-10-05T22:08:27.000Z",
       "discoveredAt": "2026-10-05T22:25:12.171Z",
-      "daysListed": 63,
+      "daysListed": 64,
       "relistCount": 0,
       "relisted": false
     },
@@ -54206,7 +54321,7 @@
       "country": "US",
       "firstSeen": "2026-10-05T21:37:38.000Z",
       "discoveredAt": "2026-10-05T22:25:12.171Z",
-      "daysListed": 63,
+      "daysListed": 64,
       "relistCount": 0,
       "relisted": false
     },
@@ -55948,7 +56063,7 @@
       "country": "US",
       "firstSeen": "2026-09-30T21:58:34.000Z",
       "discoveredAt": "2026-09-30T22:25:47.466Z",
-      "daysListed": 68,
+      "daysListed": 69,
       "relistCount": 0,
       "relisted": false
     },
@@ -55978,7 +56093,7 @@
       "country": "US",
       "firstSeen": "2026-09-30T21:55:43.000Z",
       "discoveredAt": "2026-09-30T22:25:47.466Z",
-      "daysListed": 68,
+      "daysListed": 69,
       "relistCount": 0,
       "relisted": false
     },
@@ -56400,7 +56515,7 @@
       "country": "US",
       "firstSeen": "2026-09-29T21:51:28.000Z",
       "discoveredAt": "2026-09-29T22:24:43.679Z",
-      "daysListed": 69,
+      "daysListed": 70,
       "relistCount": 0,
       "relisted": false
     },
@@ -56929,29 +57044,6 @@
       "firstSeen": "2026-09-29T01:16:40.230Z",
       "discoveredAt": "2026-09-29T01:25:17.667Z",
       "daysListed": 70,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "ph-blizzard-R028154",
-      "title": "Lead UI Engineer - STARCRAFT | Irvine, CA",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "Irvine, California, United States of America",
-      "region": "North America",
-      "seniority": "Lead",
-      "salary": "$124K–$229K",
-      "yoe": 8,
-      "postedAt": "2026-09-29T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Lead-UI-Engineer---StarCraft---Irvine--CA_R028154",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "US",
-      "firstSeen": "2026-09-12T00:00:00.000Z",
-      "discoveredAt": "2026-09-13T07:24:20.904Z",
-      "daysListed": 87,
       "relistCount": 0,
       "relisted": false
     },
@@ -59521,7 +59613,7 @@
       "country": "US",
       "firstSeen": "2026-09-23T21:45:09.000Z",
       "discoveredAt": "2026-09-23T22:25:26.732Z",
-      "daysListed": 75,
+      "daysListed": 76,
       "relistCount": 0,
       "relisted": false
     },
@@ -59951,7 +60043,7 @@
       "country": "US",
       "firstSeen": "2026-09-22T22:20:10.000Z",
       "discoveredAt": "2026-09-22T22:35:14.637Z",
-      "daysListed": 76,
+      "daysListed": 77,
       "relistCount": 0,
       "relisted": false
     },
@@ -59983,7 +60075,7 @@
       "_src": "The Believer Company",
       "firstSeen": "2026-09-22T22:19:47.285Z",
       "discoveredAt": "2026-09-22T22:24:48.973Z",
-      "daysListed": 76,
+      "daysListed": 77,
       "relistCount": 0,
       "relisted": false
     },
@@ -61471,6 +61563,29 @@
       "country": "US",
       "firstSeen": "2026-09-17T00:28:35.000Z",
       "discoveredAt": "2026-09-17T01:24:55.360Z",
+      "daysListed": 82,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R028139",
+      "title": "Mission Designer - STARCRAFT | Irvine, CA",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Irvine, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-09-17T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Mission-Designer---STARCRAFT---Irvine--CA_R028139",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "US",
+      "firstSeen": "2026-09-17T00:00:00.000Z",
+      "discoveredAt": "2026-09-18T07:24:11.481Z",
       "daysListed": 82,
       "relistCount": 0,
       "relisted": false
@@ -63126,7 +63241,7 @@
       "country": "CN",
       "firstSeen": "2026-09-14T21:37:50.596Z",
       "discoveredAt": "2026-09-14T23:18:46.905Z",
-      "daysListed": 84,
+      "daysListed": 85,
       "relistCount": 0,
       "relisted": false
     },
@@ -63838,7 +63953,7 @@
       "country": "US",
       "firstSeen": "2026-09-11T21:37:05.000Z",
       "discoveredAt": "2026-09-11T21:53:23.109Z",
-      "daysListed": 87,
+      "daysListed": 88,
       "relistCount": 0,
       "relisted": false
     },
@@ -64314,7 +64429,7 @@
       "country": "US",
       "firstSeen": "2026-09-10T21:51:41.000Z",
       "discoveredAt": "2026-09-10T22:25:17.773Z",
-      "daysListed": 88,
+      "daysListed": 89,
       "relistCount": 0,
       "relisted": false
     },
@@ -65012,6 +65127,29 @@
       "relisted": false
     },
     {
+      "id": "ph-activision-R028074",
+      "title": "Activision 2027 Summer Internships - VFX",
+      "tech": [],
+      "studio": "Treyarch",
+      "discipline": "Art",
+      "workType": "Unknown",
+      "location": "Playa Vista, California, United States of America",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-09-09T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Playa-Vista/Activision-2027-Summer-Internships---VFX_R028074",
+      "parent": "Activision",
+      "_src": "Activision (HQ)",
+      "country": "US",
+      "firstSeen": "2026-09-09T00:00:00.000Z",
+      "discoveredAt": "2026-09-09T21:24:42.199Z",
+      "daysListed": 90,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "ph-activision-R028087",
       "title": "Senior Level Designer - Raven - Middleton, WI",
       "tech": [],
@@ -65129,7 +65267,7 @@
       "country": "CY",
       "firstSeen": "2026-09-08T22:15:45.756Z",
       "discoveredAt": "2026-09-08T22:24:20.946Z",
-      "daysListed": 90,
+      "daysListed": 91,
       "relistCount": 0,
       "relisted": false
     },
@@ -65770,7 +65908,7 @@
       "country": "US",
       "firstSeen": "2026-09-04T21:31:44.000Z",
       "discoveredAt": "2026-09-04T21:40:01.994Z",
-      "daysListed": 94,
+      "daysListed": 95,
       "relistCount": 0,
       "relisted": false
     },
@@ -66623,7 +66761,7 @@
       "country": "US",
       "firstSeen": "2026-09-01T22:22:18.000Z",
       "discoveredAt": "2026-09-01T23:24:47.996Z",
-      "daysListed": 97,
+      "daysListed": 98,
       "relistCount": 0,
       "relisted": false
     },
@@ -67175,6 +67313,29 @@
       "daysListed": 99,
       "relistCount": 0,
       "relisted": false
+    },
+    {
+      "id": "ph-blizzard-R027461",
+      "title": "Senior Data Analyst",
+      "tech": [],
+      "studio": "Blizzard Entertainment",
+      "discipline": "Data & Analytics",
+      "workType": "Unknown",
+      "location": "Shanghai, China",
+      "region": "Asia-Pacific",
+      "seniority": "Senior",
+      "salary": null,
+      "yoe": null,
+      "postedAt": "2026-08-31T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Shanghai---Blizzard---Room-501/Senior-Data-Analyst_R027461",
+      "parent": "Blizzard Entertainment",
+      "_src": "Blizzard Entertainment",
+      "country": "CN",
+      "firstSeen": "2026-05-13T00:00:00.000Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 209,
+      "relistCount": 2,
+      "relisted": true
     },
     {
       "id": "wk-sperasoft-D2224959AE",
@@ -67800,7 +67961,7 @@
       "country": "US",
       "firstSeen": "2026-08-27T21:53:16.341Z",
       "discoveredAt": "2026-08-27T22:24:38.435Z",
-      "daysListed": 102,
+      "daysListed": 103,
       "relistCount": 0,
       "relisted": false
     },
@@ -67824,7 +67985,7 @@
       "country": "US",
       "firstSeen": "2026-08-27T21:37:21.000Z",
       "discoveredAt": "2026-08-27T22:24:38.435Z",
-      "daysListed": 102,
+      "daysListed": 103,
       "relistCount": 0,
       "relisted": false
     },
@@ -68059,7 +68220,7 @@
       "country": "US",
       "firstSeen": "2026-08-26T21:34:34.000Z",
       "discoveredAt": "2026-08-26T22:25:15.805Z",
-      "daysListed": 103,
+      "daysListed": 104,
       "relistCount": 0,
       "relisted": false
     },
@@ -68667,7 +68828,7 @@
       "country": "US",
       "firstSeen": "2026-08-24T22:09:19.000Z",
       "discoveredAt": "2026-08-24T22:22:26.101Z",
-      "daysListed": 105,
+      "daysListed": 106,
       "relistCount": 0,
       "relisted": false
     },
@@ -69026,7 +69187,7 @@
       "country": "US",
       "firstSeen": "2026-08-21T22:21:18.000Z",
       "discoveredAt": "2026-08-21T22:51:41.500Z",
-      "daysListed": 108,
+      "daysListed": 109,
       "relistCount": 0,
       "relisted": false
     },
@@ -71046,7 +71207,7 @@
       "country": "US",
       "firstSeen": "2026-08-13T22:04:50.000Z",
       "discoveredAt": "2026-08-13T22:13:25.103Z",
-      "daysListed": 116,
+      "daysListed": 117,
       "relistCount": 0,
       "relisted": false
     },
@@ -72531,6 +72692,29 @@
       "relisted": false
     },
     {
+      "id": "ph-activision-R025769",
+      "title": "Expert Level Designer (Single Player) - Sledgehammer Games",
+      "tech": [],
+      "studio": "Sledgehammer Games",
+      "discipline": "Design",
+      "workType": "Unknown",
+      "location": "Toronto, Ontario, Canada",
+      "region": "North America",
+      "seniority": "Mid",
+      "salary": "$147K–$190K",
+      "yoe": 8,
+      "postedAt": "2026-08-06T00:00:00.000+0000",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Toronto---Activision---Sledgehammer-Games/Expert-Level-Designer_R025769",
+      "parent": "Activision",
+      "_src": "Activision (HQ)",
+      "country": "CA",
+      "firstSeen": "2026-04-21T00:00:00.000Z",
+      "discoveredAt": "2026-07-07T01:46:04.158Z",
+      "daysListed": 231,
+      "relistCount": 2,
+      "relisted": true
+    },
+    {
       "id": "wk-vertigogames-B3EC0EE20D",
       "title": "Game Developer - New Grad",
       "studio": "Vertigo Games",
@@ -73474,7 +73658,7 @@
       "country": "US",
       "firstSeen": "2026-07-31T21:50:53.000Z",
       "discoveredAt": "2026-07-31T22:00:36.991Z",
-      "daysListed": 129,
+      "daysListed": 130,
       "relistCount": 0,
       "relisted": false
     },
@@ -75079,7 +75263,7 @@
       "country": "US",
       "firstSeen": "2026-07-21T21:39:04.000Z",
       "discoveredAt": "2026-07-21T22:19:29.313Z",
-      "daysListed": 139,
+      "daysListed": 140,
       "relistCount": 0,
       "relisted": false
     },
@@ -75105,7 +75289,7 @@
       "country": "US",
       "firstSeen": "2026-07-21T21:31:28.000Z",
       "discoveredAt": "2026-07-22T23:22:51.655Z",
-      "daysListed": 139,
+      "daysListed": 140,
       "relistCount": 0,
       "relisted": false
     },
@@ -76401,7 +76585,7 @@
       "country": "US",
       "firstSeen": "2026-07-13T21:33:55.000Z",
       "discoveredAt": "2026-07-13T21:47:36.595Z",
-      "daysListed": 147,
+      "daysListed": 148,
       "relistCount": 0,
       "relisted": false
     },
@@ -78338,7 +78522,7 @@
       "country": "GB",
       "firstSeen": "2026-06-26T22:04:52.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 164,
+      "daysListed": 165,
       "relistCount": 0,
       "relisted": false
     },
@@ -78368,7 +78552,7 @@
       "country": "CA",
       "firstSeen": "2026-06-26T22:03:58.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 164,
+      "daysListed": 165,
       "relistCount": 0,
       "relisted": false
     },
@@ -78397,7 +78581,7 @@
       "country": "US",
       "firstSeen": "2026-06-26T22:03:19.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 164,
+      "daysListed": 165,
       "relistCount": 0,
       "relisted": false
     },
@@ -78426,7 +78610,7 @@
       "country": "US",
       "firstSeen": "2026-06-26T22:02:29.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 164,
+      "daysListed": 165,
       "relistCount": 0,
       "relisted": false
     },
@@ -78455,7 +78639,7 @@
       "country": "US",
       "firstSeen": "2026-06-26T22:01:26.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 164,
+      "daysListed": 165,
       "relistCount": 0,
       "relisted": false
     },
@@ -78864,29 +79048,6 @@
       "relisted": true
     },
     {
-      "id": "ph-blizzard-R027383",
-      "title": "Senior Manager, Hearthstone Product Management",
-      "tech": [],
-      "studio": "Blizzard Entertainment",
-      "discipline": "Production",
-      "workType": "Unknown",
-      "location": "Shanghai, China",
-      "region": "Asia-Pacific",
-      "seniority": "Senior",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-06-24T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Shanghai---Blizzard---Room-501/Senior-Manager--Hearthstone-Product-Management_R027383",
-      "parent": "Blizzard Entertainment",
-      "_src": "Blizzard Entertainment",
-      "country": "CN",
-      "firstSeen": "2026-04-28T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 224,
-      "relistCount": 1,
-      "relisted": true
-    },
-    {
       "id": "ph-activision-R026825",
       "title": "Lead - Quest Designer",
       "tech": [],
@@ -79171,29 +79332,6 @@
       "daysListed": 168,
       "relistCount": 0,
       "relisted": false
-    },
-    {
-      "id": "ph-activision-R026872",
-      "title": "Directeur.trice associé.e en technologie – Associate Director of Technology - Beenox",
-      "tech": [],
-      "studio": "Beenox",
-      "discipline": "Engineering",
-      "workType": "Unknown",
-      "location": "Montreal, Quebec, Canada",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": null,
-      "yoe": null,
-      "postedAt": "2026-06-23T00:00:00.000+0000",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Montreal---Activision--Beenox/Directeurtrice-associe-en-technologie---Associate-Director-of-Technology---Beenox_R026872",
-      "parent": "Activision",
-      "_src": "Activision (HQ)",
-      "country": "CA",
-      "firstSeen": "2026-04-10T00:00:00.000Z",
-      "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 242,
-      "relistCount": 2,
-      "relisted": true
     },
     {
       "id": "ph-activision-R026872",
@@ -81038,7 +81176,7 @@
       "country": "US",
       "firstSeen": "2026-06-05T21:57:17.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 185,
+      "daysListed": 186,
       "relistCount": 0,
       "relisted": false
     },
@@ -81729,7 +81867,7 @@
       "country": "CA",
       "firstSeen": "2026-06-04T22:20:10.889Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 186,
+      "daysListed": 187,
       "relistCount": 0,
       "relisted": false
     },
@@ -82665,7 +82803,7 @@
       "country": "US",
       "firstSeen": "2026-05-27T21:54:28.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 194,
+      "daysListed": 195,
       "relistCount": 0,
       "relisted": false
     },
@@ -82693,7 +82831,7 @@
       "country": "US",
       "firstSeen": "2026-05-27T21:54:27.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 194,
+      "daysListed": 195,
       "relistCount": 0,
       "relisted": false
     },
@@ -83299,7 +83437,7 @@
       "country": "US",
       "firstSeen": "2026-05-19T21:53:04.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 202,
+      "daysListed": 203,
       "relistCount": 0,
       "relisted": false
     },
@@ -84220,7 +84358,7 @@
       "country": "US",
       "firstSeen": "2026-05-08T21:43:05.599Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 213,
+      "daysListed": 214,
       "relistCount": 0,
       "relisted": false
     },
@@ -84531,7 +84669,7 @@
       "country": "US",
       "firstSeen": "2026-05-06T21:28:11.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 215,
+      "daysListed": 216,
       "relistCount": 0,
       "relisted": false
     },
@@ -87266,7 +87404,7 @@
       "country": "US",
       "firstSeen": "2026-03-26T21:56:59.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 256,
+      "daysListed": 257,
       "relistCount": 0,
       "relisted": false
     },
@@ -88209,7 +88347,7 @@
       "country": "US",
       "firstSeen": "2026-03-11T21:34:39.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 271,
+      "daysListed": 272,
       "relistCount": 0,
       "relisted": false
     },
@@ -88868,7 +89006,7 @@
       "country": "US",
       "firstSeen": "2026-02-26T21:41:27.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 284,
+      "daysListed": 285,
       "relistCount": 0,
       "relisted": false
     },
@@ -89021,7 +89159,7 @@
       "country": "CN",
       "firstSeen": "2026-02-19T21:44:49.000Z",
       "discoveredAt": "2026-08-11T09:22:26.133Z",
-      "daysListed": 291,
+      "daysListed": 292,
       "relistCount": 0,
       "relisted": false
     },
@@ -89739,7 +89877,7 @@
       "country": "US",
       "firstSeen": "2026-01-28T22:14:12.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 313,
+      "daysListed": 314,
       "relistCount": 0,
       "relisted": false
     },
@@ -89978,7 +90116,7 @@
       "country": "US",
       "firstSeen": "2026-01-23T21:43:11.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 318,
+      "daysListed": 319,
       "relistCount": 0,
       "relisted": false
     },
@@ -90259,7 +90397,7 @@
       "country": "CA",
       "firstSeen": "2026-01-20T22:10:29.754Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 321,
+      "daysListed": 322,
       "relistCount": 0,
       "relisted": false
     },
@@ -91335,7 +91473,7 @@
       "country": "CA",
       "firstSeen": "2025-12-03T21:40:20.657Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 369,
+      "daysListed": 370,
       "relistCount": 0,
       "relisted": false
     },
@@ -91410,7 +91548,7 @@
       "country": "ES",
       "firstSeen": "2025-12-02T22:01:23.445Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 370,
+      "daysListed": 371,
       "relistCount": 0,
       "relisted": false
     },
@@ -91437,7 +91575,7 @@
       "country": "CA",
       "firstSeen": "2025-12-02T21:53:32.760Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 370,
+      "daysListed": 371,
       "relistCount": 0,
       "relisted": false
     },
@@ -91461,7 +91599,7 @@
       "country": "CA",
       "firstSeen": "2025-12-02T21:47:36.062Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 370,
+      "daysListed": 371,
       "relistCount": 0,
       "relisted": false
     },
@@ -92970,7 +93108,7 @@
       "_src": "Xsolla",
       "firstSeen": "2025-08-25T22:04:03.007Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 469,
+      "daysListed": 470,
       "relistCount": 0,
       "relisted": false
     },
@@ -92993,7 +93131,7 @@
       "_src": "Xsolla",
       "firstSeen": "2025-08-25T21:58:24.343Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 469,
+      "daysListed": 470,
       "relistCount": 0,
       "relisted": false
     },
@@ -93378,7 +93516,7 @@
       "country": "US",
       "firstSeen": "2025-07-17T22:22:54.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 508,
+      "daysListed": 509,
       "relistCount": 0,
       "relisted": false
     },
@@ -93635,7 +93773,7 @@
       "country": "US",
       "firstSeen": "2025-05-15T22:19:28.000Z",
       "discoveredAt": "2026-09-11T16:57:11.038Z",
-      "daysListed": 571,
+      "daysListed": 572,
       "relistCount": 0,
       "relisted": false
     },
@@ -95306,7 +95444,7 @@
       "country": "US",
       "firstSeen": "2025-01-15T21:24:26.252Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 691,
+      "daysListed": 692,
       "relistCount": 0,
       "relisted": false
     },
@@ -95408,7 +95546,7 @@
       "country": "US",
       "firstSeen": "2024-11-12T21:24:59.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 755,
+      "daysListed": 756,
       "relistCount": 0,
       "relisted": false
     },
@@ -95916,7 +96054,7 @@
       "country": "US",
       "firstSeen": "2023-11-09T21:45:07.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1124,
+      "daysListed": 1125,
       "relistCount": 0,
       "relisted": false
     },
@@ -95940,7 +96078,7 @@
       "country": "US",
       "firstSeen": "2023-11-09T21:44:37.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1124,
+      "daysListed": 1125,
       "relistCount": 0,
       "relisted": false
     },
@@ -95964,7 +96102,7 @@
       "country": "US",
       "firstSeen": "2023-11-09T21:43:39.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1124,
+      "daysListed": 1125,
       "relistCount": 0,
       "relisted": false
     },
@@ -95988,7 +96126,7 @@
       "country": "US",
       "firstSeen": "2023-11-09T21:36:51.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1124,
+      "daysListed": 1125,
       "relistCount": 0,
       "relisted": false
     },
@@ -96012,7 +96150,7 @@
       "country": "US",
       "firstSeen": "2023-11-09T21:34:17.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1124,
+      "daysListed": 1125,
       "relistCount": 0,
       "relisted": false
     },
@@ -96379,7 +96517,7 @@
       "country": "US",
       "firstSeen": "2023-02-28T22:04:27.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1378,
+      "daysListed": 1379,
       "relistCount": 0,
       "relisted": false
     },
@@ -96402,7 +96540,7 @@
       "country": "US",
       "firstSeen": "2023-02-14T22:16:23.068Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1392,
+      "daysListed": 1393,
       "relistCount": 0,
       "relisted": false
     },
@@ -96425,7 +96563,7 @@
       "country": "US",
       "firstSeen": "2023-02-14T22:15:26.245Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1392,
+      "daysListed": 1393,
       "relistCount": 0,
       "relisted": false
     },
@@ -96448,7 +96586,7 @@
       "country": "CA",
       "firstSeen": "2023-02-14T22:14:26.944Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1392,
+      "daysListed": 1393,
       "relistCount": 0,
       "relisted": false
     },
@@ -96471,7 +96609,7 @@
       "country": "US",
       "firstSeen": "2023-02-14T22:14:01.963Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1392,
+      "daysListed": 1393,
       "relistCount": 0,
       "relisted": false
     },
@@ -96494,7 +96632,7 @@
       "country": "CA",
       "firstSeen": "2023-02-14T22:12:53.848Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1392,
+      "daysListed": 1393,
       "relistCount": 0,
       "relisted": false
     },
@@ -96937,7 +97075,7 @@
       "country": "US",
       "firstSeen": "2022-03-09T22:03:41.315Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 1734,
+      "daysListed": 1735,
       "relistCount": 0,
       "relisted": false
     },
@@ -97080,7 +97218,7 @@
       "country": "US",
       "firstSeen": "2021-04-09T22:01:02.000Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 2068,
+      "daysListed": 2069,
       "relistCount": 0,
       "relisted": false
     },
@@ -97506,7 +97644,7 @@
       "country": "CA",
       "firstSeen": "2026-12-07T21:24:31.121Z",
       "discoveredAt": "2026-12-07T21:24:31.121Z",
-      "daysListed": 0,
+      "daysListed": 1,
       "relistCount": 0,
       "relisted": false
     },
@@ -97968,7 +98106,7 @@
       "country": "CA",
       "firstSeen": "2026-12-01T21:24:42.821Z",
       "discoveredAt": "2026-12-01T21:24:42.821Z",
-      "daysListed": 6,
+      "daysListed": 7,
       "relistCount": 0,
       "relisted": false
     },
@@ -98830,29 +98968,6 @@
       "relisted": false
     },
     {
-      "id": "av-ea-216670",
-      "title": "Director, People Platform & Self-Service Experience",
-      "studio": "Electronic Arts (HQ)",
-      "discipline": "People & Ops",
-      "workType": "Unknown",
-      "location": "Los Angeles - Del Rey, United States of America; Vancouver, Canada, British Columbia",
-      "region": "North America",
-      "seniority": "Director+",
-      "salary": "$161K–$225K",
-      "yoe": 7,
-      "postedAt": null,
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Director-People-Platform-Self-Service-Experience/216670",
-      "parent": "Electronic Arts",
-      "_src": "Electronic Arts (HQ)",
-      "tech": [],
-      "country": "US",
-      "firstSeen": "2026-11-16T20:26:10.848Z",
-      "discoveredAt": "2026-11-16T20:26:10.848Z",
-      "daysListed": 22,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
       "id": "av-ea-216677",
       "title": "Senior Manager, PE Business Partner - Studios Technology",
       "studio": "Electronic Arts (HQ)",
@@ -99193,7 +99308,7 @@
       "country": "CA",
       "firstSeen": "2026-11-09T21:26:13.440Z",
       "discoveredAt": "2026-11-09T21:26:13.440Z",
-      "daysListed": 28,
+      "daysListed": 29,
       "relistCount": 0,
       "relisted": false
     },
@@ -99402,7 +99517,7 @@
       "country": "CA",
       "firstSeen": "2026-11-04T21:24:48.739Z",
       "discoveredAt": "2026-11-04T21:24:48.739Z",
-      "daysListed": 33,
+      "daysListed": 34,
       "relistCount": 0,
       "relisted": false
     },
@@ -99517,7 +99632,7 @@
       "country": "CA",
       "firstSeen": "2026-10-29T21:25:06.625Z",
       "discoveredAt": "2026-10-29T21:25:06.625Z",
-      "daysListed": 39,
+      "daysListed": 40,
       "relistCount": 0,
       "relisted": false
     },
@@ -100585,7 +100700,7 @@
       "country": "CA",
       "firstSeen": "2026-09-01T21:24:21.953Z",
       "discoveredAt": "2026-09-01T21:24:21.953Z",
-      "daysListed": 97,
+      "daysListed": 98,
       "relistCount": 0,
       "relisted": false
     },
@@ -101329,7 +101444,7 @@
       "country": "US",
       "firstSeen": "2026-11-25T21:24:28.038Z",
       "discoveredAt": "2026-11-25T21:24:28.038Z",
-      "daysListed": 12,
+      "daysListed": 13,
       "relistCount": 0,
       "relisted": false
     },
@@ -101352,7 +101467,7 @@
       "country": "CA",
       "firstSeen": "2026-10-06T21:25:11.320Z",
       "discoveredAt": "2026-10-06T21:25:11.320Z",
-      "daysListed": 62,
+      "daysListed": 63,
       "relistCount": 0,
       "relisted": false
     },
@@ -101697,7 +101812,7 @@
       "country": "US",
       "firstSeen": "2026-07-24T21:24:13.951Z",
       "discoveredAt": "2026-07-24T21:24:13.951Z",
-      "daysListed": 136,
+      "daysListed": 137,
       "relistCount": 0,
       "relisted": false
     },
@@ -101812,7 +101927,7 @@
       "country": "CA",
       "firstSeen": "2026-07-24T21:24:13.951Z",
       "discoveredAt": "2026-07-24T21:24:13.951Z",
-      "daysListed": 136,
+      "daysListed": 137,
       "relistCount": 0,
       "relisted": false
     },
@@ -101835,7 +101950,7 @@
       "country": "CA",
       "firstSeen": "2026-07-24T21:24:13.951Z",
       "discoveredAt": "2026-07-24T21:24:13.951Z",
-      "daysListed": 136,
+      "daysListed": 137,
       "relistCount": 0,
       "relisted": false
     },
@@ -102113,7 +102228,7 @@
       "country": "CA",
       "firstSeen": "2026-12-02T21:24:56.405Z",
       "discoveredAt": "2026-12-02T21:24:56.405Z",
-      "daysListed": 5,
+      "daysListed": 6,
       "relistCount": 0,
       "relisted": false
     },
@@ -102761,7 +102876,7 @@
       "country": "US",
       "firstSeen": "2026-10-22T21:24:57.838Z",
       "discoveredAt": "2026-10-22T21:24:57.838Z",
-      "daysListed": 46,
+      "daysListed": 47,
       "relistCount": 0,
       "relisted": false
     },
@@ -103014,7 +103129,7 @@
       "country": "US",
       "firstSeen": "2026-07-23T22:23:31.068Z",
       "discoveredAt": "2026-07-23T22:23:31.068Z",
-      "daysListed": 137,
+      "daysListed": 138,
       "relistCount": 0,
       "relisted": false
     },
@@ -103175,7 +103290,7 @@
       "country": "US",
       "firstSeen": "2026-11-30T21:25:03.600Z",
       "discoveredAt": "2026-11-30T21:25:03.600Z",
-      "daysListed": 7,
+      "daysListed": 8,
       "relistCount": 0,
       "relisted": false
     },
@@ -103729,7 +103844,7 @@
       "country": "CA",
       "firstSeen": "2026-11-18T21:48:10.660Z",
       "discoveredAt": "2026-11-18T21:48:10.660Z",
-      "daysListed": 19,
+      "daysListed": 20,
       "relistCount": 0,
       "relisted": false
     },
@@ -104148,7 +104263,7 @@
       "country": "US",
       "firstSeen": "2026-10-28T21:28:06.860Z",
       "discoveredAt": "2026-10-28T21:28:06.860Z",
-      "daysListed": 40,
+      "daysListed": 41,
       "relistCount": 0,
       "relisted": false
     },
@@ -104210,7 +104325,7 @@
       "salary": null,
       "yoe": null,
       "postedAt": null,
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Viewmodel-Animator-Apex-Legends-12-month-TFT/216507",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Viewmodel-Animator-12-month-TFT-Apex-Legends/216507",
       "parent": "Electronic Arts",
       "_src": "Electronic Arts (HQ)",
       "tech": [],
@@ -104746,7 +104861,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105103,7 +105218,7 @@
       "tech": [],
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105125,7 +105240,7 @@
       "tech": [],
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105612,6 +105727,28 @@
       "relisted": false
     },
     {
+      "id": "plarium-marketing-lead-837-1291",
+      "title": "Marketing Lead",
+      "tech": [],
+      "studio": "Plarium",
+      "discipline": "Marketing",
+      "workType": "Remote",
+      "location": "Europe",
+      "region": "Europe",
+      "seniority": "Lead",
+      "salary": null,
+      "yoe": null,
+      "postedAt": null,
+      "url": "https://company.plarium.com/en/career/marketing-lead-837-1291/",
+      "parent": "Plarium",
+      "_src": "Plarium",
+      "firstSeen": "2026-12-08T17:24:04.236Z",
+      "discoveredAt": "2026-12-08T17:24:04.236Z",
+      "daysListed": 0,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "plarium-marketing-lead-837-1281",
       "title": "Marketing Lead",
       "tech": [],
@@ -105631,28 +105768,6 @@
       "firstSeen": "2026-11-05T16:24:30.234Z",
       "discoveredAt": "2026-11-05T16:24:30.234Z",
       "daysListed": 33,
-      "relistCount": 0,
-      "relisted": false
-    },
-    {
-      "id": "plarium-marketing-lead-837-1291",
-      "title": "Marketing Lead",
-      "tech": [],
-      "studio": "Plarium",
-      "discipline": "Marketing",
-      "workType": "Remote",
-      "location": "Europe",
-      "region": "Europe",
-      "seniority": "Lead",
-      "salary": null,
-      "yoe": null,
-      "postedAt": null,
-      "url": "https://company.plarium.com/en/career/marketing-lead-837-1291/",
-      "parent": "Plarium",
-      "_src": "Plarium",
-      "firstSeen": "2026-12-08T17:24:04.236Z",
-      "discoveredAt": "2026-12-08T17:24:04.236Z",
-      "daysListed": 0,
       "relistCount": 0,
       "relisted": false
     },
@@ -105769,7 +105884,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105792,7 +105907,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105815,7 +105930,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105838,7 +105953,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105861,7 +105976,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105884,7 +105999,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -105907,7 +106022,7 @@
       "country": "GB",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -107243,7 +107358,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -107657,7 +107772,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -107910,7 +108025,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108438,7 +108553,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108507,7 +108622,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108529,7 +108644,7 @@
       "_src": "KRAFTON",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108551,7 +108666,7 @@
       "_src": "KRAFTON",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108574,7 +108689,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108597,7 +108712,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108620,7 +108735,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108643,7 +108758,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108689,7 +108804,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108737,7 +108852,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108760,7 +108875,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108783,7 +108898,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108806,7 +108921,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108831,7 +108946,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108854,7 +108969,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108877,7 +108992,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108900,7 +109015,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108923,7 +109038,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108946,7 +109061,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -108994,7 +109109,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109017,7 +109132,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109040,7 +109155,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109063,7 +109178,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109086,7 +109201,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109109,7 +109224,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109155,7 +109270,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109178,7 +109293,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109201,7 +109316,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109224,7 +109339,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109270,7 +109385,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109295,7 +109410,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109318,7 +109433,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109364,7 +109479,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109387,7 +109502,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109409,7 +109524,7 @@
       "_src": "KRAFTON",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109432,7 +109547,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109455,7 +109570,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109478,7 +109593,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109501,7 +109616,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109524,7 +109639,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109547,7 +109662,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109593,7 +109708,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109616,7 +109731,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109639,7 +109754,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -109662,7 +109777,7 @@
       "country": "KR",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -118636,7 +118751,7 @@
       "country": "US",
       "firstSeen": "2026-07-20T22:20:44.450Z",
       "discoveredAt": "2026-07-20T22:20:44.450Z",
-      "daysListed": 140,
+      "daysListed": 141,
       "relistCount": 0,
       "relisted": false
     },
@@ -120578,7 +120693,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120601,7 +120716,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120624,7 +120739,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120647,7 +120762,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120670,7 +120785,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120695,7 +120810,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120718,7 +120833,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120743,7 +120858,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120766,7 +120881,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120789,7 +120904,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120812,7 +120927,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120835,7 +120950,7 @@
       "country": "JP",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -120973,7 +121088,7 @@
       "country": "CY",
       "firstSeen": "2026-07-05T21:52:35.677Z",
       "discoveredAt": "2026-07-07T01:46:04.158Z",
-      "daysListed": 155,
+      "daysListed": 156,
       "relistCount": 0,
       "relisted": false
     },
@@ -121711,7 +121826,8 @@
       "discoveredAt": "2026-11-13T00:25:32.599Z",
       "daysListed": 25,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790319425306",
@@ -121734,7 +121850,8 @@
       "discoveredAt": "2026-11-10T01:24:01.876Z",
       "daysListed": 28,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790319354369",
@@ -121759,7 +121876,8 @@
       "discoveredAt": "2026-11-04T19:25:26.290Z",
       "daysListed": 34,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790319210998",
@@ -121782,7 +121900,8 @@
       "discoveredAt": "2026-10-28T18:34:49.947Z",
       "daysListed": 41,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790318883368",
@@ -121805,7 +121924,8 @@
       "discoveredAt": "2026-10-12T22:25:37.372Z",
       "daysListed": 56,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790318883356",
@@ -121828,7 +121948,8 @@
       "discoveredAt": "2026-10-10T18:48:36.152Z",
       "daysListed": 59,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790318858893",
@@ -121849,9 +121970,10 @@
       "country": "US",
       "firstSeen": "2026-10-08T22:17:34.384Z",
       "discoveredAt": "2026-10-08T22:17:34.384Z",
-      "daysListed": 60,
+      "daysListed": 61,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790318469454",
@@ -121874,7 +121996,8 @@
       "discoveredAt": "2026-09-14T18:26:29.752Z",
       "daysListed": 85,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790317054439",
@@ -121897,7 +122020,8 @@
       "discoveredAt": "2026-07-10T20:22:54.207Z",
       "daysListed": 151,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790319032635",
@@ -121920,7 +122044,8 @@
       "discoveredAt": "2026-10-20T22:52:34.693Z",
       "daysListed": 48,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "ef-netflix-790318938531",
@@ -121943,7 +122068,8 @@
       "discoveredAt": "2026-10-13T23:24:32.403Z",
       "daysListed": 55,
       "relistCount": 0,
-      "relisted": false
+      "relisted": false,
+      "_carry": 1
     },
     {
       "id": "bamboo-studiowildcard-66",
@@ -122597,7 +122723,7 @@
       "studio": "Coffee Stain Studios",
       "discipline": "Art",
       "workType": "Unknown",
-      "location": "Stockholm <h2 class=\" font-company-header text-block-title",
+      "location": "Stockholm <h2 class=\" font-company-header text-block-title mb-16 tex",
       "region": "Europe",
       "seniority": "Mid",
       "salary": null,
@@ -123144,6 +123270,29 @@
       "relisted": false
     },
     {
+      "id": "tt-rawfury-8857202",
+      "title": "Community Manager to Raw Fury",
+      "studio": "Raw Fury",
+      "discipline": "Marketing",
+      "workType": "Remote",
+      "location": "Remote, Stockholm",
+      "region": "Europe",
+      "seniority": "Mid",
+      "salary": null,
+      "yoe": null,
+      "postedAt": null,
+      "url": "https://jobs.rawfury.com/jobs/8857202-community-manager-to-raw-fury",
+      "parent": "Raw Fury",
+      "_src": "Raw Fury",
+      "tech": [],
+      "country": "SE",
+      "firstSeen": "2026-12-08T22:23:31.527Z",
+      "discoveredAt": "2026-12-08T22:23:31.527Z",
+      "daysListed": 0,
+      "relistCount": 0,
+      "relisted": false
+    },
+    {
       "id": "tt-rawfury-8790778",
       "title": "Raw Fury is hiring a Brand Manager",
       "studio": "Raw Fury",
@@ -123316,7 +123465,7 @@
       "studio": "Cast Iron Games",
       "discipline": "Art",
       "workType": "Onsite",
-      "location": "Wakefield, UK, Onsite <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" style=\"--block-title-color: rg",
+      "location": "Wakefield, UK, Onsite <section class=\"block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto\" style=\"--block-title-color: rgba(var(--",
       "region": "Europe",
       "seniority": "Lead",
       "salary": null,
@@ -123784,7 +123933,7 @@
       "country": "PL",
       "firstSeen": "2026-10-25T21:25:29.684Z",
       "discoveredAt": "2026-10-25T21:25:29.684Z",
-      "daysListed": 43,
+      "daysListed": 44,
       "relistCount": 0,
       "relisted": false
     },
@@ -123807,7 +123956,7 @@
       "country": "PL",
       "firstSeen": "2026-10-25T21:25:29.684Z",
       "discoveredAt": "2026-10-25T21:25:29.684Z",
-      "daysListed": 43,
+      "daysListed": 44,
       "relistCount": 0,
       "relisted": false
     },
@@ -123830,7 +123979,7 @@
       "country": "PL",
       "firstSeen": "2026-10-25T21:25:29.684Z",
       "discoveredAt": "2026-10-25T21:25:29.684Z",
-      "daysListed": 43,
+      "daysListed": 44,
       "relistCount": 0,
       "relisted": false
     },
@@ -123947,7 +124096,7 @@
       "country": "PL",
       "firstSeen": "2026-09-29T21:26:03.771Z",
       "discoveredAt": "2026-09-29T21:26:03.771Z",
-      "daysListed": 69,
+      "daysListed": 70,
       "relistCount": 0,
       "relisted": false
     },
@@ -123970,7 +124119,7 @@
       "country": "PL",
       "firstSeen": "2026-09-29T21:26:03.771Z",
       "discoveredAt": "2026-09-29T21:26:03.771Z",
-      "daysListed": 69,
+      "daysListed": 70,
       "relistCount": 0,
       "relisted": false
     },
@@ -124572,7 +124721,7 @@
       "country": "PL",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -124618,7 +124767,7 @@
       "country": "PL",
       "firstSeen": "2026-08-01T22:08:42.977Z",
       "discoveredAt": "2026-08-01T22:08:42.977Z",
-      "daysListed": 128,
+      "daysListed": 129,
       "relistCount": 0,
       "relisted": false
     },
@@ -124781,7 +124930,7 @@
       "country": "CA",
       "firstSeen": "2026-11-17T21:25:04.744Z",
       "discoveredAt": "2026-11-17T21:25:04.744Z",
-      "daysListed": 20,
+      "daysListed": 21,
       "relistCount": 0,
       "relisted": false
     },
@@ -139487,7 +139636,7 @@
         ]
       },
       "Sony Interactive (HQ)": {
-        "now": 204,
+        "now": 205,
         "d7": 196,
         "d30": 227,
         "ever": 234,
@@ -139522,7 +139671,7 @@
           202,
           202,
           207,
-          204
+          205
         ]
       },
       "Epic Games": {
@@ -139604,7 +139753,7 @@
         ]
       },
       "Electronic Arts (HQ)": {
-        "now": 298,
+        "now": 297,
         "d7": 293,
         "d30": 334,
         "ever": 364,
@@ -139639,7 +139788,7 @@
           283,
           283,
           291,
-          298
+          297
         ]
       },
       "Blizzard Entertainment": {
@@ -141047,7 +141196,7 @@
         ]
       },
       "Warner Bros. Games": {
-        "now": 17,
+        "now": 14,
         "d7": 17,
         "d30": 13,
         "ever": 26,
@@ -141082,7 +141231,7 @@
           18,
           19,
           17,
-          17
+          14
         ]
       },
       "Studio Wildcard": {
@@ -142490,7 +142639,7 @@
         ]
       },
       "Raw Fury": {
-        "now": 1,
+        "now": 2,
         "d7": 2,
         "d30": 1,
         "ever": 3,
@@ -142525,7 +142674,7 @@
           1,
           1,
           1,
-          1
+          2
         ]
       },
       "Wargaming": {
@@ -153995,7 +154144,7 @@
         ]
       },
       "Engineering": {
-        "now": 1574,
+        "now": 1572,
         "d7": 1605,
         "d30": 1775,
         "series": [
@@ -154028,11 +154177,11 @@
           1576,
           1580,
           1506,
-          1574
+          1572
         ]
       },
       "Marketing": {
-        "now": 385,
+        "now": 389,
         "d7": 395,
         "d30": 423,
         "series": [
@@ -154065,11 +154214,11 @@
           394,
           394,
           378,
-          385
+          389
         ]
       },
       "Production": {
-        "now": 544,
+        "now": 540,
         "d7": 556,
         "d30": 597,
         "series": [
@@ -154102,11 +154251,11 @@
           556,
           561,
           542,
-          544
+          540
         ]
       },
       "Data & Analytics": {
-        "now": 170,
+        "now": 171,
         "d7": 171,
         "d30": 178,
         "series": [
@@ -154139,11 +154288,11 @@
           172,
           171,
           167,
-          170
+          171
         ]
       },
       "Design": {
-        "now": 596,
+        "now": 599,
         "d7": 603,
         "d30": 647,
         "series": [
@@ -154176,7 +154325,7 @@
           612,
           608,
           595,
-          596
+          599
         ]
       },
       "Other": {
@@ -154291,7 +154440,7 @@
         ]
       },
       "People & Ops": {
-        "now": 136,
+        "now": 133,
         "d7": 144,
         "d30": 138,
         "series": [
@@ -154324,11 +154473,11 @@
           139,
           134,
           132,
-          136
+          133
         ]
       },
       "Animation": {
-        "now": 166,
+        "now": 165,
         "d7": 168,
         "d30": 165,
         "series": [
@@ -154361,7 +154510,7 @@
           167,
           168,
           165,
-          166
+          165
         ]
       },
       "IT & Security": {
@@ -154478,7 +154627,7 @@
     },
     "salary": {
       "now": 23,
-      "nowN": 1263,
+      "nowN": 1260,
       "d7": 23,
       "d7N": 1288,
       "d30": 22,
@@ -154557,7 +154706,7 @@
         "d30": 128
       },
       "Rigging": {
-        "now": 66,
+        "now": 65,
         "d7": 68,
         "d30": 63
       },
@@ -154702,7 +154851,7 @@
         "d30": 39
       },
       "Accessibility": {
-        "now": 58,
+        "now": 59,
         "d7": 60,
         "d30": 73
       },
