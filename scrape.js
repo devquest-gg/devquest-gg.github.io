@@ -7429,7 +7429,16 @@ async function probeUrl(url) {
     if (res.status === 403 || res.status === 429 || res.status >= 500) return "blocked"; // bot-wall / outage, not a real break
     if (/not[-_]?found|position_not_found|job-not-found|expired/i.test(res.url || "")) return "dead"; // redirected to a not-found page
     if (res.status >= 200 && res.status < 300) {
-      let body = ""; try { body = (await res.text()).slice(0, 60000); } catch (e) {}
+      // Test the page's visible markup only. Script/style/template blocks hold strings the page MIGHT
+      // show, not what it does show: Black Banner's careers page bundles its form's error copy
+      // ("This position is no longer accepting applications.") in an inline script, so every one of
+      // its live links read as dead (2026-12-12).
+      let body = "";
+      try {
+        body = (await res.text()).replace(/<script\b[\s\S]*?<\/script>/gi, " ")
+          .replace(/<style\b[\s\S]*?<\/style>/gi, " ").replace(/<template\b[\s\S]*?<\/template>/gi, " ")
+          .slice(0, 60000);
+      } catch (e) {}
       return SOFT404_RE.test(body) ? "dead" : "ok";
     }
     return "blocked";
