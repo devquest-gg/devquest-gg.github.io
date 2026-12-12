@@ -22,6 +22,13 @@ const SAMPLE_FILE = sampleIdx > -1 ? process.argv[sampleIdx + 1] : null;
 // We link players straight to the studio's own careers page. Honest + useful.
 // Adding one is a single line: { name, url, note }.
 const DIRECTORY = [
+  // 2026-12-11: three scraped studios whose job boards stopped existing. Link-outs until they post
+  // somewhere scrapeable again. Tripwire's own page still links its deactivated Greenhouse board;
+  // Rockbite's BambooHR account is gone (embed renders empty); OtherSide's careers.otherside-e.com
+  // serves an invalid TLS certificate.
+  { name: "Tripwire Interactive", url: "https://tripwireinteractive.com/careers", note: "Killing Floor, Maneater", city: "Roswell, GA" },
+  { name: "Rockbite Games", url: "https://rockbitegames.com/careers", note: "Deep Town, Sandship", city: "Yerevan, Armenia" },
+  { name: "OtherSide Entertainment", url: "https://www.otherside-e.com/", note: "Thick as Thieves", city: "Boston, MA" },
   { name: "Ninja Theory", url: "https://www.ninjatheory.com/careers/opportunities", note: "Hellblade — Xbox Game Studios", city: "Cambridge, UK" },
   { name: "Valve", url: "https://www.valvesoftware.com/en/jobs", note: "Steam, Half-Life, Dota 2", city: "Bellevue, WA" },
   { name: "Remedy Entertainment", url: "https://www.remedygames.com/careers", note: "Control, Alan Wake — Finland", city: "Espoo, Finland" },
@@ -218,7 +225,7 @@ const STUDIOS = [
   { name: "Bungie", type: "greenhouse", token: "bungie" },
   { name: "2K", type: "greenhouse", token: "2k" },
   { name: "Crystal Dynamics", type: "greenhouse", token: "crystaldynamics" },
-  { name: "Cloud Chamber Games", type: "greenhouse", token: "cloudchamberen" },   // next BioShock — 2K studio (Novato, CA + Montréal)
+  { name: "Lightkeeper", type: "greenhouse", token: "lightkeepercareers" },   // BioShock — 2K studio (Novato, CA + Montréal). Renamed from Cloud Chamber late 2026; the old cloudchamberen board was deactivated (2026-12-11)
   { name: "Scopely", type: "greenhouse", token: "scopely" },
   { name: "Theorycraft Games", type: "lever", token: "theorycraftgames" },
   { name: "Naughty Dog", type: "greenhouse", token: "naughtydog" },
@@ -264,7 +271,7 @@ const STUDIOS = [
   // ZeniMax / Bethesda (jobs.zenimax.com) embeds its full posting list as encoded JSON
   // in the /jobs page; each posting names its real studio (Bethesda Game Studios,
   // MachineGames, Arkane...), so jobs split into proper studios under this umbrella.
-  { name: "ZeniMax / Bethesda", type: "zenimax", parentCompany: "ZeniMax / Bethesda" },
+  { name: "ZeniMax / Bethesda", type: "phenom", token: "zenimax", host: "careers.zenimax.com", path: "/us/en/search-results", parentCompany: "ZeniMax / Bethesda" }, // jobs.zenimax.com now redirects to this Phenom site (2026-12-11)
   // Ubisoft tags every job department as just "Ubisoft", so we attribute named
   // studios by location (only unambiguous cities; everything else stays "Ubisoft (HQ)").
   { name: "Ubisoft (HQ)", type: "smartrecruiters", token: "Ubisoft2", parentCompany: "Ubisoft", subStudios: {
@@ -430,7 +437,7 @@ const STUDIOS = [
   { name: "d3t", type: "workable", token: "keywords-intl1", titleInclude: "\\bd3t\\b",
     titleStrip: "\\s*[-–—]?\\s*\\bd3t\\b\\s*", city: "Daresbury, UK", parentCompany: "Keywords Studios" },
   { name: "IO Interactive", type: "teamtailor", token: "ioi", host: "apply.ioi.dk" },
-  { name: "OtherSide Entertainment", type: "teamtailor", token: "otherside", host: "careers.otherside-e.com" },
+  // (OtherSide Entertainment moved to DIRECTORY 2026-12-11 — see the note there.)
   { name: "Sega", type: "workday", token: "sega", host: "sega.wd3.myworkdayjobs.com", tenant: "sega", site: "SEGA_Careers" },
 
   // ---- June 2026 batch ----
@@ -455,7 +462,7 @@ const STUDIOS = [
   { name: "Housemarque", type: "greenhouse", token: "housemarque" },               // Returnal (Sony, FI)
   { name: "Haven Studios", type: "greenhouse", token: "haven" },                   // Fairgame$ (Sony, CA)
   { name: "Turtle Rock Studios", type: "greenhouse", token: "turtlerockstudios" }, // Back 4 Blood, L4D
-  { name: "Tripwire Interactive", type: "greenhouse", token: "tripwireinteractive" }, // Killing Floor
+  // (Tripwire Interactive moved to DIRECTORY 2026-12-11 — see the note there.)
   { name: "Unknown Worlds", type: "greenhouse", token: "unknownworlds" },          // Subnautica
   { name: "Gravity Well", type: "greenhouse", token: "gravitywell" },              // ex-Respawn founders
   // christran sweep, round 2 (feeds verified game-dev, June 2026).
@@ -463,7 +470,7 @@ const STUDIOS = [
   { name: "Stellar Entertainment", type: "ashby", token: "stellarentertainment" },// racing studio, Guildford UK
   { name: "The Believer Company", type: "ashby", token: "believer" },              // ex-Riot founders
   { name: "VRChat", type: "lever", token: "vrchat" },                              // social VR platform
-  { name: "Singularity 6", type: "greenhouse", token: "singularity6" },            // Palia
+  { name: "Singularity 6", type: "greenhouse", token: "singularitysix" },     // board renamed from singularity6 (2026-12-11)            // Palia
   { name: "Night Dive Studios", type: "greenhouse", token: "nightdivestudios" },   // classic remasters
   { name: "Wooga", type: "greenhouse", token: "wooga" },                           // mobile (Berlin)
   { name: "Kolibri Games", type: "lever", token: "kolibrigames" },                 // Idle Miner Tycoon (Berlin)
@@ -544,7 +551,7 @@ const STUDIOS = [
   // ---- batch 4 (2026-06-09): mobile + notable studios (cross-referenced from ASGC, feeds verified live) ----
   { name: "Voodoo", type: "ashby", token: "voodoo" },                              // hyper-casual mobile publisher (Paris)
   { name: "Tripledot Studios", type: "greenhouse", token: "tripledotstudios" },    // casual mobile, owns Lion Studios (London)
-  { name: "Good Job Games", type: "greenhouse", token: "goodjobgames" },           // hyper-casual mobile (Istanbul)
+  { name: "Good Job Games", type: "ashby", token: "good-job-games" },        // moved Greenhouse -> Ashby (2026-12-11)           // hyper-casual mobile (Istanbul)
   { name: "Eleventh Hour Games", type: "greenhouse", token: "eleventhhourgames" }, // Last Epoch — ARPG (Chicago/remote)
   { name: "Homa Games", type: "workable", token: "homa-games" },                   // mobile publisher (Paris)
   { name: "Amanotes", type: "lever", token: "amanotes" },                          // #1 music games (Ho Chi Minh City)
@@ -565,12 +572,12 @@ const STUDIOS = [
   { name: "tinyBuild", type: "manatal", token: "tinybuild" },                       // Hello Neighbor — careers-page.com/Manatal (verified 6 roles)
   { name: "Hi-Rez Studios", type: "jazzhr", token: "hirezstudios" },               // SMITE, Paladins — JazzHR
   // CIG left Workday for a self-hosted GraphQL board (2026-06-18); see fetchCig.
-  { name: "Cloud Imperium Games", type: "cig", token: "cig" }, // Star Citizen, Squadron 42
+  { name: "Cloud Imperium Games", type: "workday", host: "cloudimperiumgames.wd503.myworkdayjobs.com", tenant: "cloudimperiumgames", site: "CIG_Global_Careers", token: "cig" }, // their own /graphql now 400s; every role on cloudimperiumgames.com/jobs applies through this Workday site (2026-12-11). fetchCig kept for reference. // Star Citizen, Squadron 42
   // ---- July 2026 batch 2: promoted to Mainland (confirmed live on a supported ATS) — spot-check first scrape ----
   // (Tripledot Studios removed here 2026-08-03 — an exact duplicate of the entry above: same name, same
   // greenhouse token, so every run fetched the same board twice.)
   { name: "Rocket Science", type: "ashby", token: "rocketsciencegg" }, // co-dev group incl. Atomic Theory
-  { name: "Volka", type: "ashby", token: "volka", city: "Limassol, Cyprus" }, // Taonga — mobile
+  { name: "Volka", type: "teamtailor", token: "volka", host: "volka.teamtailor.com", city: "Limassol, Cyprus" }, // moved Ashby -> Teamtailor (2026-12-11) // Taonga — mobile
   { name: "Companion Group", type: "recruitee", token: "companiongroupltd" },
   { name: "Liquid Development", type: "workable", token: "liquid-development", city: "Portland, OR" }, // Keywords Studios art co-dev
   { name: "Goodbye Kansas", type: "teamtailor", token: "goodbyekansas", host: "career.goodbyekansas.com", city: "Stockholm, Sweden" }, // VFX / game cinematics
@@ -578,7 +585,7 @@ const STUDIOS = [
   // Xbox first-party studio on its own SSR careers site (Microsoft's central board can't attribute studios).
   { name: "Playground Games", type: "playground", token: "playground", city: "Leamington Spa, UK" }, // Fable, Forza Horizon
   { name: "Obsidian Entertainment", type: "obsidian", token: "obsidian", city: "Irvine, CA" }, // Avowed, Pillars of Eternity — own SSR board
-  { name: "Undead Labs", type: "greenhouse", token: "undeadlabsllc" },                         // State of Decay — Greenhouse
+  { name: "Undead Labs", type: "hibob", token: "undeadlabs", city: "Seattle, WA" }, // moved Greenhouse -> HiBob (2026-12-11)                         // State of Decay — Greenhouse
   { name: "inXile Entertainment", type: "bamboohr", token: "inxile" },                         // Wasteland, Clockwork Revolution — BambooHR
   { name: "Sperasoft", type: "workable", token: "sperasoft" },                                 // AAA co-dev (Halo, Battlefield, AC) — Keywords Studios
   { name: "Virtuos", type: "oracle", token: "fa-exhj-saasfaprod1", site: "CX_1", city: "Singapore" }, // AAA co-dev/outsourcing — Oracle Recruiting Cloud (promoted from Island 2026-06-18)
@@ -654,7 +661,7 @@ const STUDIOS = [
   { name: "Huuuge Games", type: "recruitee", token: "huuuge", city: "Warsaw, Poland" },                      // social casino mobile
   { name: "Lucid Games", type: "recruitee", token: "lucidgames", city: "Liverpool, UK" },                    // Destruction AllStars
   { name: "RocketWerkz", type: "recruitee", token: "rocketwerkz", city: "Auckland, New Zealand" },           // Dean Hall (DayZ) — Icarus, Stationeers
-  { name: "Ten Square Games", type: "recruitee", token: "tensquaregames", city: "Wrocław, Poland" },         // Fishing Clash, Hunting Clash
+  { name: "Ten Square Games", type: "recruitee", token: "tensquaregames", host: "career.tensquaregames.com", city: "Wrocław, Poland" }, // public API disabled; read from the careers page (see fetchRecruitee)         // Fishing Clash, Hunting Clash
   // BambooHR
   { name: "Beamdog", type: "bamboohr", token: "beamdog", city: "Edmonton, Canada" },                         // Baldur's Gate Enhanced Editions
   { name: "BetaDwarf", type: "bamboohr", token: "betadwarfaps", city: "Copenhagen, Denmark" },               // Minion Masters
@@ -728,7 +735,7 @@ const STUDIOS = [
   { name: "Endless Studios", type: "bamboohr", token: "endlessstudios", city: "Abu Dhabi, UAE" },            // ~4 roles
   { name: "Uken Games", type: "bamboohr", token: "uken", city: "Toronto, ON" },                              // ~3 roles (its evergreen "Express Your Interest!" entry is why the BambooHR skip regex gained an express-interest clause in this batch)
   { name: "Game Mode One", type: "bamboohr", token: "gamemodeone", city: "Canada" },                         // ~3 roles
-  { name: "Rockbite Games", type: "bamboohr", token: "rockbitegames", city: "Yerevan, Armenia" },            // Deep Town, Sandship — ~1 role
+  // (Rockbite Games moved to DIRECTORY 2026-12-11 — see the note there.)
   { name: "Exient", type: "bamboohr", token: "exient", city: "Malta" },                                      // ~1 role
   { name: "Megazebra", type: "bamboohr", token: "megazebragmbh", city: "Munich, Germany" },                  // ~1 role. NOTE token carries the "gmbh" suffix.
   { name: "Infinity Plus Two", type: "bamboohr", token: "infinityplustwo", city: "Melbourne, Australia" },    // Puzzle Quest 3 — ~1 role
@@ -773,8 +780,8 @@ const STUDIOS = [
   // Moka (mokahr.com) — Chinese ATS; see fetchMoka. `token` is the orgId and `siteId` the numeric
   // site in the careers URL: https://<host>/social-recruitment/<token>/<siteId>. Note the two hosts
   // behave differently (app.* encrypts the payload, hire-r1.* does not) — the fetcher handles both.
-  { name: "Yoka Games", type: "moka", token: "yokagames", siteId: "41939", host: "app.mokahr.com", city: "Shanghai, China" },        // 游卡 — Three Kingdoms Kill (三国杀); ~165 roles, biggest board in this batch
-  { name: "Hero Games", type: "moka", token: "yingxionghr", siteId: "39426", host: "app.mokahr.com", city: "Beijing, China" },       // 英雄互娱 — publisher (Bright Memory, Sand Land); ~69 roles, mostly English-titled overseas-publishing posts
+  // (Yoka Games removed 2026-12-11: its Moka careers site reads "this website has been shut down" and no replacement experienced-hire board was found.)
+  // (Hero Games removed 2026-12-11: its Moka careers site reads "this website has been shut down" and no replacement experienced-hire board was found.)
   { name: "Yostar Games", type: "moka", token: "yostar", siteId: "145292", host: "app.mokahr.com", city: "Shanghai, China" },        // Arknights, Azur Lane, Blue Archive (publishing); ~33 roles
   { name: "FirstFun", type: "moka", token: "firstfun", siteId: "100000617", host: "hire-r1.mokahr.com", city: "Boston, MA" },        // mobile publisher (Last Fortress); ~24 roles, English titles, many US-based — hire-r1 host, so plaintext payload
   { name: "Seasun Games", type: "moka", token: "seasungames", siteId: "100000106", host: "hire-r1.mokahr.com", city: "Beijing, China" }, // 西山居 (Kingsoft) — JX Online, Sword of Justice; ~14 roles
@@ -3333,9 +3340,39 @@ async function fetchGreenhouse(studio) {
 
 // ---- Recruitee (Focus Entertainment + many EU studios) -----------------------
 // Public JSON API: https://<token>.recruitee.com/api/offers/ -> { offers: [...] }.
+// Some companies switch Recruitee's public API off (403 {"error":"Public API disabled"} — Ten Square
+// Games, 2026-12-11). Their careers site still embeds every published offer in the page as
+// HTML-escaped JSON (data-props -> appConfig.offers), so read it from there.
+function decodeAttr(s) {
+  // Single pass: decodeEnt would turn "&amp;quot;" into a bare quote and break the JSON.
+  const M = { quot: '"', amp: "&", lt: "<", gt: ">", apos: "'", "#39": "'", "#x27": "'" };
+  return String(s || "").replace(/&(quot|amp|lt|gt|apos|#39|#x27);/g, (m, k) => M[k]);
+}
+async function recruiteeFromPage(studio) {
+  const host = studio.host || `${studio.token}.recruitee.com`;
+  const html = await fetchText(`https://${host}/`);
+  const m = html.match(/data-props="([^"]*)"/);
+  if (!m) throw new Error("recruitee: public API disabled and no data-props on the careers page");
+  const cfg = (JSON.parse(decodeAttr(m[1])) || {}).appConfig || {};
+  return (cfg.offers || []).map(o => {
+    const tr = (o.translations && (o.translations[o.primaryLangCode] || o.translations.en || Object.values(o.translations)[0])) || {};
+    return {
+      id: o.id, title: tr.title || "", description: tr.description || "", status: o.status,
+      city: o.city, country: o.countryCode, department: (o.category || ""),
+      careers_url: o.slug ? `https://${host}/o/${o.slug}` : "",
+    };
+  });
+}
 async function fetchRecruitee(studio) {
-  const data = SAMPLE_FILE ? loadSample(studio)
-    : await fetchJson(`https://${studio.token}.recruitee.com/api/offers/`);
+  let data;
+  if (SAMPLE_FILE) data = loadSample(studio);
+  else {
+    try { data = await fetchJson(`https://${studio.token}.recruitee.com/api/offers/`); }
+    catch (e) {
+      if (!/HTTP 403/.test(String(e && e.message))) throw e;
+      data = { offers: await recruiteeFromPage(studio) };
+    }
+  }
   if (!data) return [];
   const offers = (data.offers || []).filter(o => (o.status || "published") === "published");
   return offers.map(o => {
@@ -3478,7 +3515,21 @@ function workdayPostedDate(s) {
   return new Date(Date.now() - days * 864e5).toISOString();
 }
 
+// Workday answers bursts from one IP with 429 (Unity and LightSpeed both failed on it 2026-12-11).
+// One 429 used to fail the whole studio. Retry 429/5xx/network errors with a real backoff, honouring
+// Retry-After when Workday sends it. Everything else (422 bot-block, 404) returns immediately so the
+// caller's own handling is unchanged.
 async function workdayPost(base, body) {
+  for (let i = 0; ; i++) {
+    let res;
+    try { res = await workdayPostOnce(base, body); }
+    catch (e) { if (i >= 3) throw e; await sleep(4000 * 2 ** i); continue; }
+    if (res.ok || !(res.status === 429 || res.status >= 500) || i >= 3) return res;
+    const ra = parseInt(res.headers.get("retry-after") || "", 10);
+    await sleep(Number.isFinite(ra) && ra > 0 ? Math.min(ra, 60) * 1000 : 5000 * 2 ** i + Math.random() * 1000);   // ~5s, 10s, 20s
+  }
+}
+async function workdayPostOnce(base, body) {
   return fetch(base, {
     method: "POST",
     headers: {
@@ -5829,7 +5880,7 @@ async function fetchMoka(studio) {
     let offset = 0, total = null;
     while (offset < 1000) {
       const res = await fetchRetry(`https://${host}/api/outer/ats-apply/website/jobs/v2`, {
-        method: "POST",
+        method: "POST", ms: 30000, attempts: 5,   // the runner -> China link drops connections ("fetch failed"); be patient
         headers: { "Content-Type": "application/json", "Accept": "application/json",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
           "Origin": `https://${host}`, "Referer": `https://${host}/social-recruitment/${org}/${site}` },
