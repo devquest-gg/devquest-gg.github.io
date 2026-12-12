@@ -3575,7 +3575,7 @@ async function fetchWorkday(studio) {
       const data = await res.json();
       postings.push(...(data.jobPostings || []));
       offset += LIMIT;
-      await new Promise(r => setTimeout(r, 400)); // be polite
+      await new Promise(r => setTimeout(r, 1500)); // Workday 429s fast paging from the runner (Unity failed "at offset 80", 2026-12-11)
     }
   }
   return postings.map(j => {
@@ -7512,6 +7512,10 @@ module.exports = { mapDiscipline, strongTitleDiscipline, inferSeniority, normDis
   // the previous file has to be recent, and any single role can only be carried CARRY_MAX_RUNS times
   // (tracked on the role itself via _carry, which persists in jobs.json between runs).
   const CARRY_MAX_RUNS = 6;                 // ~6 hourly runs, then a persistently dead source drops
+  // A 429 is the source saying "slow down", not "gone": Unity's Workday 429'd every run from 18:26 to
+  // 00:24 UTC on 2026-12-11 with 119 live roles, hit the 6-run cap at 23:24 and vanished from the
+  // board. Rate-limited sources get a day of grace instead. A 404 / parse failure still drops at 6.
+  const CARRY_MAX_RUNS_THROTTLED = 24;
   const CARRY_MAX_AGE  = 12 * 60 * 60e3;    // and never from a file older than half a day
   const prevBySrc = new Map();
   try {
@@ -7539,7 +7543,8 @@ module.exports = { mapDiscipline, strongTitleDiscipline, inferSeniority, normDis
       runCounts[studio.name] = (runCounts[studio.name] || 0) + jobs.length;
       okSet.add(studio.name);
     } catch (e) {
-      const carried = (prevBySrc.get(studio.name) || []).filter(j => (j._carry || 0) < CARRY_MAX_RUNS);
+      const cap = /HTTP 429/.test(String(e && e.message)) ? CARRY_MAX_RUNS_THROTTLED : CARRY_MAX_RUNS;
+      const carried = (prevBySrc.get(studio.name) || []).filter(j => (j._carry || 0) < cap);
       if (carried.length) {
         for (const j of carried) j._carry = (j._carry || 0) + 1;
         all.push(...carried);
